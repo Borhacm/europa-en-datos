@@ -1,4 +1,6 @@
 ---
+import "@bocalma/ds/tokens.css";
+import "@bocalma/ds/dataviz.css";
 import "../styles/global.css";
 import Mark from "../components/Mark.astro";
 import Consent from "../components/Consent.astro";
@@ -22,7 +24,7 @@ const site = Astro.site ?? new URL("https://europa.bocal.online");
 const canonical = new URL(path[lang], site);
 ---
 <!doctype html>
-<html lang={lang}>
+<html lang={lang} data-theme="europa-en-datos" data-mode="system">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -82,6 +84,9 @@ const canonical = new URL(path[lang], site);
       </div>
     </footer>
     <Consent lang={lang} />
+    <script>
+      import "../scripts/analytics.ts";
+    </script>
   </body>
 </html>
 

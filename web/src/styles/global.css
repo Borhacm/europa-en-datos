@@ -1,86 +1,51 @@
 /* Europa en datos: tokens y base.
-   Colores de serie validados con el validador de la skill dataviz (CVD y contraste, claro y oscuro). */
+   Identidad, texto, fondos y roles de gráfico vienen de @bocalma/ds (tema europa-en-datos, claro y
+   oscuro con data-mode). Los nombres de siempre quedan como alias para no tocar cada componente.
+   Los colores de EE. UU. y China son datos: se quedan aquí, validados con el validador de la skill
+   dataviz (CVD y contraste, claro y oscuro). */
 
 :root {
-  color-scheme: light;
+  --paper: var(--ds-color-bg);
+  --paper-raised: var(--ds-color-surface);
+  --ink: var(--ds-color-fg);
+  --ink-2: var(--ds-color-fg-muted);
+  --ink-3: var(--ds-color-fg-subtle);
+  --rule: var(--ds-viz-grid);
+  --rule-strong: var(--ds-viz-axis);
+  --wash: var(--ds-color-bg-subtle);
 
-  --paper: #f5f7fa;
-  --paper-raised: #ffffff;
-  --ink: #0e1a33;
-  --ink-2: #44506a;
-  --ink-3: #6b7489;
-  --rule: #dce1ea;
-  --rule-strong: #b9c1d0;
-  --wash: #e9edf5;
-
-  --eu: #2340c4;
-  --usa: #0f9a86;
-  --chn: #d63a3a;
-  --focus: #c98a00;          /* país destacado: siempre con etiqueta directa (contraste 2,75:1) */
-  --context: #a3abbd;        /* resto de países */
-  --context-strong: #7f889c;
-
-  --seq-0: #c9d2f6;
-  --seq-1: #101d5e;
+  --eu: var(--ds-viz-primary);
+  --focus: var(--ds-viz-highlight);       /* país destacado: siempre con etiqueta directa */
+  --context: var(--ds-viz-context);       /* resto de países */
+  --context-strong: var(--ds-viz-context-strong);
+  --seq-0: var(--ds-viz-seq-0);
+  --seq-1: var(--ds-viz-seq-1);
   /* rampa ordinal validada: 1 = cerrado, 3 = abierto */
-  --ord-1: #9aabea;
-  --ord-2: #4a64d6;
-  --ord-3: #1a2f93;
+  --ord-1: var(--ds-viz-ord-1);
+  --ord-2: var(--ds-viz-ord-2);
+  --ord-3: var(--ds-viz-ord-3);
 
-  --font-sans: "Sofia Sans", system-ui, sans-serif;
-  --font-semi: "Sofia Sans Semi Condensed", "Sofia Sans", system-ui, sans-serif;
-  --font-display: "Sofia Sans Extra Condensed", "Sofia Sans", system-ui, sans-serif;
+  --font-sans: var(--ds-font-body);
+  --font-semi: var(--ds-font-data);
+  --font-display: var(--ds-font-display);
 
   --measure: 40rem;
   --wide: 70rem;
   --gutter: clamp(1rem, 4vw, 2.5rem);
+
+  --usa: #0f9a86;
+  --chn: #d63a3a;
 }
 
 @media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) {
-    color-scheme: dark;
-    --paper: #0e1628;
-    --paper-raised: #141e34;
-    --ink: #eef1f7;
-    --ink-2: #b5bdcd;
-    --ink-3: #8a93a8;
-    --rule: #26314a;
-    --rule-strong: #3a4763;
-    --wash: #1a2540;
-    --eu: #5b76f2;
+  :root[data-mode="system"] {
     --usa: #139a86;
     --chn: #e85555;
-    --focus: #b8860b;
-    --context: #4a556e;
-    --context-strong: #69748d;
-    --seq-0: #1d2a55;
-    --seq-1: #b9c6ff;
-    --ord-1: #2a44b8;
-    --ord-2: #5a75ec;
-    --ord-3: #a4b4f7;
   }
 }
-:root[data-theme="dark"] {
-  color-scheme: dark;
-  --paper: #0e1628;
-  --paper-raised: #141e34;
-  --ink: #eef1f7;
-  --ink-2: #b5bdcd;
-  --ink-3: #8a93a8;
-  --rule: #26314a;
-  --rule-strong: #3a4763;
-  --wash: #1a2540;
-  --eu: #5b76f2;
+:root[data-mode="dark"] {
   --usa: #139a86;
   --chn: #e85555;
-  --focus: #b8860b;
-  --context: #4a556e;
-  --context-strong: #69748d;
-  --seq-0: #1d2a55;
-  --seq-1: #b9c6ff;
-  --ord-1: #2a44b8;
-  --ord-2: #5a75ec;
-  --ord-3: #a4b4f7;
 }
 
 *, *::before, *::after { box-sizing: border-box; }
@@ -101,11 +66,11 @@ body {
   text-rendering: optimizeLegibility;
 }
 
-a { color: var(--eu); text-underline-offset: 0.18em; text-decoration-thickness: 1px; }
+a { color: var(--ds-color-accent-text); text-underline-offset: 0.18em; text-decoration-thickness: 1px; }
 a:hover { text-decoration-thickness: 2px; }
 
 :focus-visible {
-  outline: 2px solid var(--eu);
+  outline: 2px solid var(--ds-color-focus);
   outline-offset: 3px;
   border-radius: 2px;
 }
