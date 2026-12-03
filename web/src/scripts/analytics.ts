@@ -1,0 +1,46 @@
+// Analítica con @bocalma/ds (propiedad GA4 común de bocal.online). gtag ya respeta el consentimiento
+// (Consent Mode v2, ver components/Consent.astro): sin consentimiento solo se envían pings sin cookies.
+// Mismos nombres de evento que España en datos, para comparar en los mismos informes. Cada evento
+// lleva brand, page_path y locale (los añade el DS).
+//
+//   chart_control     cambio en un control de un gráfico (chart_id, control_value)
+//   chart_table_open  abre la tabla de datos de un gráfico (chart_id)
+//   data_download     descarga el JSON de un gráfico (chart_id)
+//   source_click      sigue el enlace a una fuente (chart_id, link_domain)
+//   focus_region      elige un país para destacar (region)
+// Del DS, sin configurar nada: web_vital, js_error, outbound_click, page_not_found (página 404).
+import {
+  configureAnalytics, ga4Adapter, track, installDelegatedTracking, installErrorTracking, reportWebVitals,
+} from "@bocalma/ds/analytics/core";
+
+configureAnalytics({ brand: "europa-en-datos", adapters: [ga4Adapter()] });
+installDelegatedTracking();
+installErrorTracking();
+reportWebVitals();
+
+const chartOf = (el: Element) => el.closest<HTMLElement>("figure[id]")?.id;
+
+document.addEventListener("click", (e) => {
+  const t = e.target as Element;
+  const control = t.closest<HTMLButtonElement>("figure .controls [role=radio]");
+  if (control) track("chart_control", { chart_id: chartOf(control), control_value: control.textContent ?? "" });
+
+  const download = t.closest<HTMLAnchorElement>("figure a.download");
+  if (download) track("data_download", { chart_id: chartOf(download) });
+
+  const source = t.closest<HTMLAnchorElement>("figure .source a, .sources a, .src a");
+  if (source) track("source_click", { chart_id: chartOf(source), link_domain: new URL(source.href).hostname });
+});
+
+// <details> no emite click fiable al abrirse con teclado: se escucha «toggle» (no burbujea, por eso en captura)
+document.addEventListener("toggle", (e) => {
+  const d = e.target as HTMLDetailsElement;
+  if (d.matches?.("figure details.table-view") && d.open) track("chart_table_open", { chart_id: chartOf(d) });
+}, true);
+
+document.addEventListener("change", (e) => {
+  const sel = e.target as HTMLSelectElement;
+  if (sel.matches?.("select[data-focus-select]") && sel.value) {
+    track("focus_region", { region: sel.options[sel.selectedIndex]?.text ?? sel.value });
+  }
+});
