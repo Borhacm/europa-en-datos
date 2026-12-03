@@ -66,7 +66,8 @@ export function renderLine(ctx: RenderContext) {
   const width = ctx.width;
   const narrow = width < 560;
   const height = Math.round(Math.min(Math.max(width * 0.48, 280), 420));
-  const m = { top: 20, right: narrow ? 12 : 150, bottom: 30, left: 4 };
+  // En móvil, el final de cada línea lleva solo su valor (el nombre está en la leyenda, con el mismo color)
+  const m = { top: 20, right: narrow ? 44 : 150, bottom: 30, left: 4 };
   const xs = series.flatMap((s) => s.points.map((p) => p.x));
   const ys = series.flatMap((s) => s.points.map((p) => p.y));
   const ref: { value: number; label: { es: string; en: string } } | undefined = chart.ref_line;
@@ -107,17 +108,17 @@ export function renderLine(ctx: RenderContext) {
   for (const s of series) {
     const g = svg("g", { class: s.context ? "series context" : "series" }, root);
     if (s.context && s.key !== "EU27_min") contextGroups.set(s, g as SVGGElement);
-    svg("path", { d: path(s.points) ?? "", stroke: s.color, class: "line", "stroke-width": s.context ? 1.5 : 2 }, g);
+    svg("path", { d: path(s.points) ?? "", stroke: s.color, class: "line", "stroke-width": s.context ? 1.5 : 2, "data-k": `line:${s.key}` }, g);
     const last = s.points[s.points.length - 1];
     if (!s.context) {
       svg("circle", {
-        cx: x(last.x), cy: y(last.y), r: 4.5, fill: s.color, stroke: cssVar("--paper"), "stroke-width": 2,
+        cx: x(last.x), cy: y(last.y), r: 4.5, fill: s.color, stroke: cssVar("--paper"), "stroke-width": 2, "data-k": `end:${s.key}`,
       }, g);
     }
   }
 
   // Etiquetas directas al final (solo series principales, sin apilar etiquetas que chocan)
-  if (!narrow) {
+  {
     const labels = series.filter((s) => !s.context).map((s) => {
       const last = s.points[s.points.length - 1];
       return { s, y: y(last.y), x: x(last.x), value: last.y };
@@ -129,10 +130,12 @@ export function renderLine(ctx: RenderContext) {
       const ly = Math.max(l.y, prev + MIN_LABEL_GAP);
       if (ly - l.y > MIN_LABEL_GAP) continue;
       prev = ly;
-      const txt = svg("text", { x: l.x + 10, y: ly + 4, class: "end-label" }, root);
+      const txt = svg("text", { x: l.x + (narrow ? 8 : 10), y: ly + 4, class: "end-label", "data-k": `lbl:${l.s.key}` }, root);
       // La etiqueta larga de la mediana de la UE no cabe al final de la línea: la leyenda la da completa
       const name = l.s.key === "EU27" && hasMedian ? (lang === "es" ? "UE (mediana)" : "EU (median)") : l.s.label;
-      txt.innerHTML = `<tspan class="end-name">${name}</tspan> <tspan class="end-value">${fmt(l.value)}</tspan>`;
+      txt.innerHTML = narrow
+        ? `<tspan class="end-value">${fmt(l.value)}</tspan>`
+        : `<tspan class="end-name">${name}</tspan> <tspan class="end-value">${fmt(l.value)}</tspan>`;
     }
   }
 
