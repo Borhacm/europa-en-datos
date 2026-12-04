@@ -22,6 +22,8 @@
 
   --seq-0: #c9d2f6;
   --seq-1: #101d5e;
+  --div-neg: #b5532a;      /* mapas divergentes: valores negativos */
+  --div-mid: #e4e7ee;
   /* rampa ordinal validada: 1 = cerrado, 3 = abierto */
   --ord-1: #9aabea;
   --ord-2: #4a64d6;
@@ -55,6 +57,8 @@
     --context-strong: #69748d;
     --seq-0: #1d2a55;
     --seq-1: #b9c6ff;
+    --div-neg: #e28a62;
+    --div-mid: #2c3347;
     --ord-1: #2a44b8;
     --ord-2: #5a75ec;
     --ord-3: #a4b4f7;
@@ -78,6 +82,8 @@
   --context-strong: #69748d;
   --seq-0: #1d2a55;
   --seq-1: #b9c6ff;
+  --div-neg: #e28a62;
+  --div-mid: #2c3347;
   --ord-1: #2a44b8;
   --ord-2: #5a75ec;
   --ord-3: #a4b4f7;
