@@ -50,6 +50,7 @@
     --rule-strong: #3a4763;
     --wash: #1a2540;
     --eu: #5b76f2;
+  --link: #8fa2f7;            /* enlaces en oscuro: el azul de la UE no llega a 4,5:1 sobre el fondo */
     --usa: #139a86;
     --chn: #e85555;
     --focus: #b8860b;
@@ -75,6 +76,7 @@
   --rule-strong: #3a4763;
   --wash: #1a2540;
   --eu: #5b76f2;
+  --link: #8fa2f7;            /* enlaces en oscuro: el azul de la UE no llega a 4,5:1 sobre el fondo */
   --usa: #139a86;
   --chn: #e85555;
   --focus: #b8860b;
@@ -107,7 +109,7 @@ body {
   text-rendering: optimizeLegibility;
 }
 
-a { color: var(--eu); text-underline-offset: 0.18em; text-decoration-thickness: 1px; }
+a { color: var(--link, var(--eu)); text-underline-offset: 0.18em; text-decoration-thickness: 1px; }
 a:hover { text-decoration-thickness: 2px; }
 
 :focus-visible {

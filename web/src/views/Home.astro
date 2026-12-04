@@ -3,6 +3,7 @@ import Base from "../layouts/Base.astro";
 import LinkList from "../components/LinkList.astro";
 import { LENSES, NOTES, figuresOf, lensById, published, themeById, upcoming } from "../lib/themes";
 import { formatDate, lensPath, notePath, paths, themePath, ui, type Lang } from "../lib/i18n";
+import { HOME_CARDS, cardData, sparkPaths } from "../lib/home";
 
 interface Props { lang: Lang }
 const { lang } = Astro.props;
@@ -10,6 +11,12 @@ const t = ui[lang];
 
 const copy = {
   es: {
+    featKicker: "El dato",
+    feat: (eu: string, us: string, cn: string) => `La UE invierte el ${eu} de su PIB en investigación; EE. UU., el ${us}, y China, el ${cn}.`,
+    featNote: "Gasto en I+D de empresas, administraciones y universidades, en % del PIB. OCDE.",
+    ctaStory: "Recorre la historia paso a paso",
+    ctaGuess: "¿Cuántos hogares de tu país viven ahogados por la vivienda? Haz tu estimación",
+    cardsIntro: "Una cifra por tema: la de la UE, frente a la de Estados Unidos y China, con su evolución. Dentro, el resto de gráficos y las diferencias entre los 27.",
     h1: ["Europa frente a Estados Unidos y China.", "Y frente a sí misma."],
     dek: "Historias con datos abiertos sobre en qué se queda atrás la Unión Europea, en qué ha elegido otro camino y cuánto se diferencian sus 27 países. Cada tema se cuenta con tres miradas.",
     themesTitle: "Temas",
@@ -27,6 +34,12 @@ const copy = {
     ],
   },
   en: {
+    featKicker: "The figure",
+    feat: (eu: string, us: string, cn: string) => `The EU invests ${eu} of its GDP in research; the US, ${us}, and China, ${cn}.`,
+    featNote: "R&D spending by businesses, governments and universities, as a % of GDP. OECD.",
+    ctaStory: "Follow the story step by step",
+    ctaGuess: "How many households in your country are overburdened by housing costs? Make your guess",
+    cardsIntro: "One figure per theme: the EU's, against the United States and China, with its trend. Inside, the rest of the charts and the differences between the 27.",
     h1: ["Europe against the United States and China.", "And against itself."],
     dek: "Stories built on open data about where the European Union falls behind, where it has chosen a different path and how much its 27 countries differ. Each theme is told through three lenses.",
     themesTitle: "Themes",
@@ -51,6 +64,18 @@ const latest = [...published()].sort((a, b) => (b.published ?? "").localeCompare
 const shown = latest.slice(0, MAX_HOME);
 const next = upcoming().slice(0, Math.max(0, MAX_HOME - shown.length));
 const latestNotes = NOTES.slice(0, 3);
+
+// Tarjetas de los temas, del más reciente al más antiguo
+const order = new Map(latest.map((th, i) => [th.id, i]));
+const cards = HOME_CARDS.filter((c) => order.has(c.theme)).sort((a, b) => order.get(a.theme)! - order.get(b.theme)!)
+  .map((c) => { const th = themeById(c.theme)!; const d = cardData(c, lang); const paths3 = sparkPaths(d.blocs.map((b) => b.series), 240, 64);
+    return { ...d, paths3, href: themePath(th.slug)[lang], title: th.title[lang], meta: `${formatDate(th.updated ?? th.published!, lang)}. ${figuresOf(th).length} ${copy.charts}.` }; });
+// Dato destacado: inversión en I+D de los tres bloques (gráfico de la historia guiada de IA y digital)
+const feat = cardData(HOME_CARDS.find((c) => c.theme === "ia-digital")!, lang);
+const featPaths = sparkPaths(feat.blocs.map((b) => b.series), 600, 230, 6);
+const iaPath = themePath(themeById("ia-digital")!.slug)[lang];
+const vivPath = themePath(themeById("vivienda")!.slug)[lang];
+const fy0 = Math.floor(Math.min(...feat.blocs.map((b) => b.series[0][0]))), fy1 = Math.max(...feat.blocs.map((b) => b.year));
 ---
 <Base lang={lang} path={paths.home} section="home">
   <section class="hero wrap">
@@ -58,21 +83,52 @@ const latestNotes = NOTES.slice(0, 3);
       <h1>{copy.h1.map((l) => <span>{l}</span>)}</h1>
       <p class="dek">{copy.dek}</p>
     </div>
-    <div class="hero-themes" aria-labelledby="themes-h">
+    <figure class="feat" aria-labelledby="feat-h">
+      <p class="feat-kicker">{copy.featKicker}</p>
+      <h2 id="feat-h" class="feat-h"><a href={`${iaPath}#g1-inversion-id`}>{copy.feat(feat.blocs[0].value, feat.blocs[1].value, feat.blocs[2].value)}</a></h2>
+      <p class="blocs" aria-hidden="true">
+        {feat.blocs.map((b) => <span class={`b b-${b.bloc}`}><i></i>{b.name} <strong>{b.value}</strong></span>)}
+      </p>
+      <svg class="feat-chart" viewBox="0 0 600 230" aria-hidden="true" preserveAspectRatio="none">
+        {[2, 1, 0].map((i) => <path d={featPaths[i]} class={`ln ln-${feat.blocs[i].bloc}`} vector-effect="non-scaling-stroke" />)}
+      </svg>
+      <p class="feat-axis" aria-hidden="true"><span>{fy0}</span><span>{fy1}</span></p>
+      <figcaption class="feat-note">{copy.featNote}</figcaption>
+      <ul class="feat-cta">
+        <li><a href={`${iaPath}#g1-inversion-id`}>{copy.ctaStory}</a></li>
+        <li><a href={`${vivPath}#vid1-sobrecarga`}>{copy.ctaGuess}</a></li>
+      </ul>
+    </figure>
+  </section>
+
+  <section class="wrap themes" aria-labelledby="themes-h">
+    <div class="themes-head">
       <h2 id="themes-h">{copy.themesTitle}</h2>
-      <LinkList
-        items={[
-          ...shown.map((th) => ({
-            href: themePath(th.slug)[lang],
-            title: th.title[lang],
-            dek: th.dek?.[lang],
-            meta: `${formatDate(th.published!, lang)}. ${figuresOf(th).length} ${copy.charts}.`,
-          })),
-          ...next.map((th) => ({ title: th.title[lang], meta: t.comingSoon, muted: true })),
-        ]}
-      />
-      <a class="all" href={paths.themes[lang]}>{copy.allThemes}</a>
+      <p>{copy.cardsIntro}</p>
     </div>
+    <ul class="cards">
+      {cards.map((c) => {
+        const [eu, ...others] = c.blocs;
+        return (
+          <li>
+            <a href={c.href}>
+              <span class="c-title">{c.title}</span>
+              <span class="c-eu"><i></i>{eu.name}, {eu.year}</span>
+              <span class="c-value">{eu.value}</span>
+              <span class="c-label">{c.label}</span>
+              <span class="c-others">
+                {others.map((o) => <span class={`b b-${o.bloc}`}><i></i>{o.name} <strong>{o.value}</strong>{o.year !== eu.year && ` (${o.year})`}</span>)}
+              </span>
+              <svg class="c-spark" viewBox="0 0 240 64" aria-hidden="true" preserveAspectRatio="none">
+                {[2, 1, 0].map((i) => <path d={c.paths3[i]} class={`ln ln-${c.blocs[i].bloc}`} vector-effect="non-scaling-stroke" />)}
+              </svg>
+              <span class="c-meta">{c.meta}</span>
+            </a>
+          </li>
+        );
+      })}
+    </ul>
+    <a class="all" href={paths.themes[lang]}>{copy.allThemes}</a>
   </section>
 
   {latestNotes.length > 0 && (
@@ -127,17 +183,63 @@ const latestNotes = NOTES.slice(0, 3);
 <style>
   .hero {
     display: grid;
-    grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
-    gap: clamp(2rem, 6vw, 5rem);
-    align-items: start;
-    padding-block: clamp(3rem, 7vw, 6rem) 1rem;
+    grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+    gap: clamp(2rem, 5vw, 4.5rem);
+    align-items: center;
+    padding-block: clamp(2.5rem, 5vw, 4.5rem) clamp(2rem, 4vw, 3rem);
   }
-  h1 { font-size: clamp(3rem, 7.2vw, 6.2rem); line-height: 0.9; letter-spacing: -0.015em; }
+  h1 { font-size: clamp(3rem, 6.4vw, 5.6rem); line-height: 0.9; letter-spacing: -0.015em; }
   h1 span { display: block; }
-  .dek { margin-top: 1.75rem; max-width: 32rem; font-size: clamp(1.15rem, 1.6vw, 1.35rem); line-height: 1.45; color: var(--ink-2); }
+  .dek { margin-top: 1.5rem; max-width: 32rem; font-size: clamp(1.1rem, 1.5vw, 1.3rem); line-height: 1.45; color: var(--ink-2); }
 
-  .hero-themes { padding-top: 0.6rem; }
-  .hero-themes h2 { font-family: var(--font-semi); font-weight: 700; font-size: 1rem; line-height: 1; color: var(--ink-2); margin-bottom: 0.6rem; }
+  /* Colores de los bloques: los mismos que en todos los gráficos */
+  .b { display: inline-flex; align-items: center; gap: 0.35rem; white-space: nowrap; }
+  .b i, .c-eu i { display: inline-block; width: 0.6rem; height: 0.6rem; border-radius: 50%; }
+  .b-eu i, .c-eu i { background: var(--eu); }
+  .b-usa i { background: var(--usa); }
+  .b-chn i { background: var(--chn); }
+  .ln { fill: none; stroke-linejoin: round; stroke-linecap: round; stroke-width: 2; }
+  .ln-eu { stroke: var(--eu); stroke-width: 3.5; }
+  .ln-usa { stroke: var(--usa); }
+  .ln-chn { stroke: var(--chn); }
+
+  /* Dato destacado */
+  .feat { margin: 0; padding: clamp(1.25rem, 2.5vw, 2rem); background: var(--paper-raised); border: 1px solid var(--rule); border-top: 4px solid var(--eu); }
+  .feat-kicker { margin: 0; font-family: var(--font-semi); font-weight: 700; font-size: 0.85rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-2); }
+  .feat-h { margin-top: 0.4rem; font-size: clamp(2rem, 3.4vw, 2.9rem); line-height: 0.98; text-wrap: balance; }
+  .feat-h a { color: var(--ink); text-decoration: none; }
+  .feat-h a:hover { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 0.12em; }
+  .blocs { display: flex; flex-wrap: wrap; gap: 0.3rem 1.1rem; margin: 1rem 0 0.4rem; font-family: var(--font-semi); font-size: 0.95rem; color: var(--ink-2); }
+  .blocs strong { color: var(--ink); }
+  .feat-chart { display: block; width: 100%; height: clamp(9rem, 17vw, 13rem); }
+  .feat-axis { display: flex; justify-content: space-between; margin: 0.3rem 0 0; font-family: var(--font-semi); font-size: 0.85rem; color: var(--ink-3); border-top: 1px solid var(--rule); padding-top: 0.3rem; }
+  .feat-note { margin-top: 0.5rem; font-size: 0.85rem; color: var(--ink-3); }
+  .feat-cta { list-style: none; margin: 1.1rem 0 0; padding: 0; display: grid; gap: 0.5rem; }
+  .feat-cta a { display: flex; align-items: center; gap: 0.5rem; min-height: 44px; padding: 0.55rem 0.9rem; border: 1px solid var(--rule-strong); border-radius: 4px; font-family: var(--font-semi); font-weight: 700; color: var(--ink); text-decoration: none; background: var(--paper); }
+  .feat-cta a::after { content: "→"; margin-left: auto; }
+  .feat-cta a:hover { border-color: var(--eu); }
+  /* Botón principal: tinta sobre papel invertidos, contraste AA en claro y en oscuro */
+  .feat-cta li:first-child a { background: var(--ink); border-color: var(--ink); color: var(--paper); }
+
+  /* Temas: la UE en grande, EE. UU. y China al lado, las tres series en el minigráfico */
+  .themes { padding-top: clamp(2.5rem, 5vw, 4rem); }
+  .themes-head { display: grid; grid-template-columns: minmax(0, 18rem) minmax(0, 1fr); gap: 1rem clamp(2rem, 5vw, 4rem); align-items: start; margin-bottom: 1.5rem; }
+  .themes-head h2 { font-size: clamp(2.6rem, 5vw, 3.6rem); line-height: 0.9; }
+  .themes-head p { color: var(--ink-2); max-width: 38rem; font-size: 1.05rem; }
+  .cards { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(15.5rem, 1fr)); gap: 1rem; }
+  .cards a { display: grid; grid-template-rows: auto auto auto 1fr auto auto auto; gap: 0.3rem; height: 100%; padding: 1.1rem 1.15rem 1rem; background: var(--paper-raised); border: 1px solid var(--rule); border-left: 4px solid var(--eu); color: var(--ink); text-decoration: none; transition: transform 0.15s ease-out, box-shadow 0.15s ease-out; }
+  .cards a:hover { transform: translateY(-2px); box-shadow: 0 6px 18px rgb(14 26 51 / 0.08); }
+  .cards a:hover .c-title { text-decoration: underline; text-underline-offset: 0.12em; }
+  .c-title { font-family: var(--font-display); font-weight: 800; font-size: 1.45rem; line-height: 1; }
+  .c-eu { margin-top: 0.5rem; display: inline-flex; align-items: center; gap: 0.35rem; font-family: var(--font-semi); font-weight: 700; font-size: 0.82rem; color: var(--ink-2); }
+  .c-value { font-family: var(--font-display); font-weight: 800; font-size: clamp(3rem, 4.4vw, 3.7rem); line-height: 0.9; font-variant-numeric: tabular-nums; }
+  .c-label { font-size: 0.95rem; line-height: 1.3; color: var(--ink-2); }
+  .c-others { display: flex; flex-wrap: wrap; gap: 0.2rem 0.9rem; margin-top: 0.35rem; font-family: var(--font-semi); font-size: 0.9rem; color: var(--ink-2); }
+  .c-others strong { color: var(--ink); }
+  .c-spark { display: block; width: 100%; height: 3.25rem; margin-top: 0.5rem; }
+  .c-meta { font-size: 0.82rem; color: var(--ink-3); }
+  @media (prefers-reduced-motion: reduce) { .cards a { transition: none; } .cards a:hover { transform: none; } }
+
   .all { display: inline-block; margin-top: 1rem; font-family: var(--font-semi); font-weight: 600; }
 
   .block { padding-top: clamp(3.5rem, 7vw, 5.5rem); display: grid; grid-template-columns: minmax(0, 18rem) minmax(0, 1fr); gap: 1.5rem clamp(2rem, 5vw, 4rem); }
@@ -152,7 +254,16 @@ const latestNotes = NOTES.slice(0, 3);
   .l-about { margin-top: 0.6rem; color: var(--ink-2); font-size: 1.02rem; line-height: 1.45; }
 
   @media (max-width: 860px) {
-    .hero, .block { grid-template-columns: 1fr; }
+    .hero, .block, .themes-head { grid-template-columns: 1fr; }
+    .hero { gap: 1.75rem; }
+    .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.6rem; }
+    .cards a { padding: 0.85rem 0.75rem 0.75rem; gap: 0.25rem; border-left-width: 3px; }
+    .c-title { font-size: 1.15rem; }
+    .c-value { font-size: 2.4rem; }
+    .c-label, .c-others { font-size: 0.82rem; }
+    .c-others { flex-direction: column; }
+    .c-spark { height: 2.5rem; }
+    .c-meta { font-size: 0.74rem; }
     .lenses { grid-template-columns: 1fr; }
     .lenses li + li { border-top: 1px solid var(--rule); }
   }
