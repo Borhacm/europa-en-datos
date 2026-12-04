@@ -34,6 +34,7 @@ page.on("pageerror", (e) => errors.push(`${page.url()}: ${e.message}`));
 
 let total = 0;
 const failed = [];
+const unnamed = [];
 // La raíz solo redirige a /es/
 const paths = pages(DIST).filter((p) => p !== "/").sort();
 for (const path of paths) {
@@ -46,6 +47,9 @@ for (const path of paths) {
   const states = await page.$$eval("figure[data-chart]", (fs) => fs.map((f) => [f.id, f.querySelector("[data-plot]")?.dataset.ready === "true"]));
   total += states.length;
   for (const [id, ok] of states) if (!ok) failed.push(`${path}#${id}`);
+  // Grupos de opciones con nombre legible (no la clave interna: «measure», «bloc»); ver DIM_NAMES en main.ts
+  const keys = await page.$$eval("[role=radiogroup], [role=tablist]", (gs) => gs.filter((g) => !g.getAttribute("aria-labelledby")).map((g) => g.getAttribute("aria-label") ?? "").filter((l) => !l || /^[a-z_0-9]+$/.test(l)));
+  for (const k of keys) unnamed.push(`${path}: «${k}»`);
 }
 await browser.close();
 server.close();
@@ -53,6 +57,7 @@ server.close();
 console.log(`${total} gráficos comprobados en ${paths.length} páginas`);
 for (const e of errors) console.log("ERROR JS", e);
 for (const f of failed) console.log("NO SE DIBUJA", f);
+for (const u of unnamed) console.log("GRUPO SIN NOMBRE", u);
 
 // Titulares (MANUAL: como mucho 110 caracteres; el resto de la cifra, al subtítulo). Más de 150 es un error.
 const CHARTS = new URL("../../data/charts/", import.meta.url).pathname;
@@ -65,4 +70,4 @@ long.sort((a, b) => b.n - a.n);
 const tooLong = long.filter((l) => l.n > 150);
 for (const l of long) console.log(l.n > 150 ? "ERROR" : "AVISO", `titular de ${l.n} caracteres: ${l.id} (${l.lang})`);
 console.log(`${long.length} titulares de más de 110 caracteres; ${tooLong.length} de más de 150`);
-process.exit(failed.length || errors.length || tooLong.length ? 1 : 0);
+process.exit(failed.length || errors.length || tooLong.length || unnamed.length ? 1 : 0);
