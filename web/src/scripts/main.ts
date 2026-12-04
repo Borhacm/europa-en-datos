@@ -1,5 +1,5 @@
 import { CHARTS } from "../lib/charts-config";
-import { dimLabel, type Chart, type Lang, type RenderContext } from "./charts/core";
+import { dimLabel, nf, geoName, type Chart, type Lang, type RenderContext } from "./charts/core";
 import { renderLine } from "./charts/line";
 import { renderRank, renderPaired, renderDumbbell } from "./charts/bars";
 import { renderStack } from "./charts/stack";
@@ -109,6 +109,8 @@ async function mount(fig: HTMLElement) {
 
   let lastWidth = 0;
   let appliedView: string | undefined;
+  const guessForm = fig.querySelector<HTMLFormElement>("form[data-guess]");
+  const guessTime = guessForm?.dataset.time;
   const draw = async (animate = false) => {
     const width = Math.floor(plot.clientWidth);
     if (!width) return;
@@ -123,7 +125,10 @@ async function mount(fig: HTMLElement) {
       controls.querySelectorAll<HTMLButtonElement>(".seg button[data-dim]").forEach((b) =>
         b.setAttribute("aria-checked", String(state[b.dataset.dim!] === b.dataset.opt)));
     }
-    const ctx: RenderContext = { chart, cfg, lang, state, focus, plot, legend: legendEl, width, view };
+    // Predicción: la marca del lector solo vale para el año al que se refiere la pregunta
+    const g = fig.dataset.guess ? JSON.parse(fig.dataset.guess) : undefined;
+    const guess = g && (!guessTime || state.time === guessTime) ? g : undefined;
+    const ctx: RenderContext = { chart, cfg, lang, state, focus, plot, legend: legendEl, width, view, guess };
     // Solo se anima lo que el lector está viendo
     const box = plot.getBoundingClientRect();
     const visible = animate && box.bottom > 0 && box.top < innerHeight;
@@ -143,6 +148,40 @@ async function mount(fig: HTMLElement) {
   buildControls(controls, chart, id, lang, state, () => draw(true));
   redraws.push(draw);
   fig.addEventListener("story:view", () => draw(true));
+  // Predicción: al ver el dato, el gráfico aparece (en el año de la pregunta) con la estimación marcada y un
+  // veredicto, anunciado con aria-live. La frase del dato viene del bloque (data-answer).
+  const verdict = fig.querySelector<HTMLElement>("[data-guess-verdict]");
+  const onGuess = () => {
+    if (guessTime && state.time !== guessTime) {
+      state.time = guessTime;
+      controls.querySelectorAll<HTMLButtonElement>(".seg button[data-dim]").forEach((b) =>
+        b.setAttribute("aria-checked", String(state[b.dataset.dim!] === b.dataset.opt)));
+    }
+    draw(true);
+    if (!verdict || !guessForm) return;
+    const g: { geo: string; value: number } | undefined = fig.dataset.guess ? JSON.parse(fig.dataset.guess) : undefined;
+    const at = (geo: string) => chart.rows.find((r) => r.geo === geo && (!guessTime || r.time === guessTime))?.value;
+    const real = g && at(g.geo);
+    if (!g || real === undefined) { verdict.textContent = ""; return; }
+    const digits = cfg.digits ?? 1;
+    const f = nf(lang, digits);
+    const pc = (v: number) => (lang === "es" ? `${f(v)}\u00a0%` : `${f(v)}%`);
+    const ref = at("EU27");
+    // [ … ] es la parte de la referencia de la UE: se omite si el lector ha elegido la UE
+    const answer = (guessForm.dataset.answer ?? "")
+      .replace(/\[([^\]]*)\]/g, (_, part: string) => (g.geo !== "EU27" && ref !== undefined ? part : ""))
+      .replace("{geo}", g.geo === "EU27" ? (lang === "es" ? "la UE" : "the EU") : geoName(chart, g.geo, lang)).replace("{value}", f(real)).replace("{ref}", ref !== undefined ? f(ref) : "");
+    const k = 10 ** digits;
+    const d = Math.round((real - g.value) * k) / k;
+    const tol = +(guessForm.dataset.tolerance ?? 5);
+    const pts = (v: number) => (lang === "es" ? `${f(v)} ${v === 1 ? "punto" : "puntos"}` : `${f(v)} ${v === 1 ? "point" : "points"}`);
+    const close = Math.abs(d) <= tol;
+    verdict.textContent = lang === "es"
+      ? `Has estimado un ${pc(g.value)}. ${answer} ${close ? "Casi exacto." : d > 0 ? `Te has quedado corto por ${pts(d)}.` : `Te has pasado por ${pts(-d)}.`}`
+      : `You guessed ${pc(g.value)}. ${answer} ${close ? "Almost spot on." : d > 0 ? `You were ${pts(d)} too low.` : `You were ${pts(-d)} too high.`}`;
+  };
+  fig.addEventListener("guess:reveal", onGuess);
+  if (fig.dataset.guess !== undefined && !fig.classList.contains("guess-pending")) onGuess();
   await draw();
   new ResizeObserver(() => {
     if (Math.abs(Math.floor(plot.clientWidth) - lastWidth) > 4) draw();
@@ -205,6 +244,35 @@ function setupStory(fig: HTMLElement) {
   addEventListener("resize", layout);
 }
 document.querySelectorAll<HTMLElement>("figure[data-story]").forEach(setupStory);
+
+// ---------- Predicción del lector ----------
+// Antes de ver el gráfico, el lector elige su país y estima el dato. El titular y el gráfico, que dan la respuesta,
+// se muestran al pulsar «Ver el dato» (o «Ver sin estimar»). Sin JavaScript, el formulario no aparece.
+function setupGuess(fig: HTMLElement) {
+  const form = fig.querySelector<HTMLFormElement>("form[data-guess]");
+  if (!form) return;
+  const input = form.querySelector<HTMLInputElement>("[data-guess-input]")!;
+  const out = form.querySelector<HTMLOutputElement>("[data-guess-out]")!;
+  const sel = form.querySelector<HTMLSelectElement>("[data-guess-geo]")!;
+  const lang = fig.dataset.lang === "en" ? "en" : "es";
+  form.hidden = false;
+  fig.classList.add("guess-pending");
+  const sync = () => { out.textContent = nf(lang, input.step.includes(".") ? 1 : 0)(+input.value); };
+  input.addEventListener("input", sync);
+  sync();
+  const reveal = (value: number | null) => {
+    fig.dataset.guess = value === null ? "" : JSON.stringify({ geo: sel.value || "EU27", value });
+    fig.classList.remove("guess-pending");
+    form.hidden = true;
+    fig.dispatchEvent(new CustomEvent("guess:reveal"));
+    // El foco pasa al veredicto (o al gráfico), para que el teclado no se quede en un formulario oculto
+    const target = fig.querySelector<HTMLElement>(value === null ? "[data-plot]" : "[data-guess-verdict]");
+    if (target) { target.tabIndex = -1; target.focus({ preventScroll: true }); }
+  };
+  form.addEventListener("submit", (e) => { e.preventDefault(); reveal(+input.value); });
+  form.querySelector("[data-guess-skip]")?.addEventListener("click", () => reveal(null));
+}
+document.querySelectorAll<HTMLElement>("figure[data-chart]").forEach(setupGuess);
 
 const figures = [...document.querySelectorAll<HTMLElement>("figure[data-chart]")];
 const io = new IntersectionObserver((entries) => {

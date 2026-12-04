@@ -98,3 +98,7 @@
 
 .refline { stroke: var(--ink-2); stroke-width: 1; }
 .ref-label { fill: var(--ink-2); font-size: 12.5px; font-weight: 600; paint-order: stroke; stroke: var(--paper); stroke-width: 4px; }
+
+/* Predicción del lector: marca de la estimación sobre su fila */
+.guess-mark { stroke: var(--ink); stroke-width: 2; stroke-dasharray: 3 2; }
+.guess-label { fill: var(--ink); font-size: 12px; font-weight: 700; paint-order: stroke; stroke: var(--paper); stroke-width: 4px; stroke-linejoin: round; }

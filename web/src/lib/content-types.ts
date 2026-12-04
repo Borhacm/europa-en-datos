@@ -19,6 +19,25 @@ export interface StoryView {
 
 export interface StoryStep { text: Bi; view: StoryView }
 
+/**
+ * Predicción del lector antes del dato (rankings de países): elige su país, estima el valor y después ve el
+ * gráfico con su estimación marcada y un veredicto. Sin JavaScript, el gráfico y la tabla se ven como siempre.
+ */
+export interface Guess {
+  question: Bi;
+  /** Máximo del control deslizante (mismas unidades que el gráfico) */
+  max: number;
+  /** Paso del control deslizante (por defecto, 1) */
+  step?: number;
+  /** Diferencia, en puntos, que cuenta como «casi exacto» (por defecto, 5) */
+  tolerance?: number;
+  /** Valor del control `time` al que se refiere la pregunta; la marca solo se dibuja con ese valor */
+  time?: string;
+  /** Frase del dato: {geo} (país elegido), {value} (su dato) y, entre corchetes, la parte con {ref} (dato de la UE),
+   * que se omite si el lector elige la UE. Ej.: «En {geo}, el {value} %…[ (en la UE, el {ref} %)].» */
+  answer: Bi;
+}
+
 export type Block =
   | { p: Bi }
   /**
@@ -26,7 +45,7 @@ export type Block =
    * Con `story`, el gráfico se lee como una historia guiada: queda fijo mientras pasan los pasos, y cada paso le
    * pide un estado (series, tramo de años, control, anotaciones). Solo para gráficos de líneas.
    */
-  | { fig: string; code: string; story?: StoryStep[] }
+  | { fig: string; code: string; story?: StoryStep[]; guess?: Guess }
   /** Subtítulo de sección (los análisis generan el índice con ellos) */
   | { h: Bi; id: string }
   /** Lista de puntos */
