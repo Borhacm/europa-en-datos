@@ -6,6 +6,7 @@ import { renderStack } from "./charts/stack";
 import { renderMap } from "./charts/map";
 import { snapshot, morph, rovingFocus } from "./charts/motion";
 import type { StoryView } from "../lib/content-types";
+import { focusFromUrl, focusSlug, chartStateFromUrl, chartLink, urlWithFocus, copy } from "./share";
 
 const RENDERERS = {
   line: renderLine,
@@ -34,7 +35,11 @@ function writeFocus(v: string | null) {
   try { localStorage.setItem(FOCUS_KEY, v ?? ""); } catch { /* sin almacenamiento: se usa el valor por defecto */ }
 }
 
-let focus = readFocus();
+// Un enlace compartido (?destacar=asturias) manda en esta visita, pero no cambia la preferencia guardada
+const focusSel = document.querySelector<HTMLSelectElement>("select[data-focus-select]");
+const pageLang: Lang = document.documentElement.lang.startsWith("en") ? "en" : "es";
+const fromUrl = focusFromUrl(focusSel);
+let focus = fromUrl !== undefined ? fromUrl : readFocus();
 // `animate`: el redibujado responde a una acción del lector (control o país destacado), no a un cambio de tamaño
 const redraws: ((animate?: boolean) => void)[] = [];
 
@@ -43,6 +48,8 @@ for (const sel of document.querySelectorAll<HTMLSelectElement>("select[data-focu
   sel.addEventListener("change", () => {
     focus = sel.value || null;
     writeFocus(focus);
+    // La barra de direcciones refleja el territorio destacado, para que se pueda copiar tal cual
+    history.replaceState(history.state, "", urlWithFocus(pageLang, focusSlug(sel, focus)));
     document.querySelectorAll<HTMLSelectElement>("select[data-focus-select]").forEach((s) => (s.value = sel.value));
     redraws.forEach((r) => r(true));
   });
@@ -106,6 +113,10 @@ async function mount(fig: HTMLElement) {
   }
   const state: Record<string, string> = {};
   for (const c of cfg.controls ?? []) state[c.dim] = c.default;
+  const defaults = { ...state };
+  // Enlace con estado (?estado=time:2020#id): solo para este gráfico y con opciones que existen
+  const allowed = Object.fromEntries((cfg.controls ?? []).map((c) => [c.dim, c.options ?? Object.keys(chart.dimensions?.[c.dim] ?? {})]));
+  Object.assign(state, chartStateFromUrl(id, allowed));
 
   let lastWidth = 0;
   let appliedView: string | undefined;
@@ -147,12 +158,31 @@ async function mount(fig: HTMLElement) {
 
   buildControls(controls, chart, id, lang, state, () => draw(true));
   redraws.push(draw);
+  // «Copiar enlace»: el gráfico con el territorio destacado y sus controles tal como están
+  const copyBtn = fig.querySelector<HTMLButtonElement>("[data-copy-link]");
+  const copyMsg = fig.querySelector<HTMLElement>("[data-copy-msg]");
+  if (copyBtn) {
+    // Solo cambia el texto visible; el nombre completo («Copiar enlace a VI-D1») lo da el span oculto
+    const labelEl = copyBtn.querySelector<HTMLElement>("[data-copy-label]")!;
+    const label = labelEl.textContent ?? "";
+    let timer = 0;
+    copyBtn.hidden = false;
+    copyBtn.addEventListener("click", async () => {
+      const ok = await copy(chartLink(id, lang, focusSlug(focusSel, focus), state, defaults));
+      const msg = ok ? copyBtn.dataset.done! : copyBtn.dataset.fail!;
+      labelEl.textContent = msg;
+      if (copyMsg) copyMsg.textContent = msg;
+      clearTimeout(timer);
+      timer = window.setTimeout(() => { labelEl.textContent = label; if (copyMsg) copyMsg.textContent = ""; }, 2000);
+    });
+  }
   fig.addEventListener("story:view", () => draw(true));
   // Predicción: al ver el dato, el gráfico aparece (en el año de la pregunta) con la estimación marcada y un
   // veredicto, anunciado con aria-live. La frase del dato viene del bloque (data-answer).
   const verdict = fig.querySelector<HTMLElement>("[data-guess-verdict]");
   const onGuess = () => {
-    if (guessTime && state.time !== guessTime) {
+    // Con estimación, el gráfico pasa al año de la pregunta; sin ella («Ver sin estimar»), se respeta el estado
+    if (fig.dataset.guess && guessTime && state.time !== guessTime) {
       state.time = guessTime;
       controls.querySelectorAll<HTMLButtonElement>(".seg button[data-dim]").forEach((b) =>
         b.setAttribute("aria-checked", String(state[b.dataset.dim!] === b.dataset.opt)));
