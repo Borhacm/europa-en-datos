@@ -3,12 +3,12 @@
  "lens": "dentro",
  "theme": "educacion",
  "title": {
-  "es": "El 27,1 % de los universitarios de la UE estudia una carrera CTIM, frente al 32 % fijado para 2030; las mujeres son el 32,2 % y ningún país llega a dos de cada cinco",
-  "en": "27.1% of university students in the EU are enrolled in STEM, against the 32% set for 2030; women make up 32.2% and no country reaches two in five"
+  "es": "El 27,1 % de los universitarios de la UE estudia una carrera CTIM, frente al 32 % fijado para 2030",
+  "en": "27.1% of university students in the EU are enrolled in STEM, against the 32% set for 2030"
  },
  "subtitle": {
-  "es": "Estudiantes de educación terciaria en ciencias, matemáticas, informática e ingenierías, en % del total de estudiantes terciarios, 2024",
-  "en": "Tertiary students in science, mathematics, ICT and engineering, as % of all tertiary students, 2024"
+  "es": "Estudiantes de educación terciaria en ciencias, matemáticas, informática e ingenierías, en % del total de estudiantes terciarios, 2024. Las mujeres son el 32,2 % de los estudiantes CTIM; ningún país llega a dos de cada cinco",
+  "en": "Tertiary students in science, mathematics, ICT and engineering, as % of all tertiary students, 2024. Women make up 32.2% of STEM students; no country reaches two in five"
  },
  "unit": {
   "es": "% de los estudiantes terciarios",

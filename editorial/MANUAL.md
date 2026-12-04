@@ -72,6 +72,9 @@ Mira un ejemplo antes de empezar: `pipeline/charts/notas/n01_vivienda.py` (nota)
 
 Cada gráfico lleva título y subtítulo en ES y EN, unidad, fuente con licencia, notas metodológicas (qué mide, qué falta, qué no se puede comparar) y las filas. El título es una frase que dice el hallazgo principal.
 
+- **Titular corto: como mucho 110 caracteres**, en español y en inglés (`npm run check` avisa por encima de 110 y falla por encima de 150). Un hallazgo con una o dos cifras; la segunda cifra, el periodo o la referencia («en España, 80 %», «en la UE, …») van al subtítulo.
+- **Notas: la primera dice qué se mide**, en una o dos frases. Lo demás (método, rupturas de serie, excepciones, lo que no se puede comparar) va después: en la web, si hay más de una nota y pasan de 240 caracteres entre todas, se pliegan bajo «Cómo se ha calculado». Las descargas (CSV, ficha) llevan todas.
+
 Genera solo lo tuyo:
 
 ```bash
@@ -143,6 +146,7 @@ Rellena al final de `editorial/registro/<id>.md` esta lista:
 
 - [ ] Cada pregunta del guion tiene su gráfico o su párrafo con fuente.
 - [ ] Ningún hallazgo se repite en dos miradas ni en otra pieza publicada, y ninguna cifra de titular está en dos gráficos.
+- [ ] Ningún titular pasa de 110 caracteres (en los dos idiomas) y la primera nota de cada gráfico dice qué se mide.
 - [ ] Dos gráficos explicativos o más (di cuáles).
 - [ ] Ficha de política con enlace oficial, o dos estudios independientes citados en `sources`.
 - [ ] Párrafo de "Lo que no dicen estos datos".

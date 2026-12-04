@@ -142,6 +142,11 @@ def pieza(pid: str, quiet: bool = False) -> int:
         if not c["notes"]["es"]:
             print(f"   AVISO {cid}: sin notas metodológicas")
             problems += 1
+        for lang in ("es", "en"):
+            n = len(c["title"].get(lang, ""))
+            if n > 110:
+                print(f"   AVISO {cid}: titular de {n} caracteres ({lang}); como mucho 110, el resto de la cifra va al subtítulo")
+                problems += 1
     for cid in mine:
         derived = stale_titles(charts[cid])
         if derived:

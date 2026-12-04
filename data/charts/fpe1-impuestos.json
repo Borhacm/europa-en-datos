@@ -3,12 +3,12 @@
  "lens": "elige",
  "theme": "finanzas",
  "title": {
-  "es": "La UE recauda en impuestos 13 puntos de PIB más que EE. UU.; la diferencia está en las cotizaciones sociales y los impuestos sobre el consumo, no en los de la renta",
-  "en": "The EU collects 13 points of GDP more in taxes than the US; the gap lies in social contributions and consumption taxes, not in income taxes"
+  "es": "La UE recauda en impuestos 13 puntos de PIB más que EE. UU.; la diferencia no está en los de la renta",
+  "en": "The EU collects 13 points of GDP more in taxes than the US; the gap is not in income taxes"
  },
  "subtitle": {
-  "es": "Ingresos tributarios de las administraciones públicas por tipo de impuesto, en % del PIB, 2023",
-  "en": "General government tax revenue by type of tax, as % of GDP, 2023"
+  "es": "Ingresos tributarios de las administraciones públicas por tipo de impuesto, en % del PIB, 2023. La diferencia está en las cotizaciones sociales y los impuestos sobre el consumo",
+  "en": "General government tax revenue by type of tax, as % of GDP, 2023. The gap lies in social contributions and consumption taxes"
  },
  "unit": {
   "es": "% del PIB",

@@ -3,12 +3,12 @@
  "lens": "elige",
  "theme": "educacion",
  "title": {
-  "es": "En la UE trabaja el 88,4 % de los jóvenes con estudios superiores y el 56,5 % de los que no pasaron de la secundaria obligatoria; en Eslovaquia, la distancia es de 58 puntos",
-  "en": "In the EU, 88.4% of young people with tertiary education are in work, against 56.5% of those with lower secondary at most; in Slovakia, the gap is 58 points"
+  "es": "Con título superior trabaja el 88,4 % de los jóvenes de la UE; con solo la secundaria obligatoria, el 56,5 %",
+  "en": "In the EU, 88.4% of young tertiary graduates are in work, against 56.5% of those with lower secondary at most"
  },
  "subtitle": {
-  "es": "Tasa de empleo de las personas de 20 a 34 años que ya no estudian, por nivel de estudios, en %, 2025",
-  "en": "Employment rate of people aged 20 to 34 no longer in education, by educational attainment, in %, 2025"
+  "es": "Tasa de empleo de las personas de 20 a 34 años que ya no estudian, por nivel de estudios, en %, 2025. En Eslovaquia, la distancia es de 58 puntos",
+  "en": "Employment rate of people aged 20 to 34 no longer in education, by educational attainment, in %, 2025. In Slovakia, the gap is 58 points"
  },
  "unit": {
   "es": "% con empleo",
