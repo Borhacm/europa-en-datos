@@ -4,11 +4,10 @@ import { renderLine } from "./charts/line";
 import { renderRank, renderPaired, renderDumbbell } from "./charts/bars";
 import { renderStack } from "./charts/stack";
 import { renderMap } from "./charts/map";
-import { snapshot, morph, rovingFocus } from "./charts/motion";
+import { snapshot, morph, rovingFocus, focusFromUrl, focusSlug, chartStateFromUrl, chartLink, urlWithFocus, copy } from "@bocalma/ds/dataviz";
 import type { StoryView } from "../lib/content-types";
 import { renderChoropleth } from "./charts/choropleth";
 import { mapKind, loadMapGeo } from "./charts/mapgeo";
-import { focusFromUrl, focusSlug, chartStateFromUrl, chartLink, urlWithFocus, copy } from "./share";
 
 const RENDERERS = {
   line: renderLine,
