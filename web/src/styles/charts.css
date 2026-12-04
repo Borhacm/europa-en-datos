@@ -11,6 +11,7 @@
 .series.context.hovered .line { stroke: var(--ink); stroke-width: 2; opacity: 1; }
 
 .end-label { font-size: 14px; }
+.annotation-label { fill: var(--ink); font-size: 13px; font-weight: 600; paint-order: stroke; stroke: var(--paper); stroke-width: 4px; stroke-linejoin: round; }
 .end-name { fill: var(--ink-2); font-weight: 500; }
 .end-value { fill: var(--ink); font-weight: 700; font-variant-numeric: tabular-nums; }
 
