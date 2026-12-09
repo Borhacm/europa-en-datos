@@ -46,9 +46,27 @@ const theme: Theme = {
     dentro: {
       lede: { es: "Entre los 27, el peso de las renovables va de casi dos tercios a una séptima parte, y la industria de unos países paga la luz a varias veces el precio de la de otros.", en: "Across the 27, the share of renewables ranges from almost two thirds to one seventh, and industry in some countries pays several times as much for power as in others." },
       body: [
+        // Predicción del lector: estima el dato de su país antes de ver el gráfico; el párrafo con las cifras va después
+        {
+          fig: "end1-renovables-paises",
+          code: "D1",
+          guess: {
+            question: {
+              es: "¿Qué parte de la energía que consume tu país crees que es renovable?",
+              en: "What share of the energy your country uses do you think is renewable?",
+            },
+            max: 70,
+            step: 0.5,
+            tolerance: 3,
+            time: "2024",
+            answer: {
+              es: "En {geo}, en 2024, era el {value} %[ (en la UE, el {ref} %)].",
+              en: "In {geo}, in 2024, it was {value}%[ (EU: {ref}%)].",
+            },
+          },
+        },
         p("Cinco países superan ya el objetivo de renovables que la UE se ha fijado para 2030: Suecia (62,9 %), Finlandia (52,1 %), Dinamarca (46,5 %), Letonia (45,5 %) y Austria (43 %). En el otro extremo están Bélgica (14,3 %), Luxemburgo (14,7 %) e Irlanda (16,1 %). España, con un 25,4 %, está prácticamente en la media de la UE, y en 2004 estaba en el 8,3 %. Entre 2014 y 2024, Dinamarca es el país que más ha avanzado (17,2 puntos); Croacia, el único que ha retrocedido.",
           "Five countries already exceed the renewables target the EU has set for 2030: Sweden (62.9%), Finland (52.1%), Denmark (46.5%), Latvia (45.5%) and Austria (43%). At the other end are Belgium (14.3%), Luxembourg (14.7%) and Ireland (16.1%). Spain, at 25.4%, is practically at the EU average, up from 8.3% in 2004. Between 2014 and 2024, Denmark made the most progress (17.2 points); Croatia is the only country that went backwards."),
-        { fig: "end1-renovables-paises", code: "D1" },
         p("Como contaba la nota N04 con la luz de los hogares, el precio de la electricidad cambia mucho de un país a otro. Para la industria, en el segundo semestre de 2025 iba de 6,74 céntimos por kWh en Finlandia y 8,52 en Suecia a 23,66 en Chipre y 21,87 en Irlanda. En Alemania, 19,22. Desde el primer semestre de 2021 se ha encarecido en los 27 países: en Hungría, un 119,9 %, más del doble; en Malta, solo un 0,9 %. España es el cuarto país más barato, con 11,91 céntimos, un 35,8 % más que en 2021.",
           "As note N04 showed for household electricity, power prices vary widely from country to country. For industry, in the second half of 2025 they ranged from 6.74 cents per kWh in Finland and 8.52 in Sweden to 23.66 in Cyprus and 21.87 in Ireland. In Germany, 19.22. Since the first half of 2021 they have risen in all 27 countries: in Hungary by 119.9%, more than doubling; in Malta by just 0.9%. Spain is the fourth cheapest country, at 11.91 cents, 35.8% more than in 2021."),
         { fig: "end2-precio-industria-paises", code: "D2" },
