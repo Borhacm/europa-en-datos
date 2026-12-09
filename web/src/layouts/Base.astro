@@ -11,15 +11,18 @@ interface Props {
   section?: Section;
   title?: string;
   description?: string;
+  /** Clave de la imagen para compartir (/og/<idioma>/<clave>.png, ver lib/og-specs.ts) */
+  image?: string;
 }
 
-const { lang, path, section, title, description } = Astro.props;
+const { lang, path, section, title, description, image = "default" } = Astro.props;
 const t = ui[lang];
 const other: Lang = lang === "es" ? "en" : "es";
 const fullTitle = title ? `${title} | ${t.siteName}` : t.siteName;
 const desc = description ?? t.siteDescription;
 const site = Astro.site ?? new URL("https://europa.bocal.online");
 const canonical = new URL(path[lang], site);
+const ogImage = new URL(`/og/${lang}/${image}.png`, site);
 ---
 <!doctype html>
 <html lang={lang}>
@@ -39,7 +42,11 @@ const canonical = new URL(path[lang], site);
     <meta property="og:description" content={desc} />
     <meta property="og:url" content={canonical} />
     <meta property="og:locale" content={lang === "es" ? "es_ES" : "en_GB"} />
-    <meta name="twitter:card" content="summary" />
+    <meta property="og:image" content={ogImage} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content={fullTitle} />
+    <meta name="twitter:card" content="summary_large_image" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
