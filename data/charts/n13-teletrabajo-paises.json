@@ -1,0 +1,736 @@
+{
+ "id": "n13-teletrabajo-paises",
+ "lens": "dentro",
+ "theme": "empleo",
+ "title": {
+  "es": "En los Países Bajos, el 56,1 % de los ocupados trabaja desde casa al menos a veces; en Rumanía, el 3,6 %",
+  "en": "In the Netherlands, 56.1% of employed people work from home at least sometimes; in Romania, 3.6%"
+ },
+ "subtitle": {
+  "es": "Ocupados de 20 a 64 años que trabajan desde casa, en % del total de ocupados, 2025. UE: 8,9 % habitualmente y 14,4 % a veces",
+  "en": "Employed people aged 20 to 64 working from home, as % of all employed people, 2025. EU: 8.9% usually and 14.4% sometimes"
+ },
+ "unit": {
+  "es": "% de los ocupados",
+  "en": "% of employed people"
+ },
+ "source": {
+  "name": "Eurostat",
+  "dataset": "lfsa_ehomp",
+  "url": "https://ec.europa.eu/eurostat/databrowser/view/lfsa_ehomp/default/table",
+  "license": "CC BY 4.0"
+ },
+ "notes": {
+  "es": [
+   "Ocupados de 20 a 64 años que trabajan desde casa, en % del total de ocupados, según la encuesta de población activa (EU-LFS). «Habitualmente» es la mitad o más de los días trabajados en las cuatro semanas anteriores a la entrevista; «a veces», menos de la mitad, pero al menos una hora.",
+   "Las diferencias entre países no solo dependen de leyes o de empresas: pesa mucho cuánta gente trabaja en oficinas y servicios, donde se puede trabajar desde casa, y cuánta en la industria, el comercio, la agricultura o la hostelería, donde casi no.",
+   "«Al menos a veces» es la suma de «habitualmente» y «a veces», calculada aquí con los valores publicados por Eurostat, redondeados a una décima.",
+   "En España y Francia, Eurostat marca la definición como distinta de la común (marca «d»). Dinamarca (2023), Bulgaria y Francia (2024) tienen ruptura de serie (marca «b»)."
+  ],
+  "en": [
+   "Employed people aged 20 to 64 who work from home, as % of all employed people, from the EU Labour Force Survey (EU-LFS). \"Usually\" means half or more of the days worked in the four weeks before the interview; \"sometimes\" means less than half, but at least one hour.",
+   "Differences between countries do not depend only on laws or employers: what matters a lot is how many people work in offices and services, where working from home is possible, and how many in industry, retail, farming or hospitality, where it hardly is.",
+   "\"At least sometimes\" is the sum of \"usually\" and \"sometimes\", calculated here from the values published by Eurostat, rounded to one decimal place.",
+   "For Spain and France, Eurostat flags the definition as different from the common one (flag \"d\"). Denmark (2023), Bulgaria and France (2024) have breaks in series (flag \"b\")."
+  ]
+ },
+ "retrieved": "2026-12-15",
+ "geos": {
+  "AUT": {
+   "es": "Austria",
+   "en": "Austria",
+   "eu": true,
+   "aggregate": false
+  },
+  "BEL": {
+   "es": "Bélgica",
+   "en": "Belgium",
+   "eu": true,
+   "aggregate": false
+  },
+  "BGR": {
+   "es": "Bulgaria",
+   "en": "Bulgaria",
+   "eu": true,
+   "aggregate": false
+  },
+  "CYP": {
+   "es": "Chipre",
+   "en": "Cyprus",
+   "eu": true,
+   "aggregate": false
+  },
+  "CZE": {
+   "es": "Chequia",
+   "en": "Czechia",
+   "eu": true,
+   "aggregate": false
+  },
+  "DEU": {
+   "es": "Alemania",
+   "en": "Germany",
+   "eu": true,
+   "aggregate": false
+  },
+  "DNK": {
+   "es": "Dinamarca",
+   "en": "Denmark",
+   "eu": true,
+   "aggregate": false
+  },
+  "ESP": {
+   "es": "España",
+   "en": "Spain",
+   "eu": true,
+   "aggregate": false
+  },
+  "EST": {
+   "es": "Estonia",
+   "en": "Estonia",
+   "eu": true,
+   "aggregate": false
+  },
+  "EU27": {
+   "es": "Unión Europea",
+   "en": "European Union",
+   "eu": true,
+   "aggregate": true
+  },
+  "FIN": {
+   "es": "Finlandia",
+   "en": "Finland",
+   "eu": true,
+   "aggregate": false
+  },
+  "FRA": {
+   "es": "Francia",
+   "en": "France",
+   "eu": true,
+   "aggregate": false
+  },
+  "GRC": {
+   "es": "Grecia",
+   "en": "Greece",
+   "eu": true,
+   "aggregate": false
+  },
+  "HRV": {
+   "es": "Croacia",
+   "en": "Croatia",
+   "eu": true,
+   "aggregate": false
+  },
+  "HUN": {
+   "es": "Hungría",
+   "en": "Hungary",
+   "eu": true,
+   "aggregate": false
+  },
+  "IRL": {
+   "es": "Irlanda",
+   "en": "Ireland",
+   "eu": true,
+   "aggregate": false
+  },
+  "ITA": {
+   "es": "Italia",
+   "en": "Italy",
+   "eu": true,
+   "aggregate": false
+  },
+  "LTU": {
+   "es": "Lituania",
+   "en": "Lithuania",
+   "eu": true,
+   "aggregate": false
+  },
+  "LUX": {
+   "es": "Luxemburgo",
+   "en": "Luxembourg",
+   "eu": true,
+   "aggregate": false
+  },
+  "LVA": {
+   "es": "Letonia",
+   "en": "Latvia",
+   "eu": true,
+   "aggregate": false
+  },
+  "MLT": {
+   "es": "Malta",
+   "en": "Malta",
+   "eu": true,
+   "aggregate": false
+  },
+  "NLD": {
+   "es": "Países Bajos",
+   "en": "Netherlands",
+   "eu": true,
+   "aggregate": false
+  },
+  "POL": {
+   "es": "Polonia",
+   "en": "Poland",
+   "eu": true,
+   "aggregate": false
+  },
+  "PRT": {
+   "es": "Portugal",
+   "en": "Portugal",
+   "eu": true,
+   "aggregate": false
+  },
+  "ROU": {
+   "es": "Rumanía",
+   "en": "Romania",
+   "eu": true,
+   "aggregate": false
+  },
+  "SVK": {
+   "es": "Eslovaquia",
+   "en": "Slovakia",
+   "eu": true,
+   "aggregate": false
+  },
+  "SVN": {
+   "es": "Eslovenia",
+   "en": "Slovenia",
+   "eu": true,
+   "aggregate": false
+  },
+  "SWE": {
+   "es": "Suecia",
+   "en": "Sweden",
+   "eu": true,
+   "aggregate": false
+  }
+ },
+ "dimensions": {
+  "frequenc": {
+   "ALM": {
+    "es": "Al menos a veces",
+    "en": "At least sometimes"
+   },
+   "USU": {
+    "es": "Habitualmente",
+    "en": "Usually"
+   },
+   "SMT": {
+    "es": "A veces",
+    "en": "Sometimes"
+   }
+  }
+ },
+ "rows": [
+  {
+   "geo": "AUT",
+   "time": "2025",
+   "frequenc": "ALM",
+   "value": 29.4
+  },
+  {
+   "geo": "BEL",
+   "time": "2025",
+   "frequenc": "ALM",
+   "value": 37.8
+  },
+  {
+   "geo": "BGR",
+   "time": "2025",
+   "frequenc": "ALM",
+   "value": 4.0
+  },
+  {
+   "geo": "CYP",
+   "time": "2025",
+   "frequenc": "ALM",
+   "value": 14.5
+  },
+  {
+   "geo": "CZE",
+   "time": "2025",
+   "frequenc": "ALM",
+   "value": 17.0
+  },
+  {
+   "geo": "DEU",
+   "time": "2025",
+   "frequenc": "ALM",
+   "value": 25.2
+  },
+  {
+   "geo": "DNK",
+   "time": "2025",
+   "frequenc": "ALM",
+   "value": 42.9
+  },
+  {
+   "geo": "ESP",
+   "time": "2025",
+   "frequenc": "ALM",
+   "value": 15.8,
+   "flag": "d"
+  },
+  {
+   "geo": "EST",
+   "time": "2025",
+   "frequenc": "ALM",
+   "value": 28.7
+  },
+  {
+   "geo": "EU27",
+   "time": "2025",
+   "frequenc": "ALM",
+   "value": 23.3
+  },
+  {
+   "geo": "FIN",
+   "time": "2025",
+   "frequenc": "ALM",
+   "value": 42.5
+  },
+  {
+   "geo": "FRA",
+   "time": "2025",
+   "frequenc": "ALM",
+   "value": 36.2,
+   "flag": "d"
+  },
+  {
+   "geo": "GRC",
+   "time": "2025",
+   "frequenc": "ALM",
+   "value": 6.7
+  },
+  {
+   "geo": "HRV",
+   "time": "2025",
+   "frequenc": "ALM",
+   "value": 14.1
+  },
+  {
+   "geo": "HUN",
+   "time": "2025",
+   "frequenc": "ALM",
+   "value": 9.8
+  },
+  {
+   "geo": "IRL",
+   "time": "2025",
+   "frequenc": "ALM",
+   "value": 37.0
+  },
+  {
+   "geo": "ITA",
+   "time": "2025",
+   "frequenc": "ALM",
+   "value": 8.2
+  },
+  {
+   "geo": "LTU",
+   "time": "2025",
+   "frequenc": "ALM",
+   "value": 12.7
+  },
+  {
+   "geo": "LUX",
+   "time": "2025",
+   "frequenc": "ALM",
+   "value": 43.3
+  },
+  {
+   "geo": "LVA",
+   "time": "2025",
+   "frequenc": "ALM",
+   "value": 12.6
+  },
+  {
+   "geo": "MLT",
+   "time": "2025",
+   "frequenc": "ALM",
+   "value": 27.1
+  },
+  {
+   "geo": "NLD",
+   "time": "2025",
+   "frequenc": "ALM",
+   "value": 56.1
+  },
+  {
+   "geo": "POL",
+   "time": "2025",
+   "frequenc": "ALM",
+   "value": 16.3
+  },
+  {
+   "geo": "PRT",
+   "time": "2025",
+   "frequenc": "ALM",
+   "value": 21.4
+  },
+  {
+   "geo": "ROU",
+   "time": "2025",
+   "frequenc": "ALM",
+   "value": 3.6
+  },
+  {
+   "geo": "SVK",
+   "time": "2025",
+   "frequenc": "ALM",
+   "value": 16.9
+  },
+  {
+   "geo": "SVN",
+   "time": "2025",
+   "frequenc": "ALM",
+   "value": 19.3
+  },
+  {
+   "geo": "SWE",
+   "time": "2025",
+   "frequenc": "ALM",
+   "value": 45.9
+  },
+  {
+   "geo": "AUT",
+   "time": "2025",
+   "value": 18.3,
+   "frequenc": "SMT"
+  },
+  {
+   "geo": "BEL",
+   "time": "2025",
+   "value": 24.3,
+   "frequenc": "SMT"
+  },
+  {
+   "geo": "BGR",
+   "time": "2025",
+   "value": 2.6,
+   "frequenc": "SMT"
+  },
+  {
+   "geo": "CYP",
+   "time": "2025",
+   "value": 10.2,
+   "frequenc": "SMT"
+  },
+  {
+   "geo": "CZE",
+   "time": "2025",
+   "value": 10.4,
+   "frequenc": "SMT"
+  },
+  {
+   "geo": "DEU",
+   "time": "2025",
+   "value": 11.9,
+   "frequenc": "SMT"
+  },
+  {
+   "geo": "DNK",
+   "time": "2025",
+   "value": 35.0,
+   "frequenc": "SMT"
+  },
+  {
+   "geo": "ESP",
+   "time": "2025",
+   "value": 7.8,
+   "frequenc": "SMT",
+   "flag": "d"
+  },
+  {
+   "geo": "EST",
+   "time": "2025",
+   "value": 17.0,
+   "frequenc": "SMT"
+  },
+  {
+   "geo": "EU27",
+   "time": "2025",
+   "value": 14.4,
+   "frequenc": "SMT"
+  },
+  {
+   "geo": "FIN",
+   "time": "2025",
+   "value": 21.6,
+   "frequenc": "SMT"
+  },
+  {
+   "geo": "FRA",
+   "time": "2025",
+   "value": 24.9,
+   "frequenc": "SMT",
+   "flag": "d"
+  },
+  {
+   "geo": "GRC",
+   "time": "2025",
+   "value": 4.4,
+   "frequenc": "SMT"
+  },
+  {
+   "geo": "HRV",
+   "time": "2025",
+   "value": 9.3,
+   "frequenc": "SMT"
+  },
+  {
+   "geo": "HUN",
+   "time": "2025",
+   "value": 5.7,
+   "frequenc": "SMT"
+  },
+  {
+   "geo": "IRL",
+   "time": "2025",
+   "value": 17.2,
+   "frequenc": "SMT"
+  },
+  {
+   "geo": "ITA",
+   "time": "2025",
+   "value": 5.5,
+   "frequenc": "SMT"
+  },
+  {
+   "geo": "LTU",
+   "time": "2025",
+   "value": 7.5,
+   "frequenc": "SMT"
+  },
+  {
+   "geo": "LUX",
+   "time": "2025",
+   "value": 32.1,
+   "frequenc": "SMT"
+  },
+  {
+   "geo": "LVA",
+   "time": "2025",
+   "value": 4.1,
+   "frequenc": "SMT"
+  },
+  {
+   "geo": "MLT",
+   "time": "2025",
+   "value": 13.7,
+   "frequenc": "SMT"
+  },
+  {
+   "geo": "NLD",
+   "time": "2025",
+   "value": 44.1,
+   "frequenc": "SMT"
+  },
+  {
+   "geo": "POL",
+   "time": "2025",
+   "value": 10.2,
+   "frequenc": "SMT"
+  },
+  {
+   "geo": "PRT",
+   "time": "2025",
+   "value": 12.5,
+   "frequenc": "SMT"
+  },
+  {
+   "geo": "ROU",
+   "time": "2025",
+   "value": 2.3,
+   "frequenc": "SMT"
+  },
+  {
+   "geo": "SVK",
+   "time": "2025",
+   "value": 9.6,
+   "frequenc": "SMT"
+  },
+  {
+   "geo": "SVN",
+   "time": "2025",
+   "value": 12.0,
+   "frequenc": "SMT"
+  },
+  {
+   "geo": "SWE",
+   "time": "2025",
+   "value": 33.1,
+   "frequenc": "SMT"
+  },
+  {
+   "geo": "AUT",
+   "time": "2025",
+   "value": 11.1,
+   "frequenc": "USU"
+  },
+  {
+   "geo": "BEL",
+   "time": "2025",
+   "value": 13.5,
+   "frequenc": "USU"
+  },
+  {
+   "geo": "BGR",
+   "time": "2025",
+   "value": 1.4,
+   "frequenc": "USU"
+  },
+  {
+   "geo": "CYP",
+   "time": "2025",
+   "value": 4.3,
+   "frequenc": "USU"
+  },
+  {
+   "geo": "CZE",
+   "time": "2025",
+   "value": 6.6,
+   "frequenc": "USU"
+  },
+  {
+   "geo": "DEU",
+   "time": "2025",
+   "value": 13.3,
+   "frequenc": "USU"
+  },
+  {
+   "geo": "DNK",
+   "time": "2025",
+   "value": 7.9,
+   "frequenc": "USU"
+  },
+  {
+   "geo": "ESP",
+   "time": "2025",
+   "value": 8.0,
+   "frequenc": "USU",
+   "flag": "d"
+  },
+  {
+   "geo": "EST",
+   "time": "2025",
+   "value": 11.7,
+   "frequenc": "USU"
+  },
+  {
+   "geo": "EU27",
+   "time": "2025",
+   "value": 8.9,
+   "frequenc": "USU"
+  },
+  {
+   "geo": "FIN",
+   "time": "2025",
+   "value": 20.9,
+   "frequenc": "USU"
+  },
+  {
+   "geo": "FRA",
+   "time": "2025",
+   "value": 11.3,
+   "frequenc": "USU",
+   "flag": "d"
+  },
+  {
+   "geo": "GRC",
+   "time": "2025",
+   "value": 2.3,
+   "frequenc": "USU"
+  },
+  {
+   "geo": "HRV",
+   "time": "2025",
+   "value": 4.8,
+   "frequenc": "USU"
+  },
+  {
+   "geo": "HUN",
+   "time": "2025",
+   "value": 4.1,
+   "frequenc": "USU"
+  },
+  {
+   "geo": "IRL",
+   "time": "2025",
+   "value": 19.8,
+   "frequenc": "USU"
+  },
+  {
+   "geo": "ITA",
+   "time": "2025",
+   "value": 2.7,
+   "frequenc": "USU"
+  },
+  {
+   "geo": "LTU",
+   "time": "2025",
+   "value": 5.2,
+   "frequenc": "USU"
+  },
+  {
+   "geo": "LUX",
+   "time": "2025",
+   "value": 11.2,
+   "frequenc": "USU"
+  },
+  {
+   "geo": "LVA",
+   "time": "2025",
+   "value": 8.5,
+   "frequenc": "USU"
+  },
+  {
+   "geo": "MLT",
+   "time": "2025",
+   "value": 13.4,
+   "frequenc": "USU"
+  },
+  {
+   "geo": "NLD",
+   "time": "2025",
+   "value": 12.0,
+   "frequenc": "USU"
+  },
+  {
+   "geo": "POL",
+   "time": "2025",
+   "value": 6.1,
+   "frequenc": "USU"
+  },
+  {
+   "geo": "PRT",
+   "time": "2025",
+   "value": 8.9,
+   "frequenc": "USU"
+  },
+  {
+   "geo": "ROU",
+   "time": "2025",
+   "value": 1.3,
+   "frequenc": "USU"
+  },
+  {
+   "geo": "SVK",
+   "time": "2025",
+   "value": 7.3,
+   "frequenc": "USU"
+  },
+  {
+   "geo": "SVN",
+   "time": "2025",
+   "value": 7.3,
+   "frequenc": "USU"
+  },
+  {
+   "geo": "SWE",
+   "time": "2025",
+   "value": 12.8,
+   "frequenc": "USU"
+  }
+ ]
+}
