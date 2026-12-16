@@ -1,4 +1,6 @@
 ---
+import "@bocalma/ds/tokens.css";
+import "@bocalma/ds/dataviz.css";
 import "../styles/global.css";
 import Mark from "../components/Mark.astro";
 import Consent from "../components/Consent.astro";
@@ -25,7 +27,7 @@ const canonical = new URL(path[lang], site);
 const ogImage = new URL(`/og/${lang}/${image}.png`, site);
 ---
 <!doctype html>
-<html lang={lang}>
+<html lang={lang} data-theme="europa-en-datos" data-mode="system">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -35,6 +37,7 @@ const ogImage = new URL(`/og/${lang}/${image}.png`, site);
     <link rel="alternate" hreflang={lang} href={canonical} />
     <link rel="alternate" hreflang={other} href={new URL(path[other], site)} />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="color-scheme" content="light dark" />
     <meta name="theme-color" content="#f5f7fa" media="(prefers-color-scheme: light)" />
     <meta name="theme-color" content="#0e1628" media="(prefers-color-scheme: dark)" />
     <meta property="og:type" content="website" />
@@ -89,6 +92,9 @@ const ogImage = new URL(`/og/${lang}/${image}.png`, site);
       </div>
     </footer>
     <Consent lang={lang} />
+    <script>
+      import "../scripts/analytics.ts";
+    </script>
   </body>
 </html>
 
