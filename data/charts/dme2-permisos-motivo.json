@@ -3,12 +3,12 @@
  "lens": "elige",
  "theme": "demografia",
  "title": {
-  "es": "Uno de cada tres primeros permisos de residencia de la UE se da por trabajo (33,6 %) y el 28,1 %, por motivos familiares; en 10 países, el trabajo supera la mitad",
-  "en": "One in three first residence permits in the EU is issued for work (33.6%) and 28.1% for family reasons; in 10 countries, work accounts for more than half"
+  "es": "Uno de cada tres primeros permisos de residencia de la UE se da por trabajo (33,6 %) y el 28,1 %, por familia",
+  "en": "One in three first residence permits in the EU is issued for work (33.6%) and 28.1% for family reasons"
  },
  "subtitle": {
-  "es": "Primeros permisos de residencia a ciudadanos de fuera de la UE por motivo, en % del total, 2025",
-  "en": "First residence permits issued to non-EU citizens by reason, as % of the total, 2025"
+  "es": "Primeros permisos de residencia a ciudadanos de fuera de la UE por motivo, en % del total, 2025. En 10 países, el trabajo supera la mitad",
+  "en": "First residence permits issued to non-EU citizens by reason, as % of the total, 2025. In 10 countries, work accounts for more than half"
  },
  "unit": {
   "es": "% de los primeros permisos",

@@ -11,7 +11,7 @@ const theme: Theme = {
   status: "published",
   order: 7,
   published: "2026-10-09",
-  updated: "2026-10-20",
+  updated: "2026-12-04",
   dek: {
     es: "La vivienda ha subido menos en la zona del euro que en EE. UU., y los alquileres también. Casi siete de cada diez europeos viven en una casa propia, pero quien alquila a precio de mercado carga con mucho más gasto, y entre países las diferencias en coste y espacio son enormes.",
     en: "Housing has risen less in the euro area than in the US, and so have rents. Almost seven in ten Europeans live in a home they own, but those renting at market prices bear far higher costs, and the gaps between countries in cost and space are huge.",
@@ -46,9 +46,28 @@ const theme: Theme = {
     dentro: {
       lede: { es: "Detrás de la media europea hay países donde la vivienda ahoga y otros donde falta espacio.", en: "Behind the European average are countries where housing costs crush households and others where space runs short." },
       body: [
+        // Predicción del lector: estima el dato de su país antes de ver el gráfico; el párrafo con las cifras va
+        // después, para no dar la respuesta
+        {
+          fig: "vid1-sobrecarga",
+          code: "D1",
+          guess: {
+            question: {
+              es: "¿Qué parte de la población de tu país crees que vive en un hogar que dedica más del 40 % de sus ingresos a la vivienda?",
+              en: "What share of people in your country do you think live in a household that spends more than 40% of its income on housing?",
+            },
+            max: 40,
+            step: 0.5,
+            tolerance: 1.5,
+            time: "2025",
+            answer: {
+              es: "En {geo}, en 2025, era el {value} %[ (en la UE, el {ref} %)].",
+              en: "In {geo}, in 2025, it was {value}%[ (EU: {ref}%)].",
+            },
+          },
+        },
         p("En 2025, el 7,7 % de la población de la UE vivía en un hogar que dedica más del 40 % de sus ingresos a la vivienda, frente al 11,2 % de 2015. Grecia es el caso extremo: el 26,4 %, aunque en 2015 era el 45,5 %. Le siguen Dinamarca, con un dato afectado por un cambio de método, y Alemania (11,2 %). En Chipre es el 2,4 %, y en Croacia, el 3,2 %. España, con un 7,2 %, es el octavo país con la proporción más alta.",
           "In 2025, 7.7% of the EU population lived in a household spending more than 40% of its income on housing, down from 11.2% in 2015. Greece is the extreme case: 26.4%, although in 2015 it was 45.5%. It is followed by Denmark, whose figure is affected by a change in method, and Germany (11.2%). In Cyprus it is 2.4%, and in Croatia, 3.2%. Spain, at 7.2%, has the eighth highest share."),
-        { fig: "vid1-sobrecarga", code: "D1" },
         p("El otro problema es el espacio. En 2025, el 16,8 % de los europeos vivía en una casa con menos habitaciones de las que necesita su hogar. En Rumanía era el 40,4 %, y en Letonia, el 38,9 %; en Chipre, el 2,2 %, y en los Países Bajos, el 4,1 %. Ser propietario no evita el hacinamiento: de los ocho países con más propietarios, siete tienen más hacinamiento que la media de la UE; la excepción es Hungría. En España está por debajo de la media, pero ha subido del 5 % en 2010 al 9,5 %.",
           "The other problem is space. In 2025, 16.8% of Europeans lived in a home with fewer rooms than their household needs. In Romania it was 40.4%, and in Latvia, 38.9%; in Cyprus, 2.2%, and in the Netherlands, 4.1%. Owning does not prevent overcrowding: of the eight countries with the most homeowners, seven have more overcrowding than the EU average; the exception is Hungary. In Spain it is below average but has risen from 5% in 2010 to 9.5%."),
         { fig: "vid2-hacinamiento", code: "D2" },

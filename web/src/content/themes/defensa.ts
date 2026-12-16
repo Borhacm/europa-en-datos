@@ -18,9 +18,68 @@ const theme: Theme = {
     gigantes: {
       lede: { es: "La UE gasta en defensa más que China y bastante más que Rusia, aunque lejos de EE. UU. Rusia ha disparado su gasto, pero vende muchas menos armas.", en: "The EU spends more on defence than China and far more than Russia, although well short of the US. Russia has sent its spending soaring, but sells far fewer arms." },
       body: [
-        p("En 2025, los 27 países de la UE gastaron en defensa unos 461.000 millones de dólares, según los datos del SIPRI que publica el Banco Mundial. Es menos de la mitad que EE. UU. (954.400 millones), pero más que China (335.500 millones) y 2,4 veces lo que Rusia (190.400 millones). Desde 2021, el último año antes de la invasión rusa de Ucrania, el gasto de la UE ha subido un 76 % en dólares; el de EE. UU., un 18 %, y el de China, un 17 %. El de Rusia casi se ha triplicado: un 189 % más. EE. UU. gastó en 2025 menos que en 2024, cuando superó el billón de dólares.",
-          "In 2025, the 27 EU countries spent about 461 billion dollars on defence, according to SIPRI data published by the World Bank. That is less than half the US figure (954.4 billion), but more than China (335.5 billion) and 2.4 times Russia (190.4 billion). Since 2021, the last year before Russia's invasion of Ukraine, EU spending has risen 76% in dollars; US spending, 18%, and China's, 17%. Russia's has almost tripled: up 189%. The US spent less in 2025 than in 2024, when it passed a trillion dollars."),
-        { fig: "dfg1-gasto-dolares", code: "G1" },
+        p("En 2025, los 27 países de la UE gastaron en defensa unos 461.000 millones de dólares, según los datos del SIPRI que publica el Banco Mundial: menos de la mitad que EE. UU., más que China y 2,4 veces lo que Rusia. El gráfico lo cuenta en cuatro pasos, desde 2000.",
+          "In 2025, the 27 EU countries spent about 461 billion dollars on defence, according to SIPRI data published by the World Bank: less than half the US figure, more than China and 2.4 times Russia. The chart tells it in four steps, starting in 2000."),
+        // Historia guiada. Cifras de dfg1 (miles de millones de dólares corrientes): UE 2000 120,1 · 2014 207,3 · 2015 177,8 ·
+        // 2021 261,4 · 2023 305,4 · 2025 460,6; China 2000 22,2 · 2014 182,1 · 2015 196,5 · 2023 296,3; Rusia 2021 65,9 ·
+        // 2025 190,4; EE. UU. 2024 1.004,9 · 2025 954,4.
+        {
+          fig: "dfg1-gasto-dolares",
+          code: "G1",
+          story: [
+            {
+              text: {
+                es: "En 2000, la UE gastaba en defensa más de cinco veces lo que China. En 2014, China ya gastaba ocho veces más que en 2000, 182.000 millones de dólares, y casi alcanzaba a la UE (207.000 millones).",
+                en: "In 2000, the EU spent more than five times as much on defence as China. By 2014, China was spending eight times more than in 2000, 182 billion dollars, and had almost caught up with the EU (207 billion).",
+              },
+              view: {
+                series: ["EU27", "CHN"],
+                upto: 2014,
+                marks: [
+                  { series: "CHN", time: 2000, label: { es: "China: 22", en: "China: 22" } },
+                  { series: "CHN", time: 2014, label: { es: "182", en: "182" } },
+                ],
+              },
+            },
+            {
+              text: {
+                es: "En 2015, China superó a la UE y siguió por delante hasta 2022. Desde 2021, el último año antes de la invasión rusa de Ucrania, el gasto de la UE ha subido un 76 %: en 2023 volvió a superar a China, y en 2025 llegó a 461.000 millones.",
+                en: "In 2015, China overtook the EU and stayed ahead until 2022. Since 2021, the last year before Russia's invasion of Ukraine, EU spending has risen 76%: in 2023 it overtook China again, and in 2025 it reached 461 billion.",
+              },
+              view: {
+                series: ["EU27", "CHN"],
+                from: 2010,
+                marks: [
+                  { series: "CHN", time: 2015, label: { es: "China supera a la UE", en: "China overtakes the EU" } },
+                  { series: "EU27", time: 2023, label: { es: "La UE, otra vez por delante", en: "The EU back ahead" } },
+                ],
+              },
+            },
+            {
+              text: {
+                es: "Rusia es la que más ha subido: su gasto casi se ha triplicado, de 66.000 millones de dólares en 2021 a 190.000 millones en 2025. Aun así, la UE gasta 2,4 veces más.",
+                en: "Russia has increased its spending the most: it has almost tripled, from 66 billion dollars in 2021 to 190 billion in 2025. Even so, the EU spends 2.4 times as much.",
+              },
+              view: {
+                series: ["EU27", "CHN", "RUS"],
+                from: 2010,
+                marks: [
+                  { series: "RUS", time: 2021, label: { es: "Rusia: 66", en: "Russia: 66" } },
+                  { series: "RUS", time: 2025, label: { es: "190", en: "190" } },
+                ],
+              },
+            },
+            {
+              text: {
+                es: "EE. UU. sigue muy lejos de todos. En 2024 superó el billón de dólares y en 2025 gastó algo menos, 954.000 millones: más del doble que la UE.",
+                en: "The US remains far ahead of everyone. In 2024 it passed a trillion dollars and in 2025 it spent somewhat less, 954 billion: more than twice the EU.",
+              },
+              view: {
+                marks: [{ series: "USA", time: 2024, label: { es: "Más de un billón", en: "Over a trillion" } }],
+              },
+            },
+          ],
+        },
         { see: { es: "Análisis: el informe Draghi, dos años después, y el gasto en defensa en % del PIB", en: "Analysis: the Draghi report two years on, and defence spending as % of GDP" }, href: { es: "/es/notas/informe-draghi-dos-anos-despues/", en: "/en/notes/draghi-report-two-years-on/" } },
         p("Rusia gasta más, pero ya no vende como antes. Entre 2016 y 2020 exportó casi tantas armas como los 27 países de la UE juntos. Entre 2021 y 2025, un 64 % menos que en esos cinco años, y menos de la cuarta parte que la UE, cuyas exportaciones han crecido un 36 %. EE. UU., el mayor vendedor, ha aumentado las suyas un 27 %, y China, un 11 %.",
           "Russia spends more, but no longer sells as it did. Between 2016 and 2020 it exported almost as many arms as the 27 EU countries together. Between 2021 and 2025, 64% less than in those five years, and less than a quarter of the EU's, whose exports have grown 36%. The US, the largest seller, has increased its exports by 27%, and China by 11%."),

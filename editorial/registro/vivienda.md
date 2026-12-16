@@ -34,3 +34,16 @@ P2 de la auditoría del 19 de octubre: faltaban ficha de política y párrafo de
 - [x] Párrafo de «Lo que no dicen estos datos».
 - [x] Sin repetir N01; se enlaza.
 - [x] Cifras repetidas entre miradas revisadas: umbral y datos distintos.
+
+## Cambios del 4 de diciembre de 2026 (predicción del lector)
+
+- Lente «Dentro de la UE»: antes de ver VI-D1, el lector elige su país (o la UE) y estima qué parte de la población vive en un hogar que dedica más del 40 % de sus ingresos a la vivienda. Al pulsar «Ver el dato», el gráfico aparece en 2025 con su estimación marcada en la fila elegida («Tú: N») y un texto la compara con el dato del JSON (diferencia en puntos; ±1,5 puntos cuenta como «casi exacto»). Se puede ver sin estimar. Sin JavaScript, el gráfico y la tabla se ven como antes. Se mantienen `slug` y `published`; `updated` pasa a 2026-12-04. Datos sin cambios.
+- Mientras el lector no ha respondido se ocultan el título, el subtítulo, el control de año y las notas de D1 (dan la respuesta: Grecia, Chipre, Dinamarca); el párrafo de cifras («En 2025, el 7,7 %…») pasa detrás del gráfico, sin cambios. La entradilla de la lente no da cifras.
+- Arreglo menor: el paso activo de las historias guiadas usaba `--brand`, que no existe en este sitio; pasa a `--eu`.
+
+| Cifra del veredicto | Valor en el JSON (2025) | Gráfico |
+|---|---|---|
+| Dato del país elegido | fila `geo` del país, `time` 2025 (p. ej. Grecia 26,4; España 7,2; Alemania 11,2) | VI-D1 |
+| Referencia de la UE | EU27 2025: 7,7 | VI-D1 |
+
+Versión inglesa revisada: mismas cifras, sin texto en español.

@@ -14,7 +14,7 @@ const EU_STATS = {
   min: { es: "País de la UE con el valor más bajo", en: "EU country with the lowest value" },
 };
 
-function label(chart: ChartData, dim: string, key: string, lang: Lang): string {
+export function label(chart: ChartData, dim: string, key: string, lang: Lang): string {
   if (key === "EU27_min") return EU_STATS.min[lang];
   if (key === "EU27" && chart.rows.some((r) => r.stat === "median")) return EU_STATS.median[lang];
   if (dim === "geo") return chart.geos[key]?.[lang] ?? chart.rows.find((r) => r.geo === key)?.name ?? key;

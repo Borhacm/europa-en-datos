@@ -3,12 +3,12 @@
  "lens": "elige",
  "theme": "empleo",
  "title": {
-  "es": "La mitad de los temporales de la UE lo son porque no encontraron un empleo fijo o porque el puesto solo se ofrecía así; en Alemania, el 40 % se está formando",
-  "en": "Half of the EU's temporary employees are temporary because they could not find a permanent job or the job was only offered that way; in Germany, 40% are in training"
+  "es": "La mitad de los temporales de la UE no encontró un empleo fijo o solo se le ofrecía el puesto así",
+  "en": "Half of the EU's temporary employees could not find a permanent job or were only offered a temporary one"
  },
  "subtitle": {
-  "es": "Motivo principal de tener un contrato temporal, en % de los asalariados temporales de 15 a 64 años, 2025",
-  "en": "Main reason for having a temporary contract, as % of temporary employees aged 15-64, 2025"
+  "es": "Motivo principal de tener un contrato temporal, en % de los asalariados temporales de 15 a 64 años, 2025. En Alemania, el 40 % se está formando",
+  "en": "Main reason for having a temporary contract, as % of temporary employees aged 15-64, 2025. In Germany, 40% are in training"
  },
  "unit": {
   "es": "% de los asalariados temporales",

@@ -77,3 +77,19 @@ Sin cambios en las consultas. Los subtítulos ya recogían los filtros (10 o má
 
 - Títulos nuevos: IA-G2, IA-E1, IA-E2, IA-E3. Notas nuevas: IA-G1.
 - Texto: G1 sin repetir AN02; E1, E2 y E3 sin valoraciones; D4 con la evolución; ficha, límites, enlaces, `sources` y `updated`.
+
+## Cambios del 4 de diciembre de 2026 (historia guiada)
+
+- «Entre dos gigantes»: el primer párrafo de cifras y el gráfico G1 pasan a ser una historia guiada sobre G1, en cinco pasos (el gráfico queda fijo y cambia de estado con cada paso; el cuarto pasa el control a «I+D de las empresas»). Las cifras de Corea del Sur, Alemania y España quedan en un párrafo breve antes del gráfico. Se mantienen `slug` y `published`; `updated` pasa a 2026-12-04. Datos sin cambios.
+
+| Cifra del texto | Valor en el JSON | Gráfico |
+|---|---|---|
+| Corea del Sur 5,1 %, Alemania 3,1 %, España 1,5 % (total, 2024) | 5,125; 3,132; 1,501 | IA-G1 total |
+| UE: del 2,0 % en 2014 al 2,1 % en 2024 | 2,001; 2,129 | IA-G1 total |
+| EE. UU.: del 2,7 % al 3,4 % | 2,709; 3,445 | IA-G1 total |
+| Distancia con la UE de 0,7 a 1,3 puntos | 2,709 − 2,001 = 0,71; 3,445 − 2,129 = 1,32 | IA-G1 total |
+| China: del 2,0 % al 2,7 % | 1,985; 2,693 | IA-G1 total |
+| China supera a la UE desde 2015 | 2015: 2,017 frente a 2,002 (2014: 1,985 frente a 2,001) | IA-G1 total |
+| Empresas: EE. UU. 2,7 %, China 2,1 %, UE 1,4 % (2024) | 2,668; 2,091; 1,406 | IA-G1 empresas |
+
+Versión inglesa revisada: mismas cifras, sin texto en español.

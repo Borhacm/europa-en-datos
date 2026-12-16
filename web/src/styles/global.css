@@ -20,6 +20,8 @@
   --context-strong: var(--ds-viz-context-strong);
   --seq-0: var(--ds-viz-seq-0);
   --seq-1: var(--ds-viz-seq-1);
+  --div-neg: #b5532a;      /* mapas divergentes: valores negativos (dato, no token) */
+  --div-mid: var(--ds-color-bg-subtle);
   /* rampa ordinal validada: 1 = cerrado, 3 = abierto */
   --ord-1: var(--ds-viz-ord-1);
   --ord-2: var(--ds-viz-ord-2);
@@ -41,11 +43,13 @@
   :root[data-mode="system"] {
     --usa: #139a86;
     --chn: #e85555;
+    --div-neg: #e28a62;
   }
 }
 :root[data-mode="dark"] {
   --usa: #139a86;
   --chn: #e85555;
+  --div-neg: #e28a62;
 }
 
 *, *::before, *::after { box-sizing: border-box; }

@@ -11,7 +11,7 @@ const theme: Theme = {
   status: "published",
   order: 1,
   published: "2026-09-24",
-  updated: "2026-10-20",
+  updated: "2026-12-04",
   opener: "models-units",
   dek: {
     es: "La UE adopta la inteligencia artificial más rápido que nunca, pero casi toda la tecnología que usa se diseña fuera.",
@@ -21,9 +21,73 @@ const theme: Theme = {
     gigantes: {
       lede: { es: "La brecha no está en el uso de la IA. Está en su producción.", en: "The gap is not in using AI. It is in making it." },
       body: [
-        p("En diez años, la UE apenas ha movido lo que dedica a investigación: del 2,0 % de su PIB en 2014 al 2,1 % en 2024. En el mismo tiempo, EE. UU. ha pasado del 2,7 % al 3,4 %, y China, del 2,0 % al 2,7 %; China supera a la UE desde 2015. Corea del Sur dedica el 5,1 %; Alemania, el 3,1 %, y España, el 1,5 %. La diferencia está en las empresas: las estadounidenses invierten en I+D el 2,7 % del PIB, y las europeas, el 1,4 %.",
-          "In ten years, the EU has barely changed what it spends on research: from 2.0% of GDP in 2014 to 2.1% in 2024. Over the same period, the US has gone from 2.7% to 3.4%, and China from 2.0% to 2.7%; China has been above the EU since 2015. South Korea spends 5.1%; Germany, 3.1%, and Spain, 1.5%. The difference lies in business: US companies invest 2.7% of GDP in R&D, and European ones 1.4%."),
-        { fig: "g1-inversion-id", code: "G1" },
+        p("Corea del Sur dedica a investigación el 5,1 % de su PIB; Alemania, el 3,1 %, y España, el 1,5 %. El gráfico compara a la UE con EE. UU. y China en cinco pasos.",
+          "South Korea spends 5.1% of its GDP on research; Germany, 3.1%, and Spain, 1.5%. The chart compares the EU with the US and China in five steps."),
+        // Historia guiada (piloto): el gráfico queda fijo y cada paso le pide un estado. Cifras de g1-inversion-id
+        // (% del PIB): total UE 2014 2,001 · 2024 2,129; EE. UU. 2,709 · 3,445; China 2014 1,985 · 2015 2,017 (UE 2,002) ·
+        // 2024 2,693; empresas 2024: EE. UU. 2,668, China 2,091, UE 1,406.
+        {
+          fig: "g1-inversion-id",
+          code: "G1",
+          story: [
+            {
+              text: {
+                es: "En diez años, la UE apenas ha movido lo que dedica a investigación: del 2,0 % de su PIB en 2014 al 2,1 % en 2024.",
+                en: "In ten years, the EU has barely changed what it spends on research: from 2.0% of its GDP in 2014 to 2.1% in 2024.",
+              },
+              view: {
+                series: ["EU27"], from: 2014, state: { measure: "total" },
+                marks: [
+                  { series: "EU27", time: 2014, label: { es: "2,0 %", en: "2.0%" } },
+                  { series: "EU27", time: 2024, label: { es: "2,1 %", en: "2.1%" } },
+                ],
+              },
+            },
+            {
+              text: {
+                es: "En el mismo tiempo, Estados Unidos ha pasado del 2,7 % al 3,4 %. La distancia con la UE ha crecido de 0,7 a 1,3 puntos del PIB.",
+                en: "Over the same period, the US has gone from 2.7% to 3.4%. Its lead over the EU has grown from 0.7 to 1.3 points of GDP.",
+              },
+              view: {
+                series: ["EU27", "USA"], from: 2014, state: { measure: "total" },
+                marks: [
+                  { series: "USA", time: 2014, label: { es: "EE. UU.: 2,7 %", en: "US: 2.7%" } },
+                  { series: "USA", time: 2024, label: { es: "3,4 %", en: "3.4%" } },
+                ],
+              },
+            },
+            {
+              text: {
+                es: "China ha pasado del 2,0 % al 2,7 %. Desde 2015 invierte en investigación, en proporción a su economía, más que la UE.",
+                en: "China has gone from 2.0% to 2.7%. Since 2015 it has invested more in research than the EU, relative to the size of its economy.",
+              },
+              view: {
+                series: ["EU27", "USA", "CHN"], from: 2014, state: { measure: "total" },
+                marks: [{ series: "CHN", time: 2015, label: { es: "China supera a la UE", en: "China overtakes the EU" } }],
+              },
+            },
+            {
+              text: {
+                es: "La diferencia está en las empresas. Solo contando la investigación que hacen ellas, las estadounidenses invierten el 2,7 % del PIB; las chinas, el 2,1 %, y las europeas, el 1,4 %.",
+                en: "The difference lies in business. Counting only the research companies carry out, US firms invest 2.7% of GDP; Chinese firms, 2.1%, and European ones, 1.4%.",
+              },
+              view: {
+                series: ["EU27", "USA", "CHN"], from: 2014, state: { measure: "empresas" },
+                marks: [
+                  { series: "USA", time: 2024, label: { es: "Empresas de EE. UU.", en: "US business" } },
+                  { series: "EU27", time: 2024, label: { es: "Empresas de la UE", en: "EU business" } },
+                ],
+              },
+            },
+            {
+              text: {
+                es: "El gráfico completo, desde 2000. Cambia entre la investigación total y la de las empresas, o destaca tu país en «Destacar un país».",
+                en: "The full chart, from 2000. Switch between total and business research, or highlight your country with «Highlight a country».",
+              },
+              view: { state: { measure: "total" } },
+            },
+          ],
+        },
         { see: { es: "Análisis: el informe Draghi, dos años después, y lo que pedía para la innovación", en: "Analysis: the Draghi report two years on, and what it asked for innovation" }, href: { es: "/es/notas/informe-draghi-dos-anos-despues/", en: "/en/notes/draghi-report-two-years-on/" } },
         p("Esa inversión se nota en lo que se inventa. En solicitudes internacionales de patentes de IA, Estados Unidos y China presentan cada uno casi el triple que la UE. Por habitante, Estados Unidos patenta cuatro veces más IA que la UE, mientras que China y la UE están a la par.",
           "That investment shows up in what gets invented. In international AI patent applications, the US and China each file almost three times as many as the EU. Per person, the US patents four times more AI than the EU, while China and the EU are level."),
