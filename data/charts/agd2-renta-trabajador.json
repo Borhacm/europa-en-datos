@@ -1,0 +1,523 @@
+{
+ "id": "agd2-renta-trabajador",
+ "lens": "dentro",
+ "theme": "agricultura",
+ "title": {
+  "es": "La renta agraria real por trabajador ha subido desde 2015 en 26 de los 27 países; en la UE, un 43,7 %",
+  "en": "Real farm income per worker has risen since 2015 in 26 of the 27 countries; in the EU, by 43.7%"
+ },
+ "subtitle": {
+  "es": "Renta real de los factores de la agricultura por unidad de trabajo anual, en euros a precios de 2020, 2015 y 2025. En Dinamarca, 87.533; en Rumanía, 5.012",
+  "en": "Real agricultural factor income per annual work unit, in euros at 2020 prices, 2015 and 2025. In Denmark, 87,533; in Romania, 5,012"
+ },
+ "unit": {
+  "es": "euros de 2020 por unidad de trabajo",
+  "en": "2020 euros per work unit"
+ },
+ "source": {
+  "name": "Eurostat",
+  "dataset": "aact_eaa06",
+  "url": "https://ec.europa.eu/eurostat/databrowser/view/aact_eaa06/default/table",
+  "license": "CC BY 4.0"
+ },
+ "notes": {
+  "es": [
+   "Es el «indicador A» de las cuentas económicas de la agricultura: la renta de los factores (con las subvenciones incluidas) descontada la inflación general y dividida por las unidades de trabajo anual, que equivalen a una persona a jornada completa. Cuenta a asalariados, agricultores y familiares que trabajan en la explotación.",
+   "Mide la renta por trabajador del sector, no la de cada hogar agrícola: si el número de trabajadores baja, la renta por trabajador sube aunque la renta total no cambie. Los niveles están en euros con los tipos de cambio de 2020, no en paridad de poder adquisitivo.",
+   "La primera estimación de Eurostat para 2026 apunta a una caída del 14,8 % en la UE y a bajadas en 22 países. Es provisional y no está en el gráfico."
+  ],
+  "en": [
+   "This is «indicator A» of the economic accounts for agriculture: factor income (subsidies included) deflated by general inflation and divided by annual work units, each equal to one full-time person. It counts employees, farmers and family members working on the farm.",
+   "It measures income per worker in the sector, not the income of each farm household: if the number of workers falls, income per worker rises even if total income does not change. Levels are in euros at 2020 exchange rates, not in purchasing power parities.",
+   "Eurostat's first estimate for 2026 points to a fall of 14.8% in the EU and to declines in 22 countries. It is provisional and not shown in the chart."
+  ]
+ },
+ "retrieved": "2026-12-18",
+ "geos": {
+  "AUT": {
+   "es": "Austria",
+   "en": "Austria",
+   "eu": true,
+   "aggregate": false
+  },
+  "BEL": {
+   "es": "Bélgica",
+   "en": "Belgium",
+   "eu": true,
+   "aggregate": false
+  },
+  "BGR": {
+   "es": "Bulgaria",
+   "en": "Bulgaria",
+   "eu": true,
+   "aggregate": false
+  },
+  "CYP": {
+   "es": "Chipre",
+   "en": "Cyprus",
+   "eu": true,
+   "aggregate": false
+  },
+  "CZE": {
+   "es": "Chequia",
+   "en": "Czechia",
+   "eu": true,
+   "aggregate": false
+  },
+  "DEU": {
+   "es": "Alemania",
+   "en": "Germany",
+   "eu": true,
+   "aggregate": false
+  },
+  "DNK": {
+   "es": "Dinamarca",
+   "en": "Denmark",
+   "eu": true,
+   "aggregate": false
+  },
+  "ESP": {
+   "es": "España",
+   "en": "Spain",
+   "eu": true,
+   "aggregate": false
+  },
+  "EST": {
+   "es": "Estonia",
+   "en": "Estonia",
+   "eu": true,
+   "aggregate": false
+  },
+  "EU27": {
+   "es": "Unión Europea",
+   "en": "European Union",
+   "eu": true,
+   "aggregate": true
+  },
+  "FIN": {
+   "es": "Finlandia",
+   "en": "Finland",
+   "eu": true,
+   "aggregate": false
+  },
+  "FRA": {
+   "es": "Francia",
+   "en": "France",
+   "eu": true,
+   "aggregate": false
+  },
+  "GRC": {
+   "es": "Grecia",
+   "en": "Greece",
+   "eu": true,
+   "aggregate": false
+  },
+  "HRV": {
+   "es": "Croacia",
+   "en": "Croatia",
+   "eu": true,
+   "aggregate": false
+  },
+  "HUN": {
+   "es": "Hungría",
+   "en": "Hungary",
+   "eu": true,
+   "aggregate": false
+  },
+  "IRL": {
+   "es": "Irlanda",
+   "en": "Ireland",
+   "eu": true,
+   "aggregate": false
+  },
+  "ITA": {
+   "es": "Italia",
+   "en": "Italy",
+   "eu": true,
+   "aggregate": false
+  },
+  "LTU": {
+   "es": "Lituania",
+   "en": "Lithuania",
+   "eu": true,
+   "aggregate": false
+  },
+  "LUX": {
+   "es": "Luxemburgo",
+   "en": "Luxembourg",
+   "eu": true,
+   "aggregate": false
+  },
+  "LVA": {
+   "es": "Letonia",
+   "en": "Latvia",
+   "eu": true,
+   "aggregate": false
+  },
+  "MLT": {
+   "es": "Malta",
+   "en": "Malta",
+   "eu": true,
+   "aggregate": false
+  },
+  "NLD": {
+   "es": "Países Bajos",
+   "en": "Netherlands",
+   "eu": true,
+   "aggregate": false
+  },
+  "POL": {
+   "es": "Polonia",
+   "en": "Poland",
+   "eu": true,
+   "aggregate": false
+  },
+  "PRT": {
+   "es": "Portugal",
+   "en": "Portugal",
+   "eu": true,
+   "aggregate": false
+  },
+  "ROU": {
+   "es": "Rumanía",
+   "en": "Romania",
+   "eu": true,
+   "aggregate": false
+  },
+  "SVK": {
+   "es": "Eslovaquia",
+   "en": "Slovakia",
+   "eu": true,
+   "aggregate": false
+  },
+  "SVN": {
+   "es": "Eslovenia",
+   "en": "Slovenia",
+   "eu": true,
+   "aggregate": false
+  },
+  "SWE": {
+   "es": "Suecia",
+   "en": "Sweden",
+   "eu": true,
+   "aggregate": false
+  }
+ },
+ "change_pct": {
+  "EU27": 43.7,
+  "AUT": 32.2,
+  "BEL": 59.6,
+  "BGR": 25.0,
+  "HRV": 43.7,
+  "CYP": 20.8,
+  "CZE": 5.0,
+  "DNK": 185.0,
+  "EST": 7.5,
+  "FIN": 57.1,
+  "FRA": 5.3,
+  "DEU": 49.2,
+  "GRC": 41.3,
+  "HUN": 46.4,
+  "IRL": 72.0,
+  "ITA": 35.6,
+  "LVA": 56.3,
+  "LTU": 22.8,
+  "LUX": 61.3,
+  "MLT": -40.4,
+  "NLD": 2.9,
+  "POL": 76.2,
+  "PRT": 56.6,
+  "ROU": 4.0,
+  "SVK": 63.9,
+  "SVN": 9.1,
+  "ESP": 18.6,
+  "SWE": 43.1
+ },
+ "estimate": {
+  "time": "2026",
+  "EU27_change_pct": -14.8,
+  "countries_down": 22
+ },
+ "rows": [
+  {
+   "geo": "AUT",
+   "time": "2015",
+   "value": 18720
+  },
+  {
+   "geo": "AUT",
+   "time": "2025",
+   "value": 24743
+  },
+  {
+   "geo": "BEL",
+   "time": "2015",
+   "value": 44483
+  },
+  {
+   "geo": "BEL",
+   "time": "2025",
+   "value": 71013
+  },
+  {
+   "geo": "BGR",
+   "time": "2015",
+   "value": 8575
+  },
+  {
+   "geo": "BGR",
+   "time": "2025",
+   "value": 10716
+  },
+  {
+   "geo": "CYP",
+   "time": "2015",
+   "value": 16670
+  },
+  {
+   "geo": "CYP",
+   "time": "2025",
+   "value": 20141
+  },
+  {
+   "geo": "CZE",
+   "time": "2015",
+   "value": 20965
+  },
+  {
+   "geo": "CZE",
+   "time": "2025",
+   "value": 22018
+  },
+  {
+   "geo": "DEU",
+   "time": "2015",
+   "value": 28271
+  },
+  {
+   "geo": "DEU",
+   "time": "2025",
+   "value": 42185
+  },
+  {
+   "geo": "DNK",
+   "time": "2015",
+   "value": 30718
+  },
+  {
+   "geo": "DNK",
+   "time": "2025",
+   "value": 87533
+  },
+  {
+   "geo": "ESP",
+   "time": "2015",
+   "value": 32311
+  },
+  {
+   "geo": "ESP",
+   "time": "2025",
+   "value": 38328
+  },
+  {
+   "geo": "EST",
+   "time": "2015",
+   "value": 17181
+  },
+  {
+   "geo": "EST",
+   "time": "2025",
+   "value": 18478
+  },
+  {
+   "geo": "EU27",
+   "time": "2015",
+   "value": 16518
+  },
+  {
+   "geo": "EU27",
+   "time": "2025",
+   "value": 23739
+  },
+  {
+   "geo": "FIN",
+   "time": "2015",
+   "value": 20984
+  },
+  {
+   "geo": "FIN",
+   "time": "2025",
+   "value": 32969
+  },
+  {
+   "geo": "FRA",
+   "time": "2015",
+   "value": 36445
+  },
+  {
+   "geo": "FRA",
+   "time": "2025",
+   "value": 38371
+  },
+  {
+   "geo": "GRC",
+   "time": "2015",
+   "value": 14791
+  },
+  {
+   "geo": "GRC",
+   "time": "2025",
+   "value": 20903
+  },
+  {
+   "geo": "HRV",
+   "time": "2015",
+   "value": 5718
+  },
+  {
+   "geo": "HRV",
+   "time": "2025",
+   "value": 8216
+  },
+  {
+   "geo": "HUN",
+   "time": "2015",
+   "value": 8839
+  },
+  {
+   "geo": "HUN",
+   "time": "2025",
+   "value": 12941
+  },
+  {
+   "geo": "IRL",
+   "time": "2015",
+   "value": 19522
+  },
+  {
+   "geo": "IRL",
+   "time": "2025",
+   "value": 33578
+  },
+  {
+   "geo": "ITA",
+   "time": "2015",
+   "value": 22608
+  },
+  {
+   "geo": "ITA",
+   "time": "2025",
+   "value": 30663
+  },
+  {
+   "geo": "LTU",
+   "time": "2015",
+   "value": 7665
+  },
+  {
+   "geo": "LTU",
+   "time": "2025",
+   "value": 9413
+  },
+  {
+   "geo": "LUX",
+   "time": "2015",
+   "value": 23705
+  },
+  {
+   "geo": "LUX",
+   "time": "2025",
+   "value": 38243
+  },
+  {
+   "geo": "LVA",
+   "time": "2015",
+   "value": 7468
+  },
+  {
+   "geo": "LVA",
+   "time": "2025",
+   "value": 11676
+  },
+  {
+   "geo": "MLT",
+   "time": "2015",
+   "value": 14985
+  },
+  {
+   "geo": "MLT",
+   "time": "2025",
+   "value": 8931
+  },
+  {
+   "geo": "NLD",
+   "time": "2015",
+   "value": 53981
+  },
+  {
+   "geo": "NLD",
+   "time": "2025",
+   "value": 55565
+  },
+  {
+   "geo": "POL",
+   "time": "2015",
+   "value": 5144
+  },
+  {
+   "geo": "POL",
+   "time": "2025",
+   "value": 9064
+  },
+  {
+   "geo": "PRT",
+   "time": "2015",
+   "value": 11942
+  },
+  {
+   "geo": "PRT",
+   "time": "2025",
+   "value": 18697
+  },
+  {
+   "geo": "ROU",
+   "time": "2015",
+   "value": 4820
+  },
+  {
+   "geo": "ROU",
+   "time": "2025",
+   "value": 5012
+  },
+  {
+   "geo": "SVK",
+   "time": "2015",
+   "value": 14859
+  },
+  {
+   "geo": "SVK",
+   "time": "2025",
+   "value": 24358
+  },
+  {
+   "geo": "SVN",
+   "time": "2015",
+   "value": 6624
+  },
+  {
+   "geo": "SVN",
+   "time": "2025",
+   "value": 7229
+  },
+  {
+   "geo": "SWE",
+   "time": "2015",
+   "value": 28225
+  },
+  {
+   "geo": "SWE",
+   "time": "2025",
+   "value": 40381
+  }
+ ]
+}

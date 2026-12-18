@@ -21,6 +21,7 @@ export interface HomeCard {
 
 export const HOME_CARDS: HomeCard[] = [
   { theme: "ia-digital", fig: "g1-inversion-id", filter: { measure: "total" }, digits: 1, pct: true, label: { es: "del PIB en I+D", en: "of GDP spent on R&D" } },
+  { theme: "agricultura", fig: "agg1-empleo-agrario", digits: 1, pct: true, label: { es: "del empleo en el campo", en: "of employment in farming" } },
   { theme: "educacion", fig: "edg2-investigadores", digits: 0, label: { es: "investigadores por millón de habitantes", en: "researchers per million people" } },
   { theme: "demografia", fig: "dmg2-fecundidad-bloques", digits: 2, label: { es: "hijos por mujer", en: "births per woman" } },
   { theme: "empleo", fig: "emg1-paro-juvenil", digits: 1, pct: true, label: { es: "de paro entre los menores de 25 años", en: "unemployment among under-25s" } },
