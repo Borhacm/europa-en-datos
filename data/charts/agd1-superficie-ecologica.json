@@ -1,0 +1,329 @@
+{
+ "id": "agd1-superficie-ecologica",
+ "lens": "dentro",
+ "theme": "agricultura",
+ "title": {
+  "es": "Ningún país con datos de 2024 llega al 25 % de tierra en ecológico; Estonia, el que más se acerca, el 22,6 %",
+  "en": "No country with 2024 data has 25% of its farmland organic; Estonia comes closest, at 22.6%"
+ },
+ "subtitle": {
+  "es": "Superficie de agricultura ecológica (certificada o en conversión), en % de la superficie agraria utilizada, 2024. Faltan Austria y Grecia",
+  "en": "Area under organic farming (certified or in conversion), as % of utilised agricultural area, 2024. Austria and Greece are missing"
+ },
+ "unit": {
+  "es": "% de la superficie agraria",
+  "en": "% of agricultural area"
+ },
+ "source": {
+  "name": "Eurostat",
+  "dataset": "sdg_02_40",
+  "url": "https://ec.europa.eu/eurostat/databrowser/view/sdg_02_40/default/table",
+  "license": "CC BY 4.0"
+ },
+ "notes": {
+  "es": [
+   "Tierras cultivadas o en pasto según el reglamento europeo de producción ecológica, ya certificadas o en los años de conversión, en % de toda la superficie agraria utilizada (sin huertos familiares). La línea marca el 25 % que la estrategia «De la granja a la mesa» fija para el conjunto de la UE en 2030; no es un objetivo para cada país.",
+   "Eurostat no publica el dato de Austria desde 2020 (entonces, el 25,7 %, el más alto de la UE), el de Grecia desde 2021 (12,2 %) ni el total de la UE desde 2020 (9,1 %, estimado).",
+   "Los datos de 2024 de Chequia, Francia y Portugal son estimaciones. En Portugal, la superficie pasa del 7,4 % en 2019 al 22,5 % en 2023, un salto que conviene leer con cautela."
+  ],
+  "en": [
+   "Land farmed or grazed under the EU organic production regulation, already certified or in the conversion years, as % of all utilised agricultural area (excluding kitchen gardens). The line marks the 25% that the Farm to Fork strategy sets for the EU as a whole by 2030; it is not a target for each country.",
+   "Eurostat has not published the figure for Austria since 2020 (then 25.7%, the highest in the EU), for Greece since 2021 (12.2%) or the EU total since 2020 (9.1%, estimated).",
+   "The 2024 figures for Czechia, France and Portugal are estimates. In Portugal, the area goes from 7.4% in 2019 to 22.5% in 2023, a jump that should be read with caution."
+  ]
+ },
+ "retrieved": "2026-12-18",
+ "geos": {
+  "BEL": {
+   "es": "Bélgica",
+   "en": "Belgium",
+   "eu": true,
+   "aggregate": false
+  },
+  "BGR": {
+   "es": "Bulgaria",
+   "en": "Bulgaria",
+   "eu": true,
+   "aggregate": false
+  },
+  "CYP": {
+   "es": "Chipre",
+   "en": "Cyprus",
+   "eu": true,
+   "aggregate": false
+  },
+  "CZE": {
+   "es": "Chequia",
+   "en": "Czechia",
+   "eu": true,
+   "aggregate": false
+  },
+  "DEU": {
+   "es": "Alemania",
+   "en": "Germany",
+   "eu": true,
+   "aggregate": false
+  },
+  "DNK": {
+   "es": "Dinamarca",
+   "en": "Denmark",
+   "eu": true,
+   "aggregate": false
+  },
+  "ESP": {
+   "es": "España",
+   "en": "Spain",
+   "eu": true,
+   "aggregate": false
+  },
+  "EST": {
+   "es": "Estonia",
+   "en": "Estonia",
+   "eu": true,
+   "aggregate": false
+  },
+  "FIN": {
+   "es": "Finlandia",
+   "en": "Finland",
+   "eu": true,
+   "aggregate": false
+  },
+  "FRA": {
+   "es": "Francia",
+   "en": "France",
+   "eu": true,
+   "aggregate": false
+  },
+  "HRV": {
+   "es": "Croacia",
+   "en": "Croatia",
+   "eu": true,
+   "aggregate": false
+  },
+  "HUN": {
+   "es": "Hungría",
+   "en": "Hungary",
+   "eu": true,
+   "aggregate": false
+  },
+  "IRL": {
+   "es": "Irlanda",
+   "en": "Ireland",
+   "eu": true,
+   "aggregate": false
+  },
+  "ITA": {
+   "es": "Italia",
+   "en": "Italy",
+   "eu": true,
+   "aggregate": false
+  },
+  "LTU": {
+   "es": "Lituania",
+   "en": "Lithuania",
+   "eu": true,
+   "aggregate": false
+  },
+  "LUX": {
+   "es": "Luxemburgo",
+   "en": "Luxembourg",
+   "eu": true,
+   "aggregate": false
+  },
+  "LVA": {
+   "es": "Letonia",
+   "en": "Latvia",
+   "eu": true,
+   "aggregate": false
+  },
+  "MLT": {
+   "es": "Malta",
+   "en": "Malta",
+   "eu": true,
+   "aggregate": false
+  },
+  "NLD": {
+   "es": "Países Bajos",
+   "en": "Netherlands",
+   "eu": true,
+   "aggregate": false
+  },
+  "POL": {
+   "es": "Polonia",
+   "en": "Poland",
+   "eu": true,
+   "aggregate": false
+  },
+  "PRT": {
+   "es": "Portugal",
+   "en": "Portugal",
+   "eu": true,
+   "aggregate": false
+  },
+  "ROU": {
+   "es": "Rumanía",
+   "en": "Romania",
+   "eu": true,
+   "aggregate": false
+  },
+  "SVK": {
+   "es": "Eslovaquia",
+   "en": "Slovakia",
+   "eu": true,
+   "aggregate": false
+  },
+  "SVN": {
+   "es": "Eslovenia",
+   "en": "Slovenia",
+   "eu": true,
+   "aggregate": false
+  },
+  "SWE": {
+   "es": "Suecia",
+   "en": "Sweden",
+   "eu": true,
+   "aggregate": false
+  }
+ },
+ "targets": [
+  {
+   "value": 25,
+   "label": {
+    "es": "Objetivo UE 2030: 25 %",
+    "en": "EU 2030 target: 25%"
+   }
+  }
+ ],
+ "below5": [
+  "POL",
+  "BGR",
+  "MLT"
+ ],
+ "rows": [
+  {
+   "geo": "BEL",
+   "time": "2024",
+   "value": 7.4
+  },
+  {
+   "geo": "BGR",
+   "time": "2024",
+   "value": 4.0
+  },
+  {
+   "geo": "CYP",
+   "time": "2024",
+   "value": 8.8
+  },
+  {
+   "geo": "CZE",
+   "time": "2024",
+   "value": 16.0
+  },
+  {
+   "geo": "DEU",
+   "time": "2024",
+   "value": 11.1
+  },
+  {
+   "geo": "DNK",
+   "time": "2024",
+   "value": 11.1
+  },
+  {
+   "geo": "ESP",
+   "time": "2024",
+   "value": 11.9
+  },
+  {
+   "geo": "EST",
+   "time": "2024",
+   "value": 22.6
+  },
+  {
+   "geo": "FIN",
+   "time": "2024",
+   "value": 13.5
+  },
+  {
+   "geo": "FRA",
+   "time": "2024",
+   "value": 9.5
+  },
+  {
+   "geo": "HRV",
+   "time": "2024",
+   "value": 9.0
+  },
+  {
+   "geo": "HUN",
+   "time": "2024",
+   "value": 6.1
+  },
+  {
+   "geo": "IRL",
+   "time": "2024",
+   "value": 5.0
+  },
+  {
+   "geo": "ITA",
+   "time": "2024",
+   "value": 19.5
+  },
+  {
+   "geo": "LTU",
+   "time": "2024",
+   "value": 8.8
+  },
+  {
+   "geo": "LUX",
+   "time": "2024",
+   "value": 7.2
+  },
+  {
+   "geo": "LVA",
+   "time": "2024",
+   "value": 15.6
+  },
+  {
+   "geo": "MLT",
+   "time": "2024",
+   "value": 0.8
+  },
+  {
+   "geo": "NLD",
+   "time": "2024",
+   "value": 5.1
+  },
+  {
+   "geo": "POL",
+   "time": "2024",
+   "value": 4.9
+  },
+  {
+   "geo": "PRT",
+   "time": "2024",
+   "value": 21.2
+  },
+  {
+   "geo": "ROU",
+   "time": "2024",
+   "value": 6.2
+  },
+  {
+   "geo": "SVK",
+   "time": "2024",
+   "value": 14.8
+  },
+  {
+   "geo": "SVN",
+   "time": "2024",
+   "value": 11.9
+  },
+  {
+   "geo": "SWE",
+   "time": "2024",
+   "value": 16.7
+  }
+ ]
+}

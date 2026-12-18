@@ -1,0 +1,428 @@
+{
+ "id": "agg2-rendimiento-cereal",
+ "lens": "gigantes",
+ "theme": "agricultura",
+ "title": {
+  "es": "Una hectárea de cereal da 8,4 toneladas en EE. UU. y 6,5 en China; en la UE, 5,3",
+  "en": "A hectare of cereals yields 8.4 tonnes in the US and 6.5 in China; in the EU, 5.3"
+ },
+ "subtitle": {
+  "es": "Rendimiento de los cereales, en toneladas por hectárea cosechada, 2000-2024 (UE, hasta 2023)",
+  "en": "Cereal yield, in tonnes per harvested hectare, 2000-2024 (EU, up to 2023)"
+ },
+ "unit": {
+  "es": "toneladas por hectárea",
+  "en": "tonnes per hectare"
+ },
+ "source": {
+  "name": "Banco Mundial, Rendimiento de los cereales (kg por hectárea), datos de la FAO",
+  "dataset": "AG.YLD.CREL.KG",
+  "url": "https://data.worldbank.org/indicator/AG.YLD.CREL.KG",
+  "license": "CC BY 4.0"
+ },
+ "notes": {
+  "es": [
+   "Producción de cereales en grano (trigo, maíz, arroz, cebada, avena, centeno, mijo, sorgo y otros) dividida por la superficie cosechada. El Banco Mundial lo publica en kilos por hectárea; aquí se pasa a toneladas.",
+   "El rendimiento depende de qué cereal se cultiva (el maíz suele dar más grano por hectárea que el trigo o la cebada), así que la mezcla de cultivos de cada bloque influye en la comparación. También influyen el clima, el riego y el uso de fertilizantes, y una mala cosecha por sequía mueve la media de un año a otro.",
+   "La serie de la UE (los 27 países actuales) llega a 2023; la de EE. UU. y China, a 2024. China tiene un rendimiento más alto que la UE en 23 de los 24 años con dato de los dos."
+  ],
+  "en": [
+   "Production of cereal grains (wheat, maize, rice, barley, oats, rye, millet, sorghum and others) divided by the harvested area. The World Bank publishes it in kilograms per hectare; here it is converted to tonnes.",
+   "Yield depends on which cereal is grown (maize usually produces more grain per hectare than wheat or barley), so each bloc's crop mix affects the comparison. Climate, irrigation and fertiliser use also matter, and a drought-hit harvest moves the average from one year to the next.",
+   "The EU series (today's 27 countries) runs to 2023; the US and Chinese series, to 2024. China has a higher yield than the EU in 23 of the 24 years with data for both."
+  ]
+ },
+ "retrieved": "2026-12-18",
+ "geos": {
+  "CHN": {
+   "es": "China",
+   "en": "China",
+   "eu": false,
+   "aggregate": false
+  },
+  "EU27": {
+   "es": "Unión Europea",
+   "en": "European Union",
+   "eu": true,
+   "aggregate": true
+  },
+  "USA": {
+   "es": "Estados Unidos",
+   "en": "United States",
+   "eu": false,
+   "aggregate": false
+  }
+ },
+ "rows": [
+  {
+   "geo": "CHN",
+   "time": "2000",
+   "value": 4.75
+  },
+  {
+   "geo": "CHN",
+   "time": "2001",
+   "value": 4.8
+  },
+  {
+   "geo": "CHN",
+   "time": "2002",
+   "value": 4.87
+  },
+  {
+   "geo": "CHN",
+   "time": "2003",
+   "value": 4.87
+  },
+  {
+   "geo": "CHN",
+   "time": "2004",
+   "value": 5.19
+  },
+  {
+   "geo": "CHN",
+   "time": "2005",
+   "value": 5.22
+  },
+  {
+   "geo": "CHN",
+   "time": "2006",
+   "value": 5.31
+  },
+  {
+   "geo": "CHN",
+   "time": "2007",
+   "value": 5.32
+  },
+  {
+   "geo": "CHN",
+   "time": "2008",
+   "value": 5.55
+  },
+  {
+   "geo": "CHN",
+   "time": "2009",
+   "value": 5.45
+  },
+  {
+   "geo": "CHN",
+   "time": "2010",
+   "value": 5.53
+  },
+  {
+   "geo": "CHN",
+   "time": "2011",
+   "value": 5.71
+  },
+  {
+   "geo": "CHN",
+   "time": "2012",
+   "value": 5.83
+  },
+  {
+   "geo": "CHN",
+   "time": "2013",
+   "value": 5.9
+  },
+  {
+   "geo": "CHN",
+   "time": "2014",
+   "value": 5.9
+  },
+  {
+   "geo": "CHN",
+   "time": "2015",
+   "value": 5.99
+  },
+  {
+   "geo": "CHN",
+   "time": "2016",
+   "value": 6.02
+  },
+  {
+   "geo": "CHN",
+   "time": "2017",
+   "value": 6.11
+  },
+  {
+   "geo": "CHN",
+   "time": "2018",
+   "value": 6.13
+  },
+  {
+   "geo": "CHN",
+   "time": "2019",
+   "value": 6.28
+  },
+  {
+   "geo": "CHN",
+   "time": "2020",
+   "value": 6.3
+  },
+  {
+   "geo": "CHN",
+   "time": "2021",
+   "value": 6.32
+  },
+  {
+   "geo": "CHN",
+   "time": "2022",
+   "value": 6.39
+  },
+  {
+   "geo": "CHN",
+   "time": "2023",
+   "value": 6.42
+  },
+  {
+   "geo": "CHN",
+   "time": "2024",
+   "value": 6.5
+  },
+  {
+   "geo": "EU27",
+   "time": "2000",
+   "value": 4.4
+  },
+  {
+   "geo": "EU27",
+   "time": "2001",
+   "value": 4.56
+  },
+  {
+   "geo": "EU27",
+   "time": "2002",
+   "value": 4.61
+  },
+  {
+   "geo": "EU27",
+   "time": "2003",
+   "value": 4.14
+  },
+  {
+   "geo": "EU27",
+   "time": "2004",
+   "value": 5.24
+  },
+  {
+   "geo": "EU27",
+   "time": "2005",
+   "value": 4.71
+  },
+  {
+   "geo": "EU27",
+   "time": "2006",
+   "value": 4.56
+  },
+  {
+   "geo": "EU27",
+   "time": "2007",
+   "value": 4.49
+  },
+  {
+   "geo": "EU27",
+   "time": "2008",
+   "value": 5.11
+  },
+  {
+   "geo": "EU27",
+   "time": "2009",
+   "value": 4.97
+  },
+  {
+   "geo": "EU27",
+   "time": "2010",
+   "value": 4.92
+  },
+  {
+   "geo": "EU27",
+   "time": "2011",
+   "value": 5.06
+  },
+  {
+   "geo": "EU27",
+   "time": "2012",
+   "value": 4.82
+  },
+  {
+   "geo": "EU27",
+   "time": "2013",
+   "value": 5.25
+  },
+  {
+   "geo": "EU27",
+   "time": "2014",
+   "value": 5.61
+  },
+  {
+   "geo": "EU27",
+   "time": "2015",
+   "value": 5.38
+  },
+  {
+   "geo": "EU27",
+   "time": "2016",
+   "value": 5.19
+  },
+  {
+   "geo": "EU27",
+   "time": "2017",
+   "value": 5.5
+  },
+  {
+   "geo": "EU27",
+   "time": "2018",
+   "value": 5.23
+  },
+  {
+   "geo": "EU27",
+   "time": "2019",
+   "value": 5.58
+  },
+  {
+   "geo": "EU27",
+   "time": "2020",
+   "value": 5.46
+  },
+  {
+   "geo": "EU27",
+   "time": "2021",
+   "value": 5.66
+  },
+  {
+   "geo": "EU27",
+   "time": "2022",
+   "value": 5.26
+  },
+  {
+   "geo": "EU27",
+   "time": "2023",
+   "value": 5.33
+  },
+  {
+   "geo": "USA",
+   "time": "2000",
+   "value": 5.85
+  },
+  {
+   "geo": "USA",
+   "time": "2001",
+   "value": 5.89
+  },
+  {
+   "geo": "USA",
+   "time": "2002",
+   "value": 5.55
+  },
+  {
+   "geo": "USA",
+   "time": "2003",
+   "value": 6.02
+  },
+  {
+   "geo": "USA",
+   "time": "2004",
+   "value": 6.85
+  },
+  {
+   "geo": "USA",
+   "time": "2005",
+   "value": 6.45
+  },
+  {
+   "geo": "USA",
+   "time": "2006",
+   "value": 6.4
+  },
+  {
+   "geo": "USA",
+   "time": "2007",
+   "value": 6.7
+  },
+  {
+   "geo": "USA",
+   "time": "2008",
+   "value": 6.6
+  },
+  {
+   "geo": "USA",
+   "time": "2009",
+   "value": 7.23
+  },
+  {
+   "geo": "USA",
+   "time": "2010",
+   "value": 6.98
+  },
+  {
+   "geo": "USA",
+   "time": "2011",
+   "value": 6.8
+  },
+  {
+   "geo": "USA",
+   "time": "2012",
+   "value": 5.91
+  },
+  {
+   "geo": "USA",
+   "time": "2013",
+   "value": 7.3
+  },
+  {
+   "geo": "USA",
+   "time": "2014",
+   "value": 7.64
+  },
+  {
+   "geo": "USA",
+   "time": "2015",
+   "value": 7.43
+  },
+  {
+   "geo": "USA",
+   "time": "2016",
+   "value": 8.61
+  },
+  {
+   "geo": "USA",
+   "time": "2017",
+   "value": 8.28
+  },
+  {
+   "geo": "USA",
+   "time": "2018",
+   "value": 8.2
+  },
+  {
+   "geo": "USA",
+   "time": "2019",
+   "value": 8.01
+  },
+  {
+   "geo": "USA",
+   "time": "2020",
+   "value": 8.14
+  },
+  {
+   "geo": "USA",
+   "time": "2021",
+   "value": 8.25
+  },
+  {
+   "geo": "USA",
+   "time": "2022",
+   "value": 8.07
+  },
+  {
+   "geo": "USA",
+   "time": "2023",
+   "value": 8.33
+  },
+  {
+   "geo": "USA",
+   "time": "2024",
+   "value": 8.41
+  }
+ ]
+}

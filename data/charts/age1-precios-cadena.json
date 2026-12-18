@@ -1,0 +1,338 @@
+{
+ "id": "age1-precios-cadena",
+ "lens": "elige",
+ "theme": "agricultura",
+ "title": {
+  "es": "Lo que cobran los agricultores de la UE subió un 32,8 % de 2020 a 2022; los alimentos en la tienda, un 13,9 %",
+  "en": "Prices received by EU farmers rose 32.8% from 2020 to 2022; food prices in shops, 13.9%"
+ },
+ "subtitle": {
+  "es": "Índices de precios nominales en la UE, 2020 = 100, 2015-2025. En 2025, los alimentos en la tienda llevan un 34,6 % más que en 2020, y los agricultores cobran un 33,9 % más",
+  "en": "Nominal price indices in the EU, 2020 = 100, 2015-2025. By 2025, food in shops is 34.6% dearer than in 2020, and farmers receive 33.9% more"
+ },
+ "unit": {
+  "es": "índice, 2020 = 100",
+  "en": "index, 2020 = 100"
+ },
+ "source": {
+  "name": "Eurostat",
+  "dataset": "aact_eaa05",
+  "url": "https://ec.europa.eu/eurostat/databrowser/view/aact_eaa05/default/table",
+  "license": "CC BY 4.0",
+  "also": [
+   {
+    "name": "Eurostat",
+    "dataset": "prc_hicp_aind",
+    "url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_aind/default/table",
+    "license": "CC BY 4.0"
+   }
+  ]
+ },
+ "notes": {
+  "es": [
+   "Cuatro índices de precios sin descontar la inflación, con 2020 = 100. «Precios que cobran los agricultores»: precio al productor de toda la producción agraria (cuentas económicas de la agricultura, aact_eaa05). «Insumos»: precio de los bienes y servicios que consume el campo (semillas, energía, fertilizantes, piensos, veterinario y otros). «Alimentos» y «todos los precios»: índice de precios de consumo armonizado (IPCA, prc_hicp_aind), alimentos sin bebidas (CP011) y conjunto del índice (CP00), recalculados con base 2020.",
+   "En 2022, los fertilizantes llegaron a costar al campo un 129,7 % más que en 2020 y la energía un 83,4 % más; el conjunto de los insumos, un 37,3 % más. En 2025, los insumos cuestan un 25 % más que en 2020.",
+   "Los precios de la tienda incluyen la transformación, el transporte, la distribución, los impuestos y los alimentos importados; los agrarios, toda la producción del campo europeo, también la que se exporta o se destina a piensos. Por eso las dos series no se pueden restar para saber quién se queda la diferencia."
+  ],
+  "en": [
+   "Four price indices not adjusted for inflation, with 2020 = 100. «Prices received by farmers»: producer price of all agricultural output (economic accounts for agriculture, aact_eaa05). «Inputs»: price of the goods and services farms consume (seeds, energy, fertilisers, feed, vet and others). «Food» and «all consumer prices»: harmonised index of consumer prices (HICP, prc_hicp_aind), food excluding beverages (CP011) and the all-items index (CP00), rebased to 2020.",
+   "In 2022, fertilisers cost farms 129.7% more than in 2020 and energy 83.4% more; inputs as a whole, 37.3% more. In 2025, inputs cost 25% more than in 2020.",
+   "Shop prices include processing, transport, retail, taxes and imported food; farm prices cover all European farm output, including what is exported or used as feed. So the two series cannot be subtracted to see who keeps the difference."
+  ]
+ },
+ "retrieved": "2026-12-18",
+ "geos": {
+  "EU27": {
+   "es": "Unión Europea",
+   "en": "European Union",
+   "eu": true,
+   "aggregate": true
+  }
+ },
+ "dimensions": {
+  "series": {
+   "FARM": {
+    "es": "Precios que cobran los agricultores",
+    "en": "Prices received by farmers"
+   },
+   "INPUT": {
+    "es": "Precios de los insumos agrarios",
+    "en": "Prices of farm inputs"
+   },
+   "FOOD": {
+    "es": "Alimentos en la tienda (IPCA)",
+    "en": "Food in shops (HICP)"
+   },
+   "ALL": {
+    "es": "Todos los precios de consumo (IPCA)",
+    "en": "All consumer prices (HICP)"
+   }
+  }
+ },
+ "rows": [
+  {
+   "geo": "EU27",
+   "time": "2015",
+   "series": "FARM",
+   "value": 96.6
+  },
+  {
+   "geo": "EU27",
+   "time": "2015",
+   "series": "INPUT",
+   "value": 100.9
+  },
+  {
+   "geo": "EU27",
+   "time": "2015",
+   "series": "FOOD",
+   "value": 91.0
+  },
+  {
+   "geo": "EU27",
+   "time": "2015",
+   "series": "ALL",
+   "value": 94.6
+  },
+  {
+   "geo": "EU27",
+   "time": "2016",
+   "series": "FARM",
+   "value": 94.5
+  },
+  {
+   "geo": "EU27",
+   "time": "2016",
+   "series": "INPUT",
+   "value": 97.8
+  },
+  {
+   "geo": "EU27",
+   "time": "2016",
+   "series": "FOOD",
+   "value": 91.5
+  },
+  {
+   "geo": "EU27",
+   "time": "2016",
+   "series": "ALL",
+   "value": 94.7
+  },
+  {
+   "geo": "EU27",
+   "time": "2017",
+   "series": "FARM",
+   "value": 99.2
+  },
+  {
+   "geo": "EU27",
+   "time": "2017",
+   "series": "INPUT",
+   "value": 98.3
+  },
+  {
+   "geo": "EU27",
+   "time": "2017",
+   "series": "FOOD",
+   "value": 93.5
+  },
+  {
+   "geo": "EU27",
+   "time": "2017",
+   "series": "ALL",
+   "value": 96.2
+  },
+  {
+   "geo": "EU27",
+   "time": "2018",
+   "series": "FARM",
+   "value": 99.7
+  },
+  {
+   "geo": "EU27",
+   "time": "2018",
+   "series": "INPUT",
+   "value": 100.7
+  },
+  {
+   "geo": "EU27",
+   "time": "2018",
+   "series": "FOOD",
+   "value": 95.2
+  },
+  {
+   "geo": "EU27",
+   "time": "2018",
+   "series": "ALL",
+   "value": 97.9
+  },
+  {
+   "geo": "EU27",
+   "time": "2019",
+   "series": "FARM",
+   "value": 101.1
+  },
+  {
+   "geo": "EU27",
+   "time": "2019",
+   "series": "INPUT",
+   "value": 102.1
+  },
+  {
+   "geo": "EU27",
+   "time": "2019",
+   "series": "FOOD",
+   "value": 97.4
+  },
+  {
+   "geo": "EU27",
+   "time": "2019",
+   "series": "ALL",
+   "value": 99.3
+  },
+  {
+   "geo": "EU27",
+   "time": "2020",
+   "series": "FARM",
+   "value": 100.0
+  },
+  {
+   "geo": "EU27",
+   "time": "2020",
+   "series": "INPUT",
+   "value": 100.0
+  },
+  {
+   "geo": "EU27",
+   "time": "2020",
+   "series": "FOOD",
+   "value": 100.0
+  },
+  {
+   "geo": "EU27",
+   "time": "2020",
+   "series": "ALL",
+   "value": 100.0
+  },
+  {
+   "geo": "EU27",
+   "time": "2021",
+   "series": "FARM",
+   "value": 107.4
+  },
+  {
+   "geo": "EU27",
+   "time": "2021",
+   "series": "INPUT",
+   "value": 108.3
+  },
+  {
+   "geo": "EU27",
+   "time": "2021",
+   "series": "FOOD",
+   "value": 101.5
+  },
+  {
+   "geo": "EU27",
+   "time": "2021",
+   "series": "ALL",
+   "value": 102.9
+  },
+  {
+   "geo": "EU27",
+   "time": "2022",
+   "series": "FARM",
+   "value": 132.8
+  },
+  {
+   "geo": "EU27",
+   "time": "2022",
+   "series": "INPUT",
+   "value": 137.3
+  },
+  {
+   "geo": "EU27",
+   "time": "2022",
+   "series": "FOOD",
+   "value": 113.9
+  },
+  {
+   "geo": "EU27",
+   "time": "2022",
+   "series": "ALL",
+   "value": 112.3
+  },
+  {
+   "geo": "EU27",
+   "time": "2023",
+   "series": "FARM",
+   "value": 133.5
+  },
+  {
+   "geo": "EU27",
+   "time": "2023",
+   "series": "INPUT",
+   "value": 133.6
+  },
+  {
+   "geo": "EU27",
+   "time": "2023",
+   "series": "FOOD",
+   "value": 128.3
+  },
+  {
+   "geo": "EU27",
+   "time": "2023",
+   "series": "ALL",
+   "value": 119.5
+  },
+  {
+   "geo": "EU27",
+   "time": "2024",
+   "series": "FARM",
+   "value": 131.5
+  },
+  {
+   "geo": "EU27",
+   "time": "2024",
+   "series": "INPUT",
+   "value": 125.2
+  },
+  {
+   "geo": "EU27",
+   "time": "2024",
+   "series": "FOOD",
+   "value": 130.9
+  },
+  {
+   "geo": "EU27",
+   "time": "2024",
+   "series": "ALL",
+   "value": 122.6
+  },
+  {
+   "geo": "EU27",
+   "time": "2025",
+   "series": "FARM",
+   "value": 133.9
+  },
+  {
+   "geo": "EU27",
+   "time": "2025",
+   "series": "INPUT",
+   "value": 125.0
+  },
+  {
+   "geo": "EU27",
+   "time": "2025",
+   "series": "FOOD",
+   "value": 134.6
+  },
+  {
+   "geo": "EU27",
+   "time": "2025",
+   "series": "ALL",
+   "value": 125.6
+  }
+ ]
+}
