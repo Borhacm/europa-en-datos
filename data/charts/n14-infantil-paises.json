@@ -1,0 +1,747 @@
+{
+ "id": "n14-infantil-paises",
+ "lens": "dentro",
+ "theme": "educacion",
+ "title": {
+  "es": "En Dinamarca, el 67,2 % de los menores de 3 años va a educación infantil; en Eslovaquia, el 1,8 %",
+  "en": "In Denmark, 67.2% of children under 3 attend early childhood education; in Slovakia, 1.8%"
+ },
+ "subtitle": {
+  "es": "Menores de 3 años en educación y cuidados formales de la primera infancia, en % de los niños de esa edad, 2025. Objetivo de la UE para 2030: 45 %",
+  "en": "Children under 3 in formal early childhood education and care, as % of all children that age, 2025. EU target for 2030: 45%"
+ },
+ "unit": {
+  "es": "% de los menores de 3 años",
+  "en": "% of children under 3"
+ },
+ "source": {
+  "name": "Eurostat",
+  "dataset": "ilc_caindformal",
+  "url": "https://ec.europa.eu/eurostat/databrowser/view/ilc_caindformal/default/table",
+  "license": "CC BY 4.0"
+ },
+ "notes": {
+  "es": [
+   "Niños menores de 3 años que van a educación y cuidados formales de la primera infancia (escuelas infantiles, guarderías y cuidado profesional organizado), en % de todos los niños de esa edad, según la encuesta de condiciones de vida (EU-SILC). La encuesta pregunta por las horas en una semana normal y no tiene en cuenta el cuidado de abuelos, familiares o canguros.",
+   "La asistencia total es la suma de «de 1 a 29 horas» y «30 horas o más», calculada aquí con los valores publicados por Eurostat, redondeados a una décima.",
+   "Mide asistencia: no dice nada de la calidad de los centros, de su precio ni de cuántas plazas hay. Cuánto tiempo pagan los permisos parentales en cada país influye mucho en a qué edad empiezan los niños.",
+   "El objetivo del 45 % para 2030 es el de la Recomendación del Consejo de 8 de diciembre de 2022 sobre los objetivos de Barcelona. A los países que no habían llegado al 33 % les pide crecer un porcentaje de su tasa de 2017-2021, no necesariamente llegar al 45 %. También recomienda que los niños puedan ir al menos 25 horas semanales: la encuesta solo separa menos de 30 horas y 30 o más, así que ese umbral no se puede medir con estos datos.",
+   "Luxemburgo tiene ruptura de serie en 2025 (marca «b» de Eurostat) y el dato de Lituania de 2025 es provisional (marca «p»)."
+  ],
+  "en": [
+   "Children under 3 in formal early childhood education and care (nurseries, day-care centres and organised professional childminding), as % of all children of that age, from the EU survey on income and living conditions (EU-SILC). The survey asks about hours in a usual week and does not count care by grandparents, relatives or babysitters.",
+   "Total attendance is the sum of \"1 to 29 hours\" and \"30 hours or more\", calculated here from the values published by Eurostat, rounded to one decimal place.",
+   "It measures attendance: it says nothing about the quality of the centres, their price or how many places there are. How long parental leave is paid in each country strongly affects the age at which children start.",
+   "The 45% target for 2030 comes from the Council Recommendation of 8 December 2022 on the Barcelona targets. Countries that had not reached 33% are asked to grow by a percentage of their 2017-2021 rate, not necessarily to reach 45%. It also recommends that children can attend at least 25 hours a week: the survey only separates under 30 hours from 30 or more, so that threshold cannot be measured with these data.",
+   "Luxembourg has a break in series in 2025 (Eurostat flag \"b\") and the 2025 figure for Lithuania is provisional (flag \"p\")."
+  ]
+ },
+ "retrieved": "2026-12-22",
+ "geos": {
+  "AUT": {
+   "es": "Austria",
+   "en": "Austria",
+   "eu": true,
+   "aggregate": false
+  },
+  "BEL": {
+   "es": "Bélgica",
+   "en": "Belgium",
+   "eu": true,
+   "aggregate": false
+  },
+  "BGR": {
+   "es": "Bulgaria",
+   "en": "Bulgaria",
+   "eu": true,
+   "aggregate": false
+  },
+  "CYP": {
+   "es": "Chipre",
+   "en": "Cyprus",
+   "eu": true,
+   "aggregate": false
+  },
+  "CZE": {
+   "es": "Chequia",
+   "en": "Czechia",
+   "eu": true,
+   "aggregate": false
+  },
+  "DEU": {
+   "es": "Alemania",
+   "en": "Germany",
+   "eu": true,
+   "aggregate": false
+  },
+  "DNK": {
+   "es": "Dinamarca",
+   "en": "Denmark",
+   "eu": true,
+   "aggregate": false
+  },
+  "ESP": {
+   "es": "España",
+   "en": "Spain",
+   "eu": true,
+   "aggregate": false
+  },
+  "EST": {
+   "es": "Estonia",
+   "en": "Estonia",
+   "eu": true,
+   "aggregate": false
+  },
+  "EU27": {
+   "es": "Unión Europea",
+   "en": "European Union",
+   "eu": true,
+   "aggregate": true
+  },
+  "FIN": {
+   "es": "Finlandia",
+   "en": "Finland",
+   "eu": true,
+   "aggregate": false
+  },
+  "FRA": {
+   "es": "Francia",
+   "en": "France",
+   "eu": true,
+   "aggregate": false
+  },
+  "GRC": {
+   "es": "Grecia",
+   "en": "Greece",
+   "eu": true,
+   "aggregate": false
+  },
+  "HRV": {
+   "es": "Croacia",
+   "en": "Croatia",
+   "eu": true,
+   "aggregate": false
+  },
+  "HUN": {
+   "es": "Hungría",
+   "en": "Hungary",
+   "eu": true,
+   "aggregate": false
+  },
+  "IRL": {
+   "es": "Irlanda",
+   "en": "Ireland",
+   "eu": true,
+   "aggregate": false
+  },
+  "ITA": {
+   "es": "Italia",
+   "en": "Italy",
+   "eu": true,
+   "aggregate": false
+  },
+  "LTU": {
+   "es": "Lituania",
+   "en": "Lithuania",
+   "eu": true,
+   "aggregate": false
+  },
+  "LUX": {
+   "es": "Luxemburgo",
+   "en": "Luxembourg",
+   "eu": true,
+   "aggregate": false
+  },
+  "LVA": {
+   "es": "Letonia",
+   "en": "Latvia",
+   "eu": true,
+   "aggregate": false
+  },
+  "MLT": {
+   "es": "Malta",
+   "en": "Malta",
+   "eu": true,
+   "aggregate": false
+  },
+  "NLD": {
+   "es": "Países Bajos",
+   "en": "Netherlands",
+   "eu": true,
+   "aggregate": false
+  },
+  "POL": {
+   "es": "Polonia",
+   "en": "Poland",
+   "eu": true,
+   "aggregate": false
+  },
+  "PRT": {
+   "es": "Portugal",
+   "en": "Portugal",
+   "eu": true,
+   "aggregate": false
+  },
+  "ROU": {
+   "es": "Rumanía",
+   "en": "Romania",
+   "eu": true,
+   "aggregate": false
+  },
+  "SVK": {
+   "es": "Eslovaquia",
+   "en": "Slovakia",
+   "eu": true,
+   "aggregate": false
+  },
+  "SVN": {
+   "es": "Eslovenia",
+   "en": "Slovenia",
+   "eu": true,
+   "aggregate": false
+  },
+  "SWE": {
+   "es": "Suecia",
+   "en": "Sweden",
+   "eu": true,
+   "aggregate": false
+  }
+ },
+ "dimensions": {
+  "duration": {
+   "TOTAL": {
+    "es": "Total",
+    "en": "Total"
+   },
+   "H_GE30": {
+    "es": "30 horas semanales o más",
+    "en": "30 hours a week or more"
+   },
+   "H1-29": {
+    "es": "De 1 a 29 horas semanales",
+    "en": "1 to 29 hours a week"
+   }
+  }
+ },
+ "targets": [
+  {
+   "value": 45,
+   "label": {
+    "es": "Objetivo UE 2030: 45 %",
+    "en": "EU 2030 target: 45%"
+   }
+  }
+ ],
+ "rows": [
+  {
+   "geo": "AUT",
+   "time": "2025",
+   "value": 18.4,
+   "duration": "H1-29"
+  },
+  {
+   "geo": "BEL",
+   "time": "2025",
+   "value": 14.7,
+   "duration": "H1-29"
+  },
+  {
+   "geo": "BGR",
+   "time": "2025",
+   "value": 3.2,
+   "duration": "H1-29"
+  },
+  {
+   "geo": "CYP",
+   "time": "2025",
+   "value": 11.0,
+   "duration": "H1-29"
+  },
+  {
+   "geo": "CZE",
+   "time": "2025",
+   "value": 5.8,
+   "duration": "H1-29"
+  },
+  {
+   "geo": "DEU",
+   "time": "2025",
+   "value": 9.9,
+   "duration": "H1-29"
+  },
+  {
+   "geo": "DNK",
+   "time": "2025",
+   "value": 7.1,
+   "duration": "H1-29"
+  },
+  {
+   "geo": "ESP",
+   "time": "2025",
+   "value": 30.2,
+   "duration": "H1-29"
+  },
+  {
+   "geo": "EST",
+   "time": "2025",
+   "value": 10.7,
+   "duration": "H1-29"
+  },
+  {
+   "geo": "EU27",
+   "time": "2025",
+   "value": 14.4,
+   "duration": "H1-29"
+  },
+  {
+   "geo": "FIN",
+   "time": "2025",
+   "value": 7.3,
+   "duration": "H1-29"
+  },
+  {
+   "geo": "FRA",
+   "time": "2025",
+   "value": 16.1,
+   "duration": "H1-29"
+  },
+  {
+   "geo": "GRC",
+   "time": "2025",
+   "value": 9.5,
+   "duration": "H1-29"
+  },
+  {
+   "geo": "HRV",
+   "time": "2025",
+   "value": 2.2,
+   "duration": "H1-29"
+  },
+  {
+   "geo": "HUN",
+   "time": "2025",
+   "value": 1.1,
+   "duration": "H1-29"
+  },
+  {
+   "geo": "IRL",
+   "time": "2025",
+   "value": 12.6,
+   "duration": "H1-29"
+  },
+  {
+   "geo": "ITA",
+   "time": "2025",
+   "value": 11.9,
+   "duration": "H1-29"
+  },
+  {
+   "geo": "LTU",
+   "time": "2025",
+   "value": 0.0,
+   "duration": "H1-29",
+   "flag": "p"
+  },
+  {
+   "geo": "LUX",
+   "time": "2025",
+   "value": 11.5,
+   "duration": "H1-29",
+   "flag": "b"
+  },
+  {
+   "geo": "LVA",
+   "time": "2025",
+   "value": 3.3,
+   "duration": "H1-29"
+  },
+  {
+   "geo": "MLT",
+   "time": "2025",
+   "value": 18.7,
+   "duration": "H1-29"
+  },
+  {
+   "geo": "NLD",
+   "time": "2025",
+   "value": 55.9,
+   "duration": "H1-29"
+  },
+  {
+   "geo": "POL",
+   "time": "2025",
+   "value": 4.2,
+   "duration": "H1-29"
+  },
+  {
+   "geo": "PRT",
+   "time": "2025",
+   "value": 3.4,
+   "duration": "H1-29"
+  },
+  {
+   "geo": "ROU",
+   "time": "2025",
+   "value": 4.4,
+   "duration": "H1-29"
+  },
+  {
+   "geo": "SVK",
+   "time": "2025",
+   "value": 0.7,
+   "duration": "H1-29"
+  },
+  {
+   "geo": "SVN",
+   "time": "2025",
+   "value": 4.4,
+   "duration": "H1-29"
+  },
+  {
+   "geo": "SWE",
+   "time": "2025",
+   "value": 16.5,
+   "duration": "H1-29"
+  },
+  {
+   "geo": "AUT",
+   "time": "2025",
+   "value": 12.5,
+   "duration": "H_GE30"
+  },
+  {
+   "geo": "BEL",
+   "time": "2025",
+   "value": 33.3,
+   "duration": "H_GE30"
+  },
+  {
+   "geo": "BGR",
+   "time": "2025",
+   "value": 18.9,
+   "duration": "H_GE30"
+  },
+  {
+   "geo": "CYP",
+   "time": "2025",
+   "value": 31.4,
+   "duration": "H_GE30"
+  },
+  {
+   "geo": "CZE",
+   "time": "2025",
+   "value": 2.1,
+   "duration": "H_GE30"
+  },
+  {
+   "geo": "DEU",
+   "time": "2025",
+   "value": 16.3,
+   "duration": "H_GE30"
+  },
+  {
+   "geo": "DNK",
+   "time": "2025",
+   "value": 60.1,
+   "duration": "H_GE30"
+  },
+  {
+   "geo": "ESP",
+   "time": "2025",
+   "value": 26.6,
+   "duration": "H_GE30"
+  },
+  {
+   "geo": "EST",
+   "time": "2025",
+   "value": 24.1,
+   "duration": "H_GE30"
+  },
+  {
+   "geo": "EU27",
+   "time": "2025",
+   "value": 26.1,
+   "duration": "H_GE30"
+  },
+  {
+   "geo": "FIN",
+   "time": "2025",
+   "value": 35.9,
+   "duration": "H_GE30"
+  },
+  {
+   "geo": "FRA",
+   "time": "2025",
+   "value": 43.6,
+   "duration": "H_GE30"
+  },
+  {
+   "geo": "GRC",
+   "time": "2025",
+   "value": 14.2,
+   "duration": "H_GE30"
+  },
+  {
+   "geo": "HRV",
+   "time": "2025",
+   "value": 30.3,
+   "duration": "H_GE30"
+  },
+  {
+   "geo": "HUN",
+   "time": "2025",
+   "value": 20.0,
+   "duration": "H_GE30"
+  },
+  {
+   "geo": "IRL",
+   "time": "2025",
+   "value": 14.4,
+   "duration": "H_GE30"
+  },
+  {
+   "geo": "ITA",
+   "time": "2025",
+   "value": 23.6,
+   "duration": "H_GE30"
+  },
+  {
+   "geo": "LTU",
+   "time": "2025",
+   "value": 43.8,
+   "duration": "H_GE30",
+   "flag": "p"
+  },
+  {
+   "geo": "LUX",
+   "time": "2025",
+   "value": 44.9,
+   "duration": "H_GE30",
+   "flag": "b"
+  },
+  {
+   "geo": "LVA",
+   "time": "2025",
+   "value": 41.8,
+   "duration": "H_GE30"
+  },
+  {
+   "geo": "MLT",
+   "time": "2025",
+   "value": 37.2,
+   "duration": "H_GE30"
+  },
+  {
+   "geo": "NLD",
+   "time": "2025",
+   "value": 10.6,
+   "duration": "H_GE30"
+  },
+  {
+   "geo": "POL",
+   "time": "2025",
+   "value": 16.8,
+   "duration": "H_GE30"
+  },
+  {
+   "geo": "PRT",
+   "time": "2025",
+   "value": 54.5,
+   "duration": "H_GE30"
+  },
+  {
+   "geo": "ROU",
+   "time": "2025",
+   "value": 6.7,
+   "duration": "H_GE30"
+  },
+  {
+   "geo": "SVK",
+   "time": "2025",
+   "value": 1.1,
+   "duration": "H_GE30"
+  },
+  {
+   "geo": "SVN",
+   "time": "2025",
+   "value": 55.9,
+   "duration": "H_GE30"
+  },
+  {
+   "geo": "SWE",
+   "time": "2025",
+   "value": 43.1,
+   "duration": "H_GE30"
+  },
+  {
+   "geo": "AUT",
+   "time": "2025",
+   "duration": "TOTAL",
+   "value": 30.9
+  },
+  {
+   "geo": "BEL",
+   "time": "2025",
+   "duration": "TOTAL",
+   "value": 48.0
+  },
+  {
+   "geo": "BGR",
+   "time": "2025",
+   "duration": "TOTAL",
+   "value": 22.1
+  },
+  {
+   "geo": "CYP",
+   "time": "2025",
+   "duration": "TOTAL",
+   "value": 42.4
+  },
+  {
+   "geo": "CZE",
+   "time": "2025",
+   "duration": "TOTAL",
+   "value": 7.9
+  },
+  {
+   "geo": "DEU",
+   "time": "2025",
+   "duration": "TOTAL",
+   "value": 26.2
+  },
+  {
+   "geo": "DNK",
+   "time": "2025",
+   "duration": "TOTAL",
+   "value": 67.2
+  },
+  {
+   "geo": "ESP",
+   "time": "2025",
+   "duration": "TOTAL",
+   "value": 56.8
+  },
+  {
+   "geo": "EST",
+   "time": "2025",
+   "duration": "TOTAL",
+   "value": 34.8
+  },
+  {
+   "geo": "EU27",
+   "time": "2025",
+   "duration": "TOTAL",
+   "value": 40.5
+  },
+  {
+   "geo": "FIN",
+   "time": "2025",
+   "duration": "TOTAL",
+   "value": 43.2
+  },
+  {
+   "geo": "FRA",
+   "time": "2025",
+   "duration": "TOTAL",
+   "value": 59.7
+  },
+  {
+   "geo": "GRC",
+   "time": "2025",
+   "duration": "TOTAL",
+   "value": 23.7
+  },
+  {
+   "geo": "HRV",
+   "time": "2025",
+   "duration": "TOTAL",
+   "value": 32.5
+  },
+  {
+   "geo": "HUN",
+   "time": "2025",
+   "duration": "TOTAL",
+   "value": 21.1
+  },
+  {
+   "geo": "IRL",
+   "time": "2025",
+   "duration": "TOTAL",
+   "value": 27.0
+  },
+  {
+   "geo": "ITA",
+   "time": "2025",
+   "duration": "TOTAL",
+   "value": 35.5
+  },
+  {
+   "geo": "LTU",
+   "time": "2025",
+   "duration": "TOTAL",
+   "value": 43.8,
+   "flag": "p"
+  },
+  {
+   "geo": "LUX",
+   "time": "2025",
+   "duration": "TOTAL",
+   "value": 56.4,
+   "flag": "b"
+  },
+  {
+   "geo": "LVA",
+   "time": "2025",
+   "duration": "TOTAL",
+   "value": 45.1
+  },
+  {
+   "geo": "MLT",
+   "time": "2025",
+   "duration": "TOTAL",
+   "value": 55.9
+  },
+  {
+   "geo": "NLD",
+   "time": "2025",
+   "duration": "TOTAL",
+   "value": 66.5
+  },
+  {
+   "geo": "POL",
+   "time": "2025",
+   "duration": "TOTAL",
+   "value": 21.0
+  },
+  {
+   "geo": "PRT",
+   "time": "2025",
+   "duration": "TOTAL",
+   "value": 57.9
+  },
+  {
+   "geo": "ROU",
+   "time": "2025",
+   "duration": "TOTAL",
+   "value": 11.1
+  },
+  {
+   "geo": "SVK",
+   "time": "2025",
+   "duration": "TOTAL",
+   "value": 1.8
+  },
+  {
+   "geo": "SVN",
+   "time": "2025",
+   "duration": "TOTAL",
+   "value": 60.3
+  },
+  {
+   "geo": "SWE",
+   "time": "2025",
+   "duration": "TOTAL",
+   "value": 59.6
+  }
+ ]
+}
