@@ -43,6 +43,7 @@ Salida resumida de `python3 editorial/revisar.py solapes <dataset> <palabra>` y 
 - [ ] Ningún hallazgo se repite en dos miradas ni en otra pieza publicada, y ninguna cifra de titular está en dos gráficos.
 - [ ] Dos gráficos explicativos o más: ...
 - [ ] Ficha de política con enlace oficial, o dos estudios independientes citados en `sources`.
+- [ ] `editorial/investigar.py <id>` termina sin errores y cada estudio o norma que cita el texto está en `editorial/investigacion/<id>.md`.
 - [ ] Párrafo de "Lo que no dicen estos datos".
 - [ ] Enlace a otra pieza publicada en el texto.
 - [ ] Los filtros de cada consulta coinciden con los subtítulos y las notas.
