@@ -1,0 +1,280 @@
+{
+ "id": "sle1-minimo-mediana",
+ "lens": "elige",
+ "theme": "salarios",
+ "title": {
+  "es": "El salario mínimo es el 62,5 % del salario mediano en Francia y el 42,7 % en Estonia; en EE. UU., el 24,1 %",
+  "en": "The minimum wage is 62.5% of the median wage in France and 42.7% in Estonia; in the US, 24.1%"
+ },
+ "subtitle": {
+  "es": "Salario mínimo legal en % del salario mediano de los trabajadores a tiempo completo, 2025. En 2 de los 20 países con datos llega al 60 %",
+  "en": "Statutory minimum wage as % of the median wage of full-time workers, 2025. In 2 of the 20 countries with data it reaches 60%"
+ },
+ "unit": {
+  "es": "% del salario mediano",
+  "en": "% of the median wage"
+ },
+ "source": {
+  "name": "OCDE, Minimum relative to average wages of full-time workers",
+  "dataset": "DSD_EARNINGS@MIN2AVE",
+  "url": "https://data-explorer.oecd.org/vis?df[ds]=dsDisseminateFinalDMZ&df[id]=DSD_EARNINGS%40MIN2AVE&df[ag]=OECD.ELS.SAE",
+  "license": "CC BY 4.0"
+ },
+ "notes": {
+  "es": [
+   "Salario mínimo legal dividido por el salario mediano de los trabajadores a tiempo completo (el que deja a la mitad por encima y a la otra mitad por debajo). La línea marca el 60 % de la mediana, una de las referencias orientativas que cita la Directiva (UE) 2022/2041; no es una obligación.",
+   "Austria, Dinamarca, Finlandia, Italia y Suecia no tienen salario mínimo legal: lo fijan los convenios colectivos. La OCDE no publica el dato de Chipre y Malta, que no son miembros. En EE. UU. se usa el salario mínimo federal; muchos estados tienen uno más alto.",
+   "La OCDE usa los salarios de los trabajadores a tiempo completo, que son más altos que los de todos los asalariados, así que sus porcentajes pueden ser más bajos que los que cada país envía a la Comisión Europea. En España, el porcentaje ha pasado del 37,1 % en 2015 al 55,3 % en 2025."
+  ],
+  "en": [
+   "Statutory minimum wage divided by the median wage of full-time workers (the one with half of workers above and half below). The line marks 60% of the median, one of the indicative reference values mentioned in Directive (EU) 2022/2041; it is not an obligation.",
+   "Austria, Denmark, Finland, Italy and Sweden have no statutory minimum wage: it is set by collective agreements. The OECD publishes no figure for Cyprus and Malta, which are not members. For the US, the federal minimum wage is used; many states have a higher one.",
+   "The OECD uses the wages of full-time workers, which are higher than those of all employees, so its percentages may be lower than the ones each country reports to the European Commission. In Spain, the share has gone from 37.1% in 2015 to 55.3% in 2025."
+  ]
+ },
+ "retrieved": "2026-12-25",
+ "geos": {
+  "BEL": {
+   "es": "Bélgica",
+   "en": "Belgium",
+   "eu": true,
+   "aggregate": false
+  },
+  "BGR": {
+   "es": "Bulgaria",
+   "en": "Bulgaria",
+   "eu": true,
+   "aggregate": false
+  },
+  "CZE": {
+   "es": "Chequia",
+   "en": "Czechia",
+   "eu": true,
+   "aggregate": false
+  },
+  "DEU": {
+   "es": "Alemania",
+   "en": "Germany",
+   "eu": true,
+   "aggregate": false
+  },
+  "ESP": {
+   "es": "España",
+   "en": "Spain",
+   "eu": true,
+   "aggregate": false
+  },
+  "EST": {
+   "es": "Estonia",
+   "en": "Estonia",
+   "eu": true,
+   "aggregate": false
+  },
+  "FRA": {
+   "es": "Francia",
+   "en": "France",
+   "eu": true,
+   "aggregate": false
+  },
+  "GRC": {
+   "es": "Grecia",
+   "en": "Greece",
+   "eu": true,
+   "aggregate": false
+  },
+  "HRV": {
+   "es": "Croacia",
+   "en": "Croatia",
+   "eu": true,
+   "aggregate": false
+  },
+  "HUN": {
+   "es": "Hungría",
+   "en": "Hungary",
+   "eu": true,
+   "aggregate": false
+  },
+  "IRL": {
+   "es": "Irlanda",
+   "en": "Ireland",
+   "eu": true,
+   "aggregate": false
+  },
+  "LTU": {
+   "es": "Lituania",
+   "en": "Lithuania",
+   "eu": true,
+   "aggregate": false
+  },
+  "LUX": {
+   "es": "Luxemburgo",
+   "en": "Luxembourg",
+   "eu": true,
+   "aggregate": false
+  },
+  "LVA": {
+   "es": "Letonia",
+   "en": "Latvia",
+   "eu": true,
+   "aggregate": false
+  },
+  "NLD": {
+   "es": "Países Bajos",
+   "en": "Netherlands",
+   "eu": true,
+   "aggregate": false
+  },
+  "POL": {
+   "es": "Polonia",
+   "en": "Poland",
+   "eu": true,
+   "aggregate": false
+  },
+  "PRT": {
+   "es": "Portugal",
+   "en": "Portugal",
+   "eu": true,
+   "aggregate": false
+  },
+  "ROU": {
+   "es": "Rumanía",
+   "en": "Romania",
+   "eu": true,
+   "aggregate": false
+  },
+  "SVK": {
+   "es": "Eslovaquia",
+   "en": "Slovakia",
+   "eu": true,
+   "aggregate": false
+  },
+  "SVN": {
+   "es": "Eslovenia",
+   "en": "Slovenia",
+   "eu": true,
+   "aggregate": false
+  },
+  "USA": {
+   "es": "Estados Unidos",
+   "en": "United States",
+   "eu": false,
+   "aggregate": false
+  }
+ },
+ "targets": [
+  {
+   "value": 60,
+   "label": {
+    "es": "Referencia orientativa: 60 %",
+    "en": "Indicative reference: 60%"
+   }
+  }
+ ],
+ "rows": [
+  {
+   "geo": "BEL",
+   "time": "2025",
+   "value": 47.5
+  },
+  {
+   "geo": "BGR",
+   "time": "2025",
+   "value": 53.2
+  },
+  {
+   "geo": "CZE",
+   "time": "2025",
+   "value": 46.9
+  },
+  {
+   "geo": "DEU",
+   "time": "2025",
+   "value": 49.6
+  },
+  {
+   "geo": "ESP",
+   "time": "2025",
+   "value": 55.3
+  },
+  {
+   "geo": "EST",
+   "time": "2025",
+   "value": 42.7
+  },
+  {
+   "geo": "FRA",
+   "time": "2025",
+   "value": 62.5
+  },
+  {
+   "geo": "GRC",
+   "time": "2025",
+   "value": 50.1
+  },
+  {
+   "geo": "HRV",
+   "time": "2025",
+   "value": 53.9
+  },
+  {
+   "geo": "HUN",
+   "time": "2025",
+   "value": 47.6
+  },
+  {
+   "geo": "IRL",
+   "time": "2025",
+   "value": 51.1
+  },
+  {
+   "geo": "LTU",
+   "time": "2025",
+   "value": 50.1
+  },
+  {
+   "geo": "LUX",
+   "time": "2025",
+   "value": 56.4
+  },
+  {
+   "geo": "LVA",
+   "time": "2025",
+   "value": 44.8
+  },
+  {
+   "geo": "NLD",
+   "time": "2025",
+   "value": 48.3
+  },
+  {
+   "geo": "POL",
+   "time": "2025",
+   "value": 59.2
+  },
+  {
+   "geo": "PRT",
+   "time": "2025",
+   "value": 58.9
+  },
+  {
+   "geo": "ROU",
+   "time": "2025",
+   "value": 60.5
+  },
+  {
+   "geo": "SVK",
+   "time": "2025",
+   "value": 51.5
+  },
+  {
+   "geo": "SVN",
+   "time": "2025",
+   "value": 58.5
+  },
+  {
+   "geo": "USA",
+   "time": "2025",
+   "value": 24.1
+  }
+ ]
+}

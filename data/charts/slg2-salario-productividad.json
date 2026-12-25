@@ -1,0 +1,500 @@
+{
+ "id": "slg2-salario-productividad",
+ "lens": "gigantes",
+ "theme": "salarios",
+ "title": {
+  "es": "Desde 2000, el salario real ha crecido menos que la productividad en EE. UU. y en 13 de 22 países de la UE",
+  "en": "Since 2000, real wages have grown less than productivity in the US and in 13 of 22 EU countries"
+ },
+ "subtitle": {
+  "es": "Salario medio real y PIB real por hora trabajada, índice 2000 = 100, en 2025. En EE. UU., el salario sube un 30 % y la productividad, un 51 %",
+  "en": "Real average wage and real GDP per hour worked, index 2000 = 100, in 2025. In the US, wages rise 30% and productivity 51%"
+ },
+ "unit": {
+  "es": "índice, 2000 = 100",
+  "en": "index, 2000 = 100"
+ },
+ "source": {
+  "name": "OCDE, Average annual wages",
+  "dataset": "DSD_EARNINGS@AV_AN_WAGE",
+  "url": "https://data-explorer.oecd.org/vis?df[ds]=dsDisseminateFinalDMZ&df[id]=DSD_EARNINGS%40AV_AN_WAGE&df[ag]=OECD.ELS.SAE",
+  "license": "CC BY 4.0",
+  "also": [
+   {
+    "name": "OCDE, Productivity database (PIB por hora trabajada)",
+    "dataset": "DSD_PDB@DF_PDB",
+    "url": "https://data-explorer.oecd.org/vis?df[ds]=dsDisseminateFinalDMZ&df[id]=DSD_PDB%40DF_PDB&df[ag]=OECD.SDD.TPS",
+    "license": "CC BY 4.0"
+   }
+  ]
+ },
+ "notes": {
+  "es": [
+   "Dos índices con 2000 = 100: el salario medio anual por asalariado a tiempo completo, a precios constantes (OCDE, Average annual wages), y el PIB a precios constantes por hora trabajada (OCDE, Productivity database). Si el punto del salario queda a la izquierda del de la productividad, el salario ha crecido menos.",
+   "No es una resta exacta. El salario se deflacta con los precios del consumo y el PIB con los de toda la producción; el salario es por asalariado a tiempo completo y la productividad, por hora de todos los ocupados; y el salario no incluye las cotizaciones de la empresa. Por eso una distancia pequeña no basta para hablar de reparto.",
+   "En Dinamarca, Finlandia y Suecia, los dos índices están a menos de dos puntos. El PIB de Irlanda está muy inflado por los beneficios de las multinacionales extranjeras, así que su productividad no se puede comparar con la de los demás. Faltan los países que no son miembros de la OCDE y no hay dato del conjunto de la UE."
+  ],
+  "en": [
+   "Two indices with 2000 = 100: the average annual wage per full-time employee, at constant prices (OECD, Average annual wages), and GDP at constant prices per hour worked (OECD, Productivity database). If the wage dot sits to the left of the productivity dot, wages have grown less.",
+   "It is not an exact subtraction. Wages are deflated with consumer prices and GDP with the prices of all output; wages are per full-time employee and productivity is per hour of all people in work; and wages exclude employer contributions. So a small gap is not enough to talk about how income is shared.",
+   "In Denmark, Finland and Sweden, the two indices are less than two points apart. Ireland's GDP is heavily inflated by the profits of foreign multinationals, so its productivity cannot be compared with the others'. Countries that are not OECD members are missing and there is no figure for the EU as a whole."
+  ]
+ },
+ "retrieved": "2026-12-25",
+ "geos": {
+  "AUT": {
+   "es": "Austria",
+   "en": "Austria",
+   "eu": true,
+   "aggregate": false
+  },
+  "BEL": {
+   "es": "Bélgica",
+   "en": "Belgium",
+   "eu": true,
+   "aggregate": false
+  },
+  "CZE": {
+   "es": "Chequia",
+   "en": "Czechia",
+   "eu": true,
+   "aggregate": false
+  },
+  "DEU": {
+   "es": "Alemania",
+   "en": "Germany",
+   "eu": true,
+   "aggregate": false
+  },
+  "DNK": {
+   "es": "Dinamarca",
+   "en": "Denmark",
+   "eu": true,
+   "aggregate": false
+  },
+  "ESP": {
+   "es": "España",
+   "en": "Spain",
+   "eu": true,
+   "aggregate": false
+  },
+  "EST": {
+   "es": "Estonia",
+   "en": "Estonia",
+   "eu": true,
+   "aggregate": false
+  },
+  "FIN": {
+   "es": "Finlandia",
+   "en": "Finland",
+   "eu": true,
+   "aggregate": false
+  },
+  "FRA": {
+   "es": "Francia",
+   "en": "France",
+   "eu": true,
+   "aggregate": false
+  },
+  "GRC": {
+   "es": "Grecia",
+   "en": "Greece",
+   "eu": true,
+   "aggregate": false
+  },
+  "HUN": {
+   "es": "Hungría",
+   "en": "Hungary",
+   "eu": true,
+   "aggregate": false
+  },
+  "IRL": {
+   "es": "Irlanda",
+   "en": "Ireland",
+   "eu": true,
+   "aggregate": false
+  },
+  "ITA": {
+   "es": "Italia",
+   "en": "Italy",
+   "eu": true,
+   "aggregate": false
+  },
+  "LTU": {
+   "es": "Lituania",
+   "en": "Lithuania",
+   "eu": true,
+   "aggregate": false
+  },
+  "LUX": {
+   "es": "Luxemburgo",
+   "en": "Luxembourg",
+   "eu": true,
+   "aggregate": false
+  },
+  "LVA": {
+   "es": "Letonia",
+   "en": "Latvia",
+   "eu": true,
+   "aggregate": false
+  },
+  "NLD": {
+   "es": "Países Bajos",
+   "en": "Netherlands",
+   "eu": true,
+   "aggregate": false
+  },
+  "POL": {
+   "es": "Polonia",
+   "en": "Poland",
+   "eu": true,
+   "aggregate": false
+  },
+  "PRT": {
+   "es": "Portugal",
+   "en": "Portugal",
+   "eu": true,
+   "aggregate": false
+  },
+  "SVK": {
+   "es": "Eslovaquia",
+   "en": "Slovakia",
+   "eu": true,
+   "aggregate": false
+  },
+  "SVN": {
+   "es": "Eslovenia",
+   "en": "Slovenia",
+   "eu": true,
+   "aggregate": false
+  },
+  "SWE": {
+   "es": "Suecia",
+   "en": "Sweden",
+   "eu": true,
+   "aggregate": false
+  },
+  "USA": {
+   "es": "Estados Unidos",
+   "en": "United States",
+   "eu": false,
+   "aggregate": false
+  }
+ },
+ "dimensions": {
+  "measure": {
+   "WAGE": {
+    "es": "Salario medio real",
+    "en": "Real average wage"
+   },
+   "PROD": {
+    "es": "PIB por hora trabajada",
+    "en": "GDP per hour worked"
+   }
+  }
+ },
+ "wages_behind": [
+  "AUT",
+  "BEL",
+  "DNK",
+  "FIN",
+  "DEU",
+  "GRC",
+  "IRL",
+  "ITA",
+  "NLD",
+  "POL",
+  "PRT",
+  "SVK",
+  "ESP"
+ ],
+ "wages_ahead": [
+  "CZE",
+  "EST",
+  "FRA",
+  "HUN",
+  "LVA",
+  "LTU",
+  "LUX",
+  "SVN",
+  "SWE"
+ ],
+ "rows": [
+  {
+   "geo": "AUT",
+   "time": "2025",
+   "measure": "PROD",
+   "value": 127.2
+  },
+  {
+   "geo": "AUT",
+   "time": "2025",
+   "measure": "WAGE",
+   "value": 115.7
+  },
+  {
+   "geo": "BEL",
+   "time": "2025",
+   "measure": "PROD",
+   "value": 117.8
+  },
+  {
+   "geo": "BEL",
+   "time": "2025",
+   "measure": "WAGE",
+   "value": 111.7
+  },
+  {
+   "geo": "CZE",
+   "time": "2025",
+   "measure": "PROD",
+   "value": 165.8
+  },
+  {
+   "geo": "CZE",
+   "time": "2025",
+   "measure": "WAGE",
+   "value": 180.2
+  },
+  {
+   "geo": "DEU",
+   "time": "2025",
+   "measure": "PROD",
+   "value": 121.9
+  },
+  {
+   "geo": "DEU",
+   "time": "2025",
+   "measure": "WAGE",
+   "value": 119.1
+  },
+  {
+   "geo": "DNK",
+   "time": "2025",
+   "measure": "PROD",
+   "value": 131.8
+  },
+  {
+   "geo": "DNK",
+   "time": "2025",
+   "measure": "WAGE",
+   "value": 130.0
+  },
+  {
+   "geo": "ESP",
+   "time": "2025",
+   "measure": "PROD",
+   "value": 119.4
+  },
+  {
+   "geo": "ESP",
+   "time": "2025",
+   "measure": "WAGE",
+   "value": 108.2
+  },
+  {
+   "geo": "EST",
+   "time": "2025",
+   "measure": "PROD",
+   "value": 202.8
+  },
+  {
+   "geo": "EST",
+   "time": "2025",
+   "measure": "WAGE",
+   "value": 243.2
+  },
+  {
+   "geo": "FIN",
+   "time": "2025",
+   "measure": "PROD",
+   "value": 122.0
+  },
+  {
+   "geo": "FIN",
+   "time": "2025",
+   "measure": "WAGE",
+   "value": 120.7
+  },
+  {
+   "geo": "FRA",
+   "time": "2025",
+   "measure": "PROD",
+   "value": 117.4
+  },
+  {
+   "geo": "FRA",
+   "time": "2025",
+   "measure": "WAGE",
+   "value": 120.2
+  },
+  {
+   "geo": "GRC",
+   "time": "2025",
+   "measure": "PROD",
+   "value": 105.6
+  },
+  {
+   "geo": "GRC",
+   "time": "2025",
+   "measure": "WAGE",
+   "value": 99.1
+  },
+  {
+   "geo": "HUN",
+   "time": "2025",
+   "measure": "PROD",
+   "value": 170.4
+  },
+  {
+   "geo": "HUN",
+   "time": "2025",
+   "measure": "WAGE",
+   "value": 192.8
+  },
+  {
+   "geo": "IRL",
+   "time": "2025",
+   "measure": "PROD",
+   "value": 248.7
+  },
+  {
+   "geo": "IRL",
+   "time": "2025",
+   "measure": "WAGE",
+   "value": 145.7
+  },
+  {
+   "geo": "ITA",
+   "time": "2025",
+   "measure": "PROD",
+   "value": 99.7
+  },
+  {
+   "geo": "ITA",
+   "time": "2025",
+   "measure": "WAGE",
+   "value": 97.1
+  },
+  {
+   "geo": "LTU",
+   "time": "2025",
+   "measure": "PROD",
+   "value": 238.2
+  },
+  {
+   "geo": "LTU",
+   "time": "2025",
+   "measure": "WAGE",
+   "value": 308.6
+  },
+  {
+   "geo": "LUX",
+   "time": "2025",
+   "measure": "PROD",
+   "value": 97.7
+  },
+  {
+   "geo": "LUX",
+   "time": "2025",
+   "measure": "WAGE",
+   "value": 127.2
+  },
+  {
+   "geo": "LVA",
+   "time": "2025",
+   "measure": "PROD",
+   "value": 249.7
+  },
+  {
+   "geo": "LVA",
+   "time": "2025",
+   "measure": "WAGE",
+   "value": 292.2
+  },
+  {
+   "geo": "NLD",
+   "time": "2025",
+   "measure": "PROD",
+   "value": 117.6
+  },
+  {
+   "geo": "NLD",
+   "time": "2025",
+   "measure": "WAGE",
+   "value": 106.7
+  },
+  {
+   "geo": "POL",
+   "time": "2025",
+   "measure": "PROD",
+   "value": 210.4
+  },
+  {
+   "geo": "POL",
+   "time": "2025",
+   "measure": "WAGE",
+   "value": 175.6
+  },
+  {
+   "geo": "PRT",
+   "time": "2025",
+   "measure": "PROD",
+   "value": 124.1
+  },
+  {
+   "geo": "PRT",
+   "time": "2025",
+   "measure": "WAGE",
+   "value": 116.4
+  },
+  {
+   "geo": "SVK",
+   "time": "2025",
+   "measure": "PROD",
+   "value": 208.6
+  },
+  {
+   "geo": "SVK",
+   "time": "2025",
+   "measure": "WAGE",
+   "value": 170.4
+  },
+  {
+   "geo": "SVN",
+   "time": "2025",
+   "measure": "PROD",
+   "value": 155.7
+  },
+  {
+   "geo": "SVN",
+   "time": "2025",
+   "measure": "WAGE",
+   "value": 166.5
+  },
+  {
+   "geo": "SWE",
+   "time": "2025",
+   "measure": "PROD",
+   "value": 133.7
+  },
+  {
+   "geo": "SWE",
+   "time": "2025",
+   "measure": "WAGE",
+   "value": 134.0
+  },
+  {
+   "geo": "USA",
+   "time": "2025",
+   "measure": "PROD",
+   "value": 150.6
+  },
+  {
+   "geo": "USA",
+   "time": "2025",
+   "measure": "WAGE",
+   "value": 130.2
+  }
+ ]
+}
