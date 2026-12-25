@@ -2,6 +2,7 @@
 // Portada: abre la última pieza publicada con su gráfico (o la fijada en PINNED, lib/home.ts); después, las cifras del
 // país del lector frente a la UE y los temas agrupados, con la UE frente a EE. UU. y China.
 import Base from "../layouts/Base.astro";
+import Signup from "../components/Signup.astro";
 import { countryPath, formatDate, paths, themePath, ui, type Lang } from "../lib/i18n";
 import { countries as allCountries } from "../lib/countries";
 import { GROUPS, cardData, cardsFor, countryFigs, latestPieces, leadPiece, rankText, sparkPaths } from "../lib/home";
@@ -218,6 +219,8 @@ const groups = GROUPS.map((g) => ({
     ))}
     <a class="all" href={paths.themes[lang]}>{copy.allThemes}</a>
   </section>
+
+  <Signup lang={lang} place="home" />
 
   <section class="wrap about" data-ev-section="about">
     <p>{copy.about} <a href={paths.method[lang]}>{copy.method}</a></p>

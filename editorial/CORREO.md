@@ -1,0 +1,31 @@
+# Correo semanal
+
+Brevo guarda la lista, pide la confirmación y manda cada semana lo nuevo del RSS. La web solo lleva el formulario
+(`web/src/components/Signup.astro`), que no aparece hasta que su dirección está en `web/src/lib/newsletter.ts`.
+
+## Puesta en marcha
+
+1. **Cuenta y dominio.** Crea la cuenta gratuita en Brevo y verifica `bocal.online` como dominio de envío (te da unos
+   registros DNS). Remitente: «Europa en datos».
+2. **Comprobar el RSS.** En las integraciones, busca «RSS campaign» y confirma que el plan gratuito deja activarla. Si no
+   deja, para aquí: el resto depende de eso.
+3. **Dos listas:** «Europa en datos (es)» y «Europe in data (en)».
+4. **Un formulario por lista,** con doble confirmación, un solo campo (correo) y sin captcha. Páginas de vuelta:
+
+   | | Tras enviar | Tras confirmar |
+   |---|---|---|
+   | Español | `https://europa.bocal.online/es/suscripcion/revisa-tu-correo/` | `https://europa.bocal.online/es/suscripcion/confirmada/` |
+   | Inglés | `https://europa.bocal.online/en/newsletter/check-your-email/` | `https://europa.bocal.online/en/newsletter/confirmed/` |
+
+5. **Una campaña RSS semanal por lista:**
+
+   | | Fuente | Día propuesto |
+   |---|---|---|
+   | Español | `https://europa.bocal.online/es/rss.xml` | lunes |
+   | Inglés | `https://europa.bocal.online/en/rss.xml` | martes |
+
+   El plan gratuito manda 300 correos al día en toda la cuenta. Por eso cada lista de las dos webs sale un día distinto.
+6. **Conectar la web.** En cada formulario, Compartir > HTML simple: copia el atributo `action` en `FORMS`.
+7. **Probar** el alta completa con un correo propio, en los dos idiomas, antes de publicar.
+
+Para ver el formulario sin configurar nada: `NEWSLETTER_TEST_URL=https://example.com npm run build`.
