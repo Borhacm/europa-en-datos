@@ -8,6 +8,8 @@
 //   data_download     descarga el JSON de un gráfico (chart_id)
 //   source_click      sigue el enlace a una fuente (chart_id, link_domain)
 //   focus_region      elige un país para destacar (region)
+//   home_click        clic en un enlace de la portada (location: bloque, link_path)
+//   menu_open         abre el menú en pantallas estrechas
 // Del DS, sin configurar nada: web_vital, js_error, outbound_click, page_not_found (página 404).
 import {
   configureAnalytics, ga4Adapter, track, installDelegatedTracking, installErrorTracking, reportWebVitals,
@@ -22,6 +24,9 @@ const chartOf = (el: Element) => el.closest<HTMLElement>("figure[id]")?.id;
 
 document.addEventListener("click", (e) => {
   const t = e.target as Element;
+  const homeLink = t.closest<HTMLAnchorElement>("main [data-ev-section] a[href]");
+  if (homeLink) track("home_click", { location: homeLink.closest<HTMLElement>("[data-ev-section]")!.dataset.evSection!, link_path: homeLink.pathname + homeLink.hash });
+
   const control = t.closest<HTMLButtonElement>("figure .controls [role=radio]");
   if (control) track("chart_control", { chart_id: chartOf(control), control_value: control.textContent ?? "" });
 

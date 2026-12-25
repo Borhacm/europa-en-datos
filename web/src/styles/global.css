@@ -4,6 +4,12 @@
    Los colores de EE. UU. y China son datos: se quedan aquí, validados con el validador de la skill
    dataviz (CVD y contraste, claro y oscuro). */
 
+/* Mientras cargan las tipografías, Arial estrechada a su mismo ancho: los titulares ocupan ya sus líneas
+   definitivas y la página no salta. Los porcentajes son el ancho aproximado de cada una respecto a Arial, algo por debajo para no partir líneas de más. */
+@font-face { font-family: "Sofia Extra reserva"; src: local("Arial Bold"), local("Arial-BoldMT"), local("Liberation Sans Bold"); size-adjust: 60%; font-weight: 700 800; }
+@font-face { font-family: "Sofia Semi reserva"; src: local("Arial"), local("ArialMT"), local("Liberation Sans"); size-adjust: 87%; font-weight: 400 700; }
+@font-face { font-family: "Sofia reserva"; src: local("Arial"), local("ArialMT"), local("Liberation Sans"); size-adjust: 93%; font-weight: 400 700; }
+
 :root {
   --paper: var(--ds-color-bg);
   --paper-raised: var(--ds-color-surface);
@@ -27,9 +33,9 @@
   --ord-2: var(--ds-viz-ord-2);
   --ord-3: var(--ds-viz-ord-3);
 
-  --font-sans: var(--ds-font-body);
-  --font-semi: var(--ds-font-data);
-  --font-display: var(--ds-font-display);
+  --font-sans: "Sofia Sans", "Sofia reserva", var(--ds-font-body);
+  --font-semi: "Sofia Sans Semi Condensed", "Sofia Semi reserva", var(--ds-font-data);
+  --font-display: "Sofia Sans Extra Condensed", "Sofia Extra reserva", var(--ds-font-display);
 
   --measure: 40rem;
   --wide: 70rem;
