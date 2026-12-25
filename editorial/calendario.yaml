@@ -123,6 +123,56 @@ notas:
     tema: transporte
     fuentes: ["Eurostat sdg_11_40 (hasta 2024, comprobado el 24/11/2026)", "Eurostat tran_sf_roadus (desglose por tipo de usuario, hasta 2024)"]
 
+  # Añadidas el 25/12/2026 (n16-n22). Fuentes comprobadas ese día.
+  - id: n16
+    titulo: Jóvenes que ni estudian ni trabajan frente al objetivo de la UE
+    angulo: "Personas de 15 a 29 años que ni trabajan ni se forman, por país, frente al objetivo del 9 % para 2030 del Plan de Acción del Pilar Europeo de Derechos Sociales (COM(2021) 102: comprobar el texto en la fuente oficial). En la UE, el 11,0 % en 2025 (filtros: sex=T, age=Y15-29, training=NO_FE_NO_NFE, wstatus=NEMP, unit=PC). Puede añadir la diferencia entre mujeres y hombres. Descriptivo. Enlazar la nota n08 y el tema Empleo, que publican el paro juvenil, y explicar por qué no es lo mismo."
+    mirada: dentro
+    tema: empleo
+    fuentes: ["Eurostat edat_lfse_20 (hasta 2025, comprobado el 25/12/2026)"]
+
+  - id: n17
+    titulo: Cuántos años se viven con buena salud, país por país
+    angulo: "Años de vida saludable al nacer frente a la esperanza de vida, por país, y qué parte de la vida se pasa sin limitaciones (hlth_hle=HLY_Y0, LE_Y0 y HLY_LE_Y0_PC, sex=T). Descriptivo: los años saludables salen de una pregunta de encuesta sobre limitaciones, y la forma de responder cambia entre países; hay que decirlo. Enlazar el tema Sanidad y no repetir la esperanza de vida del tema Libertades."
+    mirada: dentro
+    tema: sanidad
+    fuentes: ["Eurostat hlth_hlye (hasta 2024, comprobado el 25/12/2026)"]
+
+  - id: n18
+    titulo: Cuántas empresas usan la nube y cuánto falta para el objetivo de 2030
+    angulo: "Empresas de 10 o más empleados que contratan servicios en la nube, por país: 52,7 % en la UE en 2025 (filtros: size_emp=GE10, nace_r2=C10-S951_X_K, indic_is=E_CC, unit=PC_ENT). El programa de la Década Digital (Decisión (UE) 2022/2481) fija para 2030 que al menos el 75 % de las empresas use nube, macrodatos o IA: comprobar en el texto qué cuenta exactamente, porque el objetivo no es solo la nube y no se puede comparar sin decirlo. Enlazar el tema IA y digital, que publica el uso de IA."
+    mirada: elige
+    tema: ia-digital
+    fuentes: ["Eurostat isoc_cicce_use (hasta 2025, comprobado el 25/12/2026; en 2024 casi no hay países)", "EUR-Lex: Decisión (UE) 2022/2481"]
+
+  - id: n19
+    titulo: Cuántas viviendas se autorizan en cada país
+    angulo: "Permisos de obra para viviendas por país: evolución desde 2015 y cambio en 2025. Al comparar países, usar viviendas por 1.000 habitantes si la serie da el número de viviendas; si solo hay índice, comparar evoluciones y no niveles. Descriptivo: un permiso no es una vivienda terminada. Enlazar la nota n01 y el tema Vivienda, que tratan precios y coste, sin atribuir las subidas de precio a la falta de permisos."
+    mirada: dentro
+    tema: vivienda
+    fuentes: ["Eurostat sts_cobp_a (hasta 2025, comprobado el 25/12/2026)", "Eurostat demo_pjan (población)"]
+
+  - id: n20
+    titulo: Lo que pagan los hogares por el gas en cada país
+    angulo: "Precio del gas para un hogar de consumo medio, con impuestos, por país, en el primer semestre de 2026, y cambio desde 2021 (filtros: nrg_cons=GJ20-199, tax=I_TAX, currency=EUR, unit=KWH). Puede añadir qué parte del precio son impuestos. Descriptivo: no todos los países tienen dato y en algunos casi nadie usa gas en casa. Enlazar la nota n04, que publica el precio de la luz, y el tema Energía."
+    mirada: dentro
+    tema: energia
+    fuentes: ["Eurostat nrg_pc_202 (hasta el primer semestre de 2026, comprobado el 25/12/2026)"]
+
+  - id: n21
+    titulo: "Servicios: cuánto compra y cuánto vende la UE a Estados Unidos"
+    angulo: "Exportaciones, importaciones y saldo de servicios de la UE con EE. UU., por tipo (viajes, transporte, propiedad intelectual, informática, servicios empresariales). Dato de partida que hay que revisar: la serie da en 2025 un saldo total de 21.150 millones de euros a favor de la UE (geo=EU27_2020, partner=US, bop_item=SI, stk_flow=BAL, currency=MIO_EUR). Contrastar con la publicación de Eurostat, porque las cifras de EE. UU. no coinciden con las europeas y hay que decirlo. Descriptivo: parte del saldo depende de dónde declaran sus ingresos las multinacionales. Enlazar el tema Comercio, que publica el saldo de bienes."
+    mirada: gigantes
+    tema: comercio
+    fuentes: ["Eurostat bop_its6_det (hasta 2025, comprobado el 25/12/2026)"]
+
+  - id: n22
+    titulo: "PISA 2025: cuántos alumnos de 15 años no alcanzan el nivel básico"
+    angulo: "Alumnos de 15 años con bajo rendimiento en lectura, matemáticas y ciencias por país, y cambio desde 2022. En la UE, el 31,3 % en lectura en 2025, frente al objetivo de bajar del 15 % para 2030 (Resolución del Consejo sobre el Espacio Europeo de Educación: comprobar el texto en la fuente oficial). Filtros: levels=LOW, field=READ, EF461 y SCI, sex=T, unit=PC. Descriptivo: sin atribuir los cambios a una ley educativa, y avisar de qué diferencias entre países no son significativas. Enlazar el tema Educación."
+    mirada: dentro
+    tema: educacion
+    fuentes: ["Eurostat sdg_04_40 (hasta 2025, comprobado el 25/12/2026)", "OCDE, resultados de PISA 2025"]
+
 articulos:
   - id: a10
     tema_id: dinero
@@ -230,3 +280,60 @@ articulos:
     titulo: Desigualdad y pobreza
     angulo: "Gigantes: índice de Gini de la renta disponible en la UE (28,6 en 2025) frente a EE. UU. (41,8 en 2024) y China (36,0 en 2022, último año del Banco Mundial); las encuestas no son idénticas y hay que decirlo. Elige: el objetivo de la UE para 2030 de reducir en al menos 15 millones (5 millones de ellos, niños) las personas en riesgo de pobreza o exclusión respecto a 2019 (Plan de Acción del Pilar Europeo de Derechos Sociales, COM(2021) 102: comprobar el texto en la fuente oficial) y cuánto se ha avanzado. Dentro: personas en riesgo de pobreza o exclusión social (AROPE) y ratio S80/S20 por país, y cambio desde 2022. Descriptivo: sin atribuir los cambios a un gobierno. No repetir la pobreza energética de la nota N11 ni los salarios del artículo a13: enlazarlos si ya están publicados. España en datos publicó el 11/12/2026 su artículo a20 sobre España frente a la UE con el efecto de las transferencias sociales: no repetir ese hallazgo; aquí el foco son los 27 países y los gigantes."
     fuentes: ["Eurostat ilc_di12 (Gini, hasta 2025, comprobado el 24/11/2026)", "Eurostat ilc_di11 (S80/S20, hasta 2025)", "Eurostat ilc_peps01n (AROPE, hasta 2025, comprobado el 13/12/2026)", "Comisión Europea COM(2021) 102, Plan de Acción del Pilar Europeo de Derechos Sociales", "Banco Mundial SI.POV.GINI (EE. UU. hasta 2024, China hasta 2022)"]
+
+  # Añadidos el 25/12/2026 (a15-a22). Fuentes comprobadas ese día.
+  - id: a15
+    tema_id: presupuesto
+    codigo: PU
+    titulo: "El presupuesto de la UE: quién paga, quién recibe y en qué se gasta"
+    angulo: "Gigantes: tamaño del presupuesto común sobre la renta de la UE frente al gasto federal de EE. UU. (en China el gasto está muy descentralizado: solo si la comparación es limpia, y si no, dilo). Elige: la negociación del marco financiero 2028-2034 como ficha (propuesta de la Comisión, COM(2025) 571, posición del Parlamento y estado en el Consejo). El 25/12/2026 no se pudo confirmar si hubo acuerdo en diciembre: comprobar en consilium.europa.eu el día de la publicación. Dentro: aportación y gasto recibido por país, en euros por habitante y sobre su renta. Descriptivo: el saldo de un país no mide lo que gana con el mercado único, y hay varias formas de calcularlo; di cuál usas. No repetir la deuda ni el déficit de Finanzas públicas ni las ayudas agrarias de Agricultura: enlazarlos."
+    fuentes: ["Comisión Europea, EU spending and revenue 2000-2025 (Excel con una hoja por año, comprobado el 25/12/2026)", "EUR-Lex: procedimiento 2025/0571/APP, COM(2025) 571", "Consejo de la UE, página del presupuesto a largo plazo", "FMI (gasto de las administraciones, EE. UU.)"]
+
+  - id: a16
+    tema_id: precios
+    codigo: PC
+    titulo: Precios e inflación
+    angulo: "Gigantes: inflación anual en la UE, EE. UU. y China desde 2019 (la UE usa el índice armonizado y los otros el suyo: dilo). Elige: el objetivo del 2 % del BCE y los tipos de interés como ficha, y qué grupos explican la subida. Dentro: subida acumulada de los precios desde 2019 por país y nivel de precios (la misma cesta en cada país). Descriptivo: que baje la inflación no significa que bajen los precios. No repetir la vivienda de la nota n01, la luz de la n04 ni los precios agrarios de Agricultura: enlazarlos. España en datos tiene previsto su artículo de precios el 15/1/2027: aquí el foco son los 27 países y los gigantes."
+    fuentes: ["Eurostat prc_hicp_minr (hasta noviembre de 2026, comprobado el 25/12/2026)", "Eurostat prc_ppp_ind (hasta 2024)", "Banco Mundial FP.CPI.TOTL.ZG (UE y China hasta 2025, EE. UU. hasta 2024)", "BCE, tipos de interés oficiales"]
+
+  - id: a17
+    tema_id: igualdad
+    codigo: IG
+    titulo: Igualdad entre mujeres y hombres
+    angulo: "Gigantes: participación laboral de mujeres y hombres y escaños ocupados por mujeres en la UE, EE. UU. y China. Elige: la Directiva (UE) 2023/970 de transparencia salarial como ficha, con el plazo de transposición y qué países la han incorporado (compruébalo en EUR-Lex y en las medidas nacionales comunicadas), y la Directiva (UE) 2022/2381 de equilibrio en los consejos. Dentro: brecha salarial sin ajustar por país (11,1 % en la UE en 2024) y diferencia de empleo entre mujeres y hombres. Descriptivo: la brecha sin ajustar no compara el mismo trabajo, y un país con pocas mujeres empleadas puede tener una brecha pequeña; hay que decirlo. No repetir el salario mínimo del artículo a13: enlazarlo si ya está publicado."
+    fuentes: ["Eurostat sdg_05_20 (brecha salarial, hasta 2024, comprobado el 25/12/2026)", "Eurostat lfsi_emp_a (empleo por sexo, hasta 2025)", "Eurostat sdg_05_50 (parlamentos y gobiernos, hasta 2025)", "Banco Mundial SL.TLF.CACT.FE.ZS, SL.TLF.CACT.MA.ZS y SG.GEN.PARL.ZS (hasta 2025)", "EUR-Lex: Directivas (UE) 2023/970 y 2022/2381"]
+
+  - id: a18
+    tema_id: asilo
+    codigo: AS
+    titulo: "Asilo: quién pide protección en la UE y qué respuesta recibe"
+    angulo: "Gigantes: solicitantes de asilo en la UE frente a EE. UU. (China apenas registra: dilo). Elige: el Pacto de Migración y Asilo, en aplicación desde el 12 de junio de 2026, como ficha: qué cambia, cómo funciona el contingente anual de solidaridad y qué países aportan o reciben (Reglamento (UE) 2024/1351 y Decisión de Ejecución (UE) 2025/2642). Dentro: solicitudes por habitante, decisiones positivas en primera instancia y principales nacionalidades por país. Descriptivo: solicitud no es lo mismo que entrada irregular ni que permiso concedido, y los datos anuales de 2025 son anteriores al Pacto, así que no miden su efecto. No repetir la población extranjera, la nota n10 ni los permisos por motivo de Demografía: enlazarlos."
+    fuentes: ["Eurostat migr_asyappctza (solicitudes, hasta 2025, comprobado el 25/12/2026)", "Eurostat migr_asydcfsta (decisiones en primera instancia, hasta 2025)", "Banco Mundial SM.POP.ASYS.EA (hasta 2025)", "ACNUR, API de estadísticas (solicitudes en EE. UU., hasta 2025; no sumar instancias distintas)", "EUR-Lex: Reglamento (UE) 2024/1351 y Decisión de Ejecución (UE) 2025/2642"]
+
+  - id: a19
+    tema_id: pensiones
+    codigo: PS
+    titulo: "Pensiones: cuánto cuestan y cuánto cubren"
+    angulo: "Gigantes: personas mayores por cada 100 en edad de trabajar en la UE, EE. UU. y China, y gasto público en pensiones sobre el PIB frente a EE. UU. (OCDE). Elige: qué han hecho los países (edad de jubilación, indexación, ahorro complementario); la UE no decide las pensiones y hay que decirlo. Ficha posible: el Informe sobre el envejecimiento de la Comisión y sus proyecciones. Dentro: gasto en pensiones por país, renta de los mayores frente al resto y años de vida a los 65. Descriptivo: sin decir qué sistema es sostenible. No repetir los gráficos de envejecimiento de Demografía ni de la nota n09: enlazarlos."
+    fuentes: ["Eurostat spr_exp_pens (hasta 2024, comprobado el 25/12/2026)", "Eurostat ilc_pnp3 (tasa de sustitución agregada, hasta 2025)", "Eurostat demo_mlexpec (hasta 2024)", "Banco Mundial SP.POP.DPND.OL (hasta 2025)", "OCDE DSD_SOCX_AGG@DF_SOCX_AGG (gasto social; comprobar en el guion la rama de vejez)"]
+
+  - id: a20
+    tema_id: residuos
+    codigo: RE
+    titulo: Residuos y economía circular
+    angulo: "Gigantes: residuos municipales por habitante y su destino frente a EE. UU. (OCDE); China solo si hay serie comparable, y si no, dilo. Elige: el Reglamento (UE) 2025/40 de envases como ficha y los objetivos de reciclaje de 2025, con lo que falta: reciclaje de envases del 67,1 % en la UE en 2024. Dentro: residuos por habitante, reciclaje y vertido por país, y uso circular de materiales (11,8 % en la UE en 2025). Descriptivo: los países no cuentan igual los residuos municipales y hay que decirlo. No repetir las emisiones de Transporte ni de Libertades: enlazarlas."
+    fuentes: ["Eurostat env_wasmun (hasta 2024, comprobado el 25/12/2026)", "Eurostat env_waspacr (envases, unit=RT_TGT2025, hasta 2024)", "Eurostat cei_srm030 (uso circular, hasta 2025)", "OCDE DSD_MUNW@DF_MUNW (residuos municipales; comprobar en el guion el último año de EE. UU.)", "EUR-Lex: Reglamento (UE) 2025/40"]
+
+  - id: a21
+    tema_id: criminalidad
+    codigo: DL
+    titulo: "Delitos: qué se registra en cada país y qué se puede comparar"
+    angulo: "Gigantes: homicidios por 100.000 habitantes en la UE y EE. UU. (5,8 en EE. UU. en 2023; la serie de China acaba en 2020 y la media de la UE del Banco Mundial en 2015: calcular la de la UE con Eurostat y su población). Elige: qué hace la UE y qué no (Europol, trata de personas, drogas), con una ficha sobre la Directiva (UE) 2024/1712 contra la trata: comprobar el texto en EUR-Lex. Dentro: homicidios, robos y hurtos por país, y evolución desde 2015. Descriptivo: son delitos registrados, no cometidos; salvo el homicidio, las definiciones y la costumbre de denunciar cambian mucho entre países, y un ranking de robos no mide qué país es más seguro. No relacionar con la inmigración sin datos que lo sostengan. El tema Defensa y seguridad trata otra cosa: enlazarlo."
+    fuentes: ["Eurostat crim_off_cat (hasta 2024, comprobado el 25/12/2026; no publica total de la UE)", "Eurostat crim_thb_vctz (víctimas de trata, hasta 2024)", "Eurostat demo_pjan (población)", "Banco Mundial VC.IHR.PSRC.P5 (EE. UU. hasta 2023)", "EUR-Lex: Directiva (UE) 2024/1712"]
+
+  - id: a22
+    tema_id: turismo
+    codigo: TU
+    titulo: Turismo
+    angulo: "Gigantes: peso de los viajes en las exportaciones de servicios de la UE, EE. UU. y China (la cifra de la UE del Banco Mundial puede incluir viajes entre países de la UE: compruébalo y dilo). Elige: el Reglamento (UE) 2024/1028 sobre alquileres de corta duración como ficha: qué obliga a las plataformas y desde cuándo (comprobar en EUR-Lex). Dentro: pernoctaciones por habitante, parte que hacen los extranjeros y concentración en verano por país. Descriptivo: sin atribuir al turismo la subida de la vivienda. España en datos ya publicó un artículo de turismo: no repetir su hallazgo; aquí el foco son los 27 países."
+    fuentes: ["Eurostat tour_occ_ninat (pernoctaciones, hasta 2025, comprobado el 25/12/2026)", "Eurostat tour_occ_nim (mensual, hasta septiembre de 2026)", "Banco Mundial BX.GSR.TRVL.ZS (hasta 2025)", "EUR-Lex: Reglamento (UE) 2024/1028"]
