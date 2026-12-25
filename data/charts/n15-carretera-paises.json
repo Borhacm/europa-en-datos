@@ -1,0 +1,350 @@
+{
+ "id": "n15-carretera-paises",
+ "lens": "dentro",
+ "theme": "transporte",
+ "title": {
+  "es": "En Bulgaria mueren en la carretera 71 personas por millón de habitantes; en Suecia, 19",
+  "en": "In Bulgaria, 71 people per million inhabitants die on the roads; in Sweden, 19"
+ },
+ "subtitle": {
+  "es": "Muertes en accidentes de tráfico por millón de habitantes, 2025. UE: 43",
+  "en": "Road deaths per million inhabitants, 2025. EU: 43"
+ },
+ "unit": {
+  "es": "muertes por millón de habitantes",
+  "en": "deaths per million inhabitants"
+ },
+ "source": {
+  "name": "Comisión Europea, base de datos CARE y fuentes nacionales",
+  "dataset": "Road safety statistics 2025",
+  "url": "https://transport.ec.europa.eu/news-events/news/road-safety-statistics-2025-confirm-drop-eu-road-deaths-2026-10-27_en",
+  "license": "CC BY 4.0"
+ },
+ "notes": {
+  "es": [
+   "Personas que mueren por un accidente de tráfico, según los datos de la policía que los países envían a la Comisión.",
+   "Son las cifras definitivas de 2025 que publicó la Comisión el 27 de octubre de 2026. En varios países proceden de fuentes nacionales y todavía pueden revisarse.",
+   "En los Países Bajos, la policía registra entre el 85 % y el 90 % de los muertos que publica el país: en 2025, 612 en esta tabla frente a 759 en el recuento nacional.",
+   "La tasa compara muertos con habitantes, no con kilómetros recorridos: un país donde se conduce más, o por el que pasa mucho tráfico extranjero, puede tener más muertes sin que sus carreteras sean más peligrosas por kilómetro."
+  ],
+  "en": [
+   "People killed in road crashes, according to the police data countries send to the Commission.",
+   "These are the final 2025 figures published by the Commission on 27 October 2026. For several countries they come from national sources and may still be revised.",
+   "In the Netherlands, police record between 85% and 90% of the deaths the country publishes: in 2025, 612 in this table against 759 in the national count.",
+   "The rate compares deaths with inhabitants, not with kilometres travelled: a country where people drive more, or with a lot of foreign through traffic, can have more deaths without its roads being more dangerous per kilometre."
+  ]
+ },
+ "retrieved": "2026-12-25",
+ "geos": {
+  "AUT": {
+   "es": "Austria",
+   "en": "Austria",
+   "eu": true,
+   "aggregate": false
+  },
+  "BEL": {
+   "es": "Bélgica",
+   "en": "Belgium",
+   "eu": true,
+   "aggregate": false
+  },
+  "BGR": {
+   "es": "Bulgaria",
+   "en": "Bulgaria",
+   "eu": true,
+   "aggregate": false
+  },
+  "CYP": {
+   "es": "Chipre",
+   "en": "Cyprus",
+   "eu": true,
+   "aggregate": false
+  },
+  "CZE": {
+   "es": "Chequia",
+   "en": "Czechia",
+   "eu": true,
+   "aggregate": false
+  },
+  "DEU": {
+   "es": "Alemania",
+   "en": "Germany",
+   "eu": true,
+   "aggregate": false
+  },
+  "DNK": {
+   "es": "Dinamarca",
+   "en": "Denmark",
+   "eu": true,
+   "aggregate": false
+  },
+  "ESP": {
+   "es": "España",
+   "en": "Spain",
+   "eu": true,
+   "aggregate": false
+  },
+  "EST": {
+   "es": "Estonia",
+   "en": "Estonia",
+   "eu": true,
+   "aggregate": false
+  },
+  "EU27": {
+   "es": "Unión Europea",
+   "en": "European Union",
+   "eu": true,
+   "aggregate": true
+  },
+  "FIN": {
+   "es": "Finlandia",
+   "en": "Finland",
+   "eu": true,
+   "aggregate": false
+  },
+  "FRA": {
+   "es": "Francia",
+   "en": "France",
+   "eu": true,
+   "aggregate": false
+  },
+  "GRC": {
+   "es": "Grecia",
+   "en": "Greece",
+   "eu": true,
+   "aggregate": false
+  },
+  "HRV": {
+   "es": "Croacia",
+   "en": "Croatia",
+   "eu": true,
+   "aggregate": false
+  },
+  "HUN": {
+   "es": "Hungría",
+   "en": "Hungary",
+   "eu": true,
+   "aggregate": false
+  },
+  "IRL": {
+   "es": "Irlanda",
+   "en": "Ireland",
+   "eu": true,
+   "aggregate": false
+  },
+  "ITA": {
+   "es": "Italia",
+   "en": "Italy",
+   "eu": true,
+   "aggregate": false
+  },
+  "LTU": {
+   "es": "Lituania",
+   "en": "Lithuania",
+   "eu": true,
+   "aggregate": false
+  },
+  "LUX": {
+   "es": "Luxemburgo",
+   "en": "Luxembourg",
+   "eu": true,
+   "aggregate": false
+  },
+  "LVA": {
+   "es": "Letonia",
+   "en": "Latvia",
+   "eu": true,
+   "aggregate": false
+  },
+  "MLT": {
+   "es": "Malta",
+   "en": "Malta",
+   "eu": true,
+   "aggregate": false
+  },
+  "NLD": {
+   "es": "Países Bajos",
+   "en": "Netherlands",
+   "eu": true,
+   "aggregate": false
+  },
+  "POL": {
+   "es": "Polonia",
+   "en": "Poland",
+   "eu": true,
+   "aggregate": false
+  },
+  "PRT": {
+   "es": "Portugal",
+   "en": "Portugal",
+   "eu": true,
+   "aggregate": false
+  },
+  "ROU": {
+   "es": "Rumanía",
+   "en": "Romania",
+   "eu": true,
+   "aggregate": false
+  },
+  "SVK": {
+   "es": "Eslovaquia",
+   "en": "Slovakia",
+   "eu": true,
+   "aggregate": false
+  },
+  "SVN": {
+   "es": "Eslovenia",
+   "en": "Slovenia",
+   "eu": true,
+   "aggregate": false
+  },
+  "SWE": {
+   "es": "Suecia",
+   "en": "Sweden",
+   "eu": true,
+   "aggregate": false
+  }
+ },
+ "rows": [
+  {
+   "geo": "AUT",
+   "time": "2025",
+   "value": 44
+  },
+  {
+   "geo": "BEL",
+   "time": "2025",
+   "value": 39
+  },
+  {
+   "geo": "BGR",
+   "time": "2025",
+   "value": 71
+  },
+  {
+   "geo": "CYP",
+   "time": "2025",
+   "value": 45
+  },
+  {
+   "geo": "CZE",
+   "time": "2025",
+   "value": 44
+  },
+  {
+   "geo": "DEU",
+   "time": "2025",
+   "value": 34
+  },
+  {
+   "geo": "DNK",
+   "time": "2025",
+   "value": 24
+  },
+  {
+   "geo": "ESP",
+   "time": "2025",
+   "value": 36
+  },
+  {
+   "geo": "EST",
+   "time": "2025",
+   "value": 31
+  },
+  {
+   "geo": "EU27",
+   "time": "2025",
+   "value": 43
+  },
+  {
+   "geo": "FIN",
+   "time": "2025",
+   "value": 34
+  },
+  {
+   "geo": "FRA",
+   "time": "2025",
+   "value": 49
+  },
+  {
+   "geo": "GRC",
+   "time": "2025",
+   "value": 50
+  },
+  {
+   "geo": "HRV",
+   "time": "2025",
+   "value": 67
+  },
+  {
+   "geo": "HUN",
+   "time": "2025",
+   "value": 48
+  },
+  {
+   "geo": "IRL",
+   "time": "2025",
+   "value": 33
+  },
+  {
+   "geo": "ITA",
+   "time": "2025",
+   "value": 49
+  },
+  {
+   "geo": "LTU",
+   "time": "2025",
+   "value": 48
+  },
+  {
+   "geo": "LUX",
+   "time": "2025",
+   "value": 42
+  },
+  {
+   "geo": "LVA",
+   "time": "2025",
+   "value": 64
+  },
+  {
+   "geo": "MLT",
+   "time": "2025",
+   "value": 33
+  },
+  {
+   "geo": "NLD",
+   "time": "2025",
+   "value": 34
+  },
+  {
+   "geo": "POL",
+   "time": "2025",
+   "value": 46
+  },
+  {
+   "geo": "PRT",
+   "time": "2025",
+   "value": 51
+  },
+  {
+   "geo": "ROU",
+   "time": "2025",
+   "value": 68
+  },
+  {
+   "geo": "SVK",
+   "time": "2025",
+   "value": 42
+  },
+  {
+   "geo": "SVN",
+   "time": "2025",
+   "value": 43
+  },
+  {
+   "geo": "SWE",
+   "time": "2025",
+   "value": 19
+  }
+ ]
+}
