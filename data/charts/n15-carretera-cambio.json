@@ -1,0 +1,361 @@
+{
+ "id": "n15-carretera-cambio",
+ "lens": "dentro",
+ "theme": "transporte",
+ "title": {
+  "es": "Las muertes en carretera han bajado en 21 de los 27 países desde 2019; en Polonia, un 43 %",
+  "en": "Road deaths have fallen in 21 of the 27 countries since 2019; in Poland, by 43%"
+ },
+ "subtitle": {
+  "es": "Cambio en el número de muertes en accidentes de tráfico entre 2019 y 2025, en %. UE: −15 %. Objetivo para 2030: −50 %",
+  "en": "Change in the number of road deaths between 2019 and 2025, %. EU: −15%. Target for 2030: −50%"
+ },
+ "unit": {
+  "es": "% de cambio desde 2019",
+  "en": "% change since 2019"
+ },
+ "source": {
+  "name": "Comisión Europea, base de datos CARE y fuentes nacionales",
+  "dataset": "Road safety statistics 2025",
+  "url": "https://transport.ec.europa.eu/news-events/news/road-safety-statistics-2025-confirm-drop-eu-road-deaths-2026-10-27_en",
+  "license": "CC BY 4.0"
+ },
+ "notes": {
+  "es": [
+   "Personas que mueren por un accidente de tráfico, según los datos de la policía que los países envían a la Comisión.",
+   "Son las cifras definitivas de 2025 que publicó la Comisión el 27 de octubre de 2026. En varios países proceden de fuentes nacionales y todavía pueden revisarse.",
+   "En los Países Bajos, la policía registra entre el 85 % y el 90 % de los muertos que publica el país: en 2025, 612 en esta tabla frente a 759 en el recuento nacional.",
+   "El cambio se calcula sobre el número de muertos, no sobre la tasa por habitante. En países pequeños, pocas muertes mueven mucho el porcentaje: Luxemburgo pasó de 22 en 2019 a 29 en 2025, y Malta, de 16 a 19.",
+   "El objetivo de reducir las muertes a la mitad para 2030 es para el conjunto de la UE. La Comisión toma 2019 como año de referencia."
+  ],
+  "en": [
+   "People killed in road crashes, according to the police data countries send to the Commission.",
+   "These are the final 2025 figures published by the Commission on 27 October 2026. For several countries they come from national sources and may still be revised.",
+   "In the Netherlands, police record between 85% and 90% of the deaths the country publishes: in 2025, 612 in this table against 759 in the national count.",
+   "The change is calculated on the number of deaths, not on the rate per inhabitant. In small countries a few deaths move the percentage a lot: Luxembourg went from 22 in 2019 to 29 in 2025, and Malta from 16 to 19.",
+   "The target of halving deaths by 2030 is for the EU as a whole. The Commission uses 2019 as the baseline year."
+  ]
+ },
+ "retrieved": "2026-12-25",
+ "geos": {
+  "AUT": {
+   "es": "Austria",
+   "en": "Austria",
+   "eu": true,
+   "aggregate": false
+  },
+  "BEL": {
+   "es": "Bélgica",
+   "en": "Belgium",
+   "eu": true,
+   "aggregate": false
+  },
+  "BGR": {
+   "es": "Bulgaria",
+   "en": "Bulgaria",
+   "eu": true,
+   "aggregate": false
+  },
+  "CYP": {
+   "es": "Chipre",
+   "en": "Cyprus",
+   "eu": true,
+   "aggregate": false
+  },
+  "CZE": {
+   "es": "Chequia",
+   "en": "Czechia",
+   "eu": true,
+   "aggregate": false
+  },
+  "DEU": {
+   "es": "Alemania",
+   "en": "Germany",
+   "eu": true,
+   "aggregate": false
+  },
+  "DNK": {
+   "es": "Dinamarca",
+   "en": "Denmark",
+   "eu": true,
+   "aggregate": false
+  },
+  "ESP": {
+   "es": "España",
+   "en": "Spain",
+   "eu": true,
+   "aggregate": false
+  },
+  "EST": {
+   "es": "Estonia",
+   "en": "Estonia",
+   "eu": true,
+   "aggregate": false
+  },
+  "EU27": {
+   "es": "Unión Europea",
+   "en": "European Union",
+   "eu": true,
+   "aggregate": true
+  },
+  "FIN": {
+   "es": "Finlandia",
+   "en": "Finland",
+   "eu": true,
+   "aggregate": false
+  },
+  "FRA": {
+   "es": "Francia",
+   "en": "France",
+   "eu": true,
+   "aggregate": false
+  },
+  "GRC": {
+   "es": "Grecia",
+   "en": "Greece",
+   "eu": true,
+   "aggregate": false
+  },
+  "HRV": {
+   "es": "Croacia",
+   "en": "Croatia",
+   "eu": true,
+   "aggregate": false
+  },
+  "HUN": {
+   "es": "Hungría",
+   "en": "Hungary",
+   "eu": true,
+   "aggregate": false
+  },
+  "IRL": {
+   "es": "Irlanda",
+   "en": "Ireland",
+   "eu": true,
+   "aggregate": false
+  },
+  "ITA": {
+   "es": "Italia",
+   "en": "Italy",
+   "eu": true,
+   "aggregate": false
+  },
+  "LTU": {
+   "es": "Lituania",
+   "en": "Lithuania",
+   "eu": true,
+   "aggregate": false
+  },
+  "LUX": {
+   "es": "Luxemburgo",
+   "en": "Luxembourg",
+   "eu": true,
+   "aggregate": false
+  },
+  "LVA": {
+   "es": "Letonia",
+   "en": "Latvia",
+   "eu": true,
+   "aggregate": false
+  },
+  "MLT": {
+   "es": "Malta",
+   "en": "Malta",
+   "eu": true,
+   "aggregate": false
+  },
+  "NLD": {
+   "es": "Países Bajos",
+   "en": "Netherlands",
+   "eu": true,
+   "aggregate": false
+  },
+  "POL": {
+   "es": "Polonia",
+   "en": "Poland",
+   "eu": true,
+   "aggregate": false
+  },
+  "PRT": {
+   "es": "Portugal",
+   "en": "Portugal",
+   "eu": true,
+   "aggregate": false
+  },
+  "ROU": {
+   "es": "Rumanía",
+   "en": "Romania",
+   "eu": true,
+   "aggregate": false
+  },
+  "SVK": {
+   "es": "Eslovaquia",
+   "en": "Slovakia",
+   "eu": true,
+   "aggregate": false
+  },
+  "SVN": {
+   "es": "Eslovenia",
+   "en": "Slovenia",
+   "eu": true,
+   "aggregate": false
+  },
+  "SWE": {
+   "es": "Suecia",
+   "en": "Sweden",
+   "eu": true,
+   "aggregate": false
+  }
+ },
+ "targets": [
+  {
+   "value": -50,
+   "label": {
+    "es": "Objetivo UE 2030",
+    "en": "EU 2030 target"
+   }
+  }
+ ],
+ "rows": [
+  {
+   "geo": "AUT",
+   "time": "2019-2025",
+   "value": -3
+  },
+  {
+   "geo": "BEL",
+   "time": "2019-2025",
+   "value": -28
+  },
+  {
+   "geo": "BGR",
+   "time": "2019-2025",
+   "value": -27
+  },
+  {
+   "geo": "CYP",
+   "time": "2019-2025",
+   "value": -13
+  },
+  {
+   "geo": "CZE",
+   "time": "2019-2025",
+   "value": -23
+  },
+  {
+   "geo": "DEU",
+   "time": "2019-2025",
+   "value": -7
+  },
+  {
+   "geo": "DNK",
+   "time": "2019-2025",
+   "value": -28
+  },
+  {
+   "geo": "ESP",
+   "time": "2019-2025",
+   "value": 1
+  },
+  {
+   "geo": "EST",
+   "time": "2019-2025",
+   "value": -17
+  },
+  {
+   "geo": "EU27",
+   "time": "2019-2025",
+   "value": -15
+  },
+  {
+   "geo": "FIN",
+   "time": "2019-2025",
+   "value": -9
+  },
+  {
+   "geo": "FRA",
+   "time": "2019-2025",
+   "value": 1
+  },
+  {
+   "geo": "GRC",
+   "time": "2019-2025",
+   "value": -25
+  },
+  {
+   "geo": "HRV",
+   "time": "2019-2025",
+   "value": -12
+  },
+  {
+   "geo": "HUN",
+   "time": "2019-2025",
+   "value": -24
+  },
+  {
+   "geo": "IRL",
+   "time": "2019-2025",
+   "value": 30
+  },
+  {
+   "geo": "ITA",
+   "time": "2019-2025",
+   "value": -10
+  },
+  {
+   "geo": "LTU",
+   "time": "2019-2025",
+   "value": -26
+  },
+  {
+   "geo": "LUX",
+   "time": "2019-2025",
+   "value": 32
+  },
+  {
+   "geo": "LVA",
+   "time": "2019-2025",
+   "value": -11
+  },
+  {
+   "geo": "MLT",
+   "time": "2019-2025",
+   "value": 19
+  },
+  {
+   "geo": "NLD",
+   "time": "2019-2025",
+   "value": 4
+  },
+  {
+   "geo": "POL",
+   "time": "2019-2025",
+   "value": -43
+  },
+  {
+   "geo": "PRT",
+   "time": "2019-2025",
+   "value": -16
+  },
+  {
+   "geo": "ROU",
+   "time": "2019-2025",
+   "value": -30
+  },
+  {
+   "geo": "SVK",
+   "time": "2019-2025",
+   "value": -16
+  },
+  {
+   "geo": "SVN",
+   "time": "2019-2025",
+   "value": -10
+  },
+  {
+   "geo": "SWE",
+   "time": "2019-2025",
+   "value": -8
+  }
+ ]
+}

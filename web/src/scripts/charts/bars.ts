@@ -71,7 +71,7 @@ export function renderRank(ctx: RenderContext) {
   const guess = ctx.guess && rows.some((r) => r.geo === ctx.guess!.geo) ? ctx.guess : undefined;
   const max = Math.max(...rows.map((r) => r.value), ...targets.map((t) => t.value), guess?.value ?? 0);
   // Si hay valores negativos, el eje empieza justo antes del mínimo (no en el tick redondo anterior)
-  const min = Math.min(0, ...rows.map((r) => r.value));
+  const min = Math.min(0, ...rows.map((r) => r.value), ...targets.map((t) => t.value));
   const domMin = min < 0 ? min - (max - min) * 0.03 : 0;
   const ticks = niceTicks(max, 0, width < 520 ? 3 : 5).filter((t) => t >= domMin);
   const x = scaleLinear().domain([domMin, Math.max(ticks[ticks.length - 1], max)]).range([left, width - m.right]);
