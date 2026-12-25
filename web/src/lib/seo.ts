@@ -1,6 +1,7 @@
 // Datos estructurados (schema.org), mapa del sitio y RSS. Todo sale de los registros de temas, notas y miradas.
 import { LENSES, NOTES, published } from "./themes";
-import { feedPath, lensPath, notePath, paths, themePath, ui, type Bi, type Lang } from "./i18n";
+import { countries } from "./countries";
+import { countryPath, feedPath, lensPath, notePath, paths, themePath, ui, type Bi, type Lang } from "./i18n";
 
 export const SITE = "https://europa.bocal.online";
 export const abs = (path: string) => new URL(path, SITE).href;
@@ -25,6 +26,7 @@ export function sitePages(): { path: Bi; modified?: string }[] {
     ...published().map((t) => ({ path: themePath(t.slug), modified: t.updated ?? t.published })),
     ...NOTES.map((n) => ({ path: notePath(n.slug), modified: n.updated ?? n.published })),
     ...LENSES.map((l) => ({ path: lensPath(l.slug) })),
+    ...countries().map((c) => ({ path: countryPath(c.slug) })),
   ];
 }
 

@@ -1,0 +1,94 @@
+---
+// Índice de países: los 27 ordenados por el indicador que elija el lector, con la UE en su sitio. El HTML lleva el PIB
+// por habitante; scripts/countries.ts pone los demás.
+import Base from "../layouts/Base.astro";
+import { COUNTRY_FIGS, COUNTRY_GROUPS, countries, figHref, ranking } from "../lib/countries";
+import { countryPath, paths, type Lang } from "../lib/i18n";
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const FIRST = "pd1-convergencia";
+const href = Object.fromEntries(countries().map((r) => [r.code, countryPath(r.slug)[lang]]));
+const data = Object.fromEntries(COUNTRY_FIGS.map((f) => {
+  const { rows, period } = ranking(f, lang);
+  return [f.fig, { name: f.short[lang], period, href: figHref(f, lang), rows }];
+}));
+const first = data[FIRST];
+const copy = {
+  es: {
+    h1: "Países",
+    dek: `Elige qué comparar entre ${COUNTRY_FIGS.length} indicadores y entra en un país para ver todas sus cifras.`,
+    yours: "Tu país:",
+    pick: "Indicador",
+    chart: "Ver el gráfico y su fuente",
+  },
+  en: {
+    h1: "Countries",
+    dek: `Choose what to compare from ${COUNTRY_FIGS.length} indicators, or open a country to see all its figures.`,
+    yours: "Your country:",
+    pick: "Indicator",
+    chart: "See the chart and its source",
+  },
+}[lang];
+---
+<Base lang={lang} path={paths.countries} section="countries" title={copy.h1} description={copy.dek}>
+  <header class="wrap hero">
+    <h1>{copy.h1}</h1>
+    <p class="dek">{copy.dek}</p>
+    <p class="yours" data-yours hidden>{copy.yours} <a href="#"></a></p>
+  </header>
+  <section class="wrap" aria-labelledby="rank-h">
+    <label class="pick">
+      <span>{copy.pick}</span>
+      <select data-indicator>
+        {COUNTRY_GROUPS.map((g) => (
+          <optgroup label={g.name[lang]}>
+            {COUNTRY_FIGS.filter((f) => f.group === g.id).map((f) => <option value={f.fig} selected={f.fig === FIRST}>{f.short[lang]}</option>)}
+          </optgroup>
+        ))}
+      </select>
+    </label>
+    <div aria-live="polite">
+      <h2 id="rank-h" data-title>{first.name}</h2>
+      <p class="period" data-period>{first.period}</p>
+    </div>
+    <ol data-ranking>
+      {first.rows.map((r) => (
+        <li class:list={{ eu: r.code === "EU27" }}>
+          {r.code === "EU27" ? <span class="name">{r.name}</span> : <a class="name" href={href[r.code]} data-region={r.code}>{r.name}</a>}
+          <span class="track" aria-hidden="true"><span class="bar" style={`left:${r.from}%;width:${r.width}%`}></span></span>
+          <span class="val">{r.text}</span>
+        </li>
+      ))}
+    </ol>
+    <a class="more" data-chart href={first.href}>{copy.chart}</a>
+    <script type="application/json" id="ranking-data" is:inline set:html={JSON.stringify(data).replace(/</g, "\\u003c")} />
+  </section>
+  <script>
+    import "../scripts/countries.ts";
+  </script>
+</Base>
+
+<style>
+  .hero { padding-block: clamp(2rem, 4vw, 3.25rem) 1.5rem; }
+  h1 { font-size: var(--ds-text-h1); line-height: 1; }
+  .dek { margin: 0.9rem 0 0; max-width: 40rem; font-size: var(--ds-text-lead); line-height: 1.4; color: var(--ink-2); }
+  .yours { margin: 0.9rem 0 0; font-family: var(--font-semi); }
+  .yours a { font-weight: 700; }
+  .pick { display: grid; gap: 0.25rem; width: min(100%, 30rem); font-family: var(--font-semi); font-size: var(--ds-text-small); color: var(--ink-2); }
+  .pick select { width: 100%; min-height: 44px; padding: 0.4rem 0.7rem; font: 600 1rem var(--font-semi); color: var(--ink); background: var(--paper-raised); border: 1px solid var(--ink-3); border-radius: 4px; }
+  h2 { margin-top: 1.75rem; font-size: var(--ds-text-h3); }
+  .period { margin: 0.25rem 0 0; font-size: var(--ds-text-small); color: var(--ink-3); }
+  ol { list-style: none; margin: 1rem 0 0; padding: 0; max-width: 56rem; border-top: 2px solid var(--ink); }
+  li { display: grid; grid-template-columns: 12.5rem minmax(0, 1fr) 6rem; align-items: center; column-gap: 1rem; min-height: 44px; border-bottom: 1px solid var(--rule); }
+  .name { display: flex; align-items: center; min-height: 44px; font-family: var(--font-semi); font-weight: 600; line-height: 1.2; color: var(--ink); }
+  a.name { text-decoration-color: var(--rule-strong); text-underline-offset: 0.2em; }
+  a.name:hover { text-decoration-color: currentColor; }
+  .track { position: relative; height: 0.9rem; }
+  .bar { position: absolute; inset-block: 0; min-width: 2px; background: var(--context-strong); border-radius: 0 2px 2px 0; }
+  .eu .bar { background: var(--eu); }
+  .eu .name, .eu .val { font-weight: 700; }
+  .val { text-align: right; white-space: nowrap; font-family: var(--font-semi); font-weight: 600; font-variant-numeric: tabular-nums; }
+  .more { display: inline-flex; align-items: center; min-height: 44px; margin-top: 0.5rem; font-family: var(--font-semi); font-weight: 600; }
+  @media (max-width: 600px) { li { grid-template-columns: 8.5rem minmax(0, 1fr) 4.75rem; column-gap: 0.6rem; } }
+</style>

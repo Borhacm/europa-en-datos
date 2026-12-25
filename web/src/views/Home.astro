@@ -2,7 +2,8 @@
 // Portada: abre la última pieza publicada con su gráfico (o la fijada en PINNED, lib/home.ts); después, las cifras del
 // país del lector frente a la UE y los temas agrupados, con la UE frente a EE. UU. y China.
 import Base from "../layouts/Base.astro";
-import { formatDate, paths, themePath, ui, type Lang } from "../lib/i18n";
+import { countryPath, formatDate, paths, themePath, ui, type Lang } from "../lib/i18n";
+import { countries as allCountries } from "../lib/countries";
 import { GROUPS, cardData, cardsFor, countryFigs, latestPieces, leadPiece, rankText, sparkPaths } from "../lib/home";
 import { CHARTS } from "../lib/charts-config";
 import { loadChart } from "../lib/data";
@@ -24,6 +25,8 @@ const copy = {
     regTitle: "Tu país",
     regDek: "Elige el tuyo y compáralo con la UE.",
     regSelect: "País",
+    regAll: "Todos los países",
+    regLink: "Todas las cifras de {name}",
     eu: "UE, en conjunto",
     euShort: "UE",
     noData: "Sin dato",
@@ -42,6 +45,8 @@ const copy = {
     regTitle: "Your country",
     regDek: "Pick yours and compare it with the EU.",
     regSelect: "Country",
+    regAll: "All countries",
+    regLink: "All the figures for {name}",
     eu: "EU, overall",
     euShort: "EU",
     noData: "No data",
@@ -73,7 +78,8 @@ const geos = loadChart("n06-deuda-paises").geos;
 const countries = Object.entries(geos).filter(([, g]) => g.eu && !g.aggregate).map(([code, g]) => ({ code, name: g[lang] })).sort((a, b) => a.name.localeCompare(b.name, lang));
 const figs = countryFigs(lang);
 const cell = (f: (typeof figs)[number], code: string) => { const c = f.by[code]; return c ? { v: c.value, n: `${copy.euShort}: ${f.eu}. ${rankText(c.rank, c.of, lang)}.` } : null; };
-const regData = Object.fromEntries(countries.map((c) => [c.code, { figs: figs.map((f) => cell(f, c.code)) }]));
+const hrefs = Object.fromEntries(allCountries().map((c) => [c.code, countryPath(c.slug)[lang]]));
+const regData = Object.fromEntries(countries.map((c) => [c.code, { name: c.name, href: hrefs[c.code], figs: figs.map((f) => cell(f, c.code)) }]));
 
 // Temas, por grupos
 const cards = cardsFor(published().map((th) => th.id));
@@ -175,6 +181,7 @@ const groups = GROUPS.map((g) => ({
           );
         })}
       </ul>
+      <a class="all" data-region-link data-all={copy.regAll} data-one={copy.regLink} data-href={paths.countries[lang]} href={hrefs[DEFAULT]}>{copy.regLink.replace("{name}", geos[DEFAULT][lang])}</a>
       <script type="application/json" id="region-data" data-none={copy.noData} is:inline set:html={JSON.stringify(regData).replace(/</g, "\\u003c")} />
     </div>
   </section>

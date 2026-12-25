@@ -16,6 +16,7 @@ export const ui = {
     feed: "Novedades por RSS",
     navThemes: "Temas",
     navNotes: "Notas",
+    navCountries: "Países",
     navLenses: "Miradas",
     navMethod: "Metodología",
     otherLang: "English",
@@ -53,6 +54,7 @@ export const ui = {
     feed: "Updates by RSS",
     navThemes: "Themes",
     navNotes: "Notes",
+    navCountries: "Countries",
     navLenses: "Lenses",
     navMethod: "Methodology",
     otherLang: "Español",
@@ -84,6 +86,7 @@ export const paths = {
   home: { es: "/es/", en: "/en/" },
   themes: { es: "/es/temas/", en: "/en/themes/" },
   notes: { es: "/es/notas/", en: "/en/notes/" },
+  countries: { es: "/es/paises/", en: "/en/countries/" },
   lenses: { es: "/es/miradas/", en: "/en/lenses/" },
   method: { es: "/es/metodologia/", en: "/en/methodology/" },
 } as const;
@@ -91,12 +94,14 @@ export const paths = {
 export const feedPath: Bi = { es: "/es/rss.xml", en: "/en/rss.xml" };
 export const searchPath: Bi = { es: "/es/buscar/", en: "/en/search/" };
 
-export type Section = "home" | "themes" | "notes" | "lenses" | "method";
+export type Section = "home" | "themes" | "notes" | "countries" | "lenses" | "method";
 
 /** Rutas de un tema o de una mirada en los dos idiomas, a partir de su slug. */
 export const themePath = (slug: Bi): Bi => ({ es: `/es/${slug.es}/`, en: `/en/${slug.en}/` });
 export const lensPath = (slug: Bi): Bi => ({ es: `/es/miradas/${slug.es}/`, en: `/en/lenses/${slug.en}/` });
 export const notePath = (slug: Bi): Bi => ({ es: `/es/notas/${slug.es}/`, en: `/en/notes/${slug.en}/` });
+
+export const countryPath = (slug: Bi): Bi => ({ es: `/es/paises/${slug.es}/`, en: `/en/countries/${slug.en}/` });
 
 export function formatNumber(value: number, lang: Lang, digits = 1): string {
   return new Intl.NumberFormat(lang === "es" ? "es-ES" : "en-GB", {

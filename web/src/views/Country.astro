@@ -1,0 +1,187 @@
+---
+// Página de un país: primero las tres cifras en las que más se separa de la UE y después todas, en una tabla por
+// grupos que se puede comparar con la UE o con otro país. Todo se calcula en el build (lib/countries.ts).
+import Base from "../layouts/Base.astro";
+import { countryPath, paths, type Lang } from "../lib/i18n";
+import { rankText } from "../lib/home";
+import { COUNTRY_GROUPS, countries, countryCards, figHref, standout, type Country } from "../lib/countries";
+
+interface Props { lang: Lang; country: Country }
+const { lang, country } = Astro.props;
+const name = country.name[lang];
+const cards = countryCards(country.code, lang);
+const top = standout(cards);
+const groups = COUNTRY_GROUPS.map((g) => ({ name: g.name[lang], rows: cards.filter((c) => c.fig.group === g.id) })).filter((g) => g.rows.length);
+const list = countries().sort((a, b) => a.name[lang].localeCompare(b.name[lang], lang));
+const nameOf = new Map(list.map((r) => [r.code, r.name[lang]]));
+const eu = lang === "es" ? "UE" : "EU";
+
+const copy = {
+  es: {
+    kicker: "Países",
+    dek: `Las cifras de ${name} en economía, trabajo, salud y tecnología, comparadas con la UE y con los demás países.`,
+    change: "Cambiar de país",
+    topH: "Donde más se separa de la UE",
+    topNote: "Comparamos cada cifra con la de la UE y tenemos en cuenta cuánto varía entre países.",
+    allH: "Todas las cifras",
+    allDek: "Cada punto es un país. Toca una fila para ver el gráfico completo, con su fuente.",
+    compare: "Comparar con",
+    figure: "Indicador", rank: "Puesto", rankNote: "de mayor a menor",
+    of: (r: number, n: number) => `${r}.º de ${n}`,
+    noData: "Sin dato",
+    note: "El puesto va de la cifra más alta a la más baja. No dice si es mejor o peor: depende de lo que se mida.",
+    all: "Comparar todos los países",
+  },
+  en: {
+    kicker: "Countries",
+    dek: `Figures for ${name} on the economy, work, health and technology, compared with the EU and with the other countries.`,
+    change: "Change country",
+    topH: "Where it differs most from the EU",
+    topNote: "We compare each figure with the EU's and take into account how much it varies between countries.",
+    allH: "All the figures",
+    allDek: "Each dot is a country. Tap a row to see the full chart and its source.",
+    compare: "Compare with",
+    figure: "Indicator", rank: "Rank", rankNote: "highest to lowest",
+    of: (r: number, n: number) => `${r} of ${n}`,
+    noData: "No data",
+    note: "Ranks run from the highest figure to the lowest. They do not say what is better or worse: that depends on what is measured.",
+    all: "Compare all countries",
+  },
+}[lang];
+---
+<Base lang={lang} path={countryPath(country.slug)} section="countries" title={name} description={copy.dek} image={`country-${country.code}`}>
+  <header class="wrap hero">
+    <div>
+      <p class="kicker"><a href={paths.countries[lang]}>{copy.kicker}</a></p>
+      <h1>{name}</h1>
+      <p class="dek">{copy.dek}</p>
+    </div>
+    <label class="pick">
+      <span>{copy.change}</span>
+      <select data-go>
+        {list.map((r) => <option value={countryPath(r.slug)[lang]} selected={r.code === country.code}>{r.name[lang]}</option>)}
+      </select>
+    </label>
+  </header>
+
+  <section class="top" aria-labelledby="top-h">
+    <div class="wrap">
+      <h2 id="top-h">{copy.topH}</h2>
+      <ul>
+        {top.map((c) => (
+          <li>
+            <a href={figHref(c.fig, lang, country)}>
+              <span class="b-value">{c.value}</span>
+              <span class="b-label">{c.fig.label[lang]}</span>
+            </a>
+            <p>{eu}: <strong>{c.ref}</strong>. {rankText(c.rank, c.of, lang)}.</p>
+          </li>
+        ))}
+      </ul>
+      <p class="small">{copy.topNote}</p>
+    </div>
+  </section>
+
+  <section class="wrap all" aria-labelledby="all-h" data-compare data-eu={eu} data-none={copy.noData}>
+    <div class="all-head">
+      <div>
+        <h2 id="all-h">{copy.allH}</h2>
+        <p>{copy.allDek}</p>
+      </div>
+      <label class="pick">
+        <span>{copy.compare}</span>
+        <select data-other>
+          <option value="">{eu}</option>
+          {list.filter((r) => r.code !== country.code).map((r) => <option value={r.code}>{r.name[lang]}</option>)}
+        </select>
+      </label>
+    </div>
+    <p class="key" aria-hidden="true"><span class="k-me"></span>{name}<span class="k-ref"></span><span data-other-name>{eu}</span></p>
+    {groups.map((g) => (
+      <section class="group">
+        <h3>{g.name}</h3>
+        <ul>
+          {g.rows.map((c) => (
+            <li>
+              <a class="row" href={figHref(c.fig, lang, country)}>
+                <span class="i-name">{c.fig.short[lang]}<small>{c.period}</small></span>
+                <span class="i-me"><span class="sr">{name}: </span>{c.value}</span>
+                <span class="strip" aria-hidden="true">
+                  {c.dots.filter((d) => d.code !== country.code).map((d) => <span class="d" data-c={d.code} data-t={d.text} title={`${nameOf.get(d.code)}: ${d.text}`} style={`left:${(d.x * 100).toFixed(1)}%`}></span>)}
+                  <span class="r" data-x={`${(c.refX * 100).toFixed(1)}%`} style={`left:${(c.refX * 100).toFixed(1)}%`}></span>
+                  <span class="d me" style={`left:${(c.dots.find((d) => d.code === country.code)!.x * 100).toFixed(1)}%`}></span>
+                </span>
+                <span class="i-ref"><small data-other-name>{eu}</small> <span data-ref={c.ref}>{c.ref}</span></span>
+                <span class="i-rank"><span class="sr">{copy.rank}: </span>{copy.of(c.rank, c.of)}</span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </section>
+    ))}
+    <p class="small">{copy.note}</p>
+    <a class="more" href={paths.countries[lang]}>{copy.all}</a>
+  </section>
+  <script>
+    import "../scripts/country.ts";
+  </script>
+</Base>
+
+<style>
+  .hero, .all-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 1.25rem 2rem; }
+  .hero { padding-block: clamp(2rem, 4vw, 3.25rem) clamp(1.5rem, 3vw, 2.25rem); }
+  .kicker { margin: 0 0 0.4rem; font-family: var(--font-semi); font-weight: 600; font-size: var(--ds-text-small); }
+  .kicker a { color: var(--eu); }
+  h1 { font-size: var(--ds-text-h1); line-height: 1; }
+  .dek { margin: 0.9rem 0 0; max-width: 40rem; font-size: var(--ds-text-lead); line-height: 1.4; color: var(--ink-2); }
+  .pick { display: grid; gap: 0.25rem; width: min(100%, 18rem); font-family: var(--font-semi); font-size: var(--ds-text-small); color: var(--ink-2); }
+  .pick select { width: 100%; min-height: 44px; padding: 0.4rem 0.7rem; font: 600 1rem var(--font-semi); color: var(--ink); background: var(--paper-raised); border: 1px solid var(--ink-3); border-radius: 4px; }
+  .small, small { font-size: var(--ds-text-small); line-height: 1.4; color: var(--ink-3); }
+  .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+  .top { background: var(--paper-raised); border-block: 1px solid var(--rule); padding-block: clamp(1.75rem, 3.5vw, 2.75rem) 1.25rem; }
+  h2 { font-size: var(--ds-text-h2); }
+  .top ul { list-style: none; margin: 1.5rem 0 1.25rem; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem clamp(1.5rem, 4vw, 3.5rem); }
+  .top a { display: block; color: var(--ink); text-decoration: none; }
+  .top a:hover .b-label { text-decoration: underline; text-underline-offset: 0.15em; }
+  .b-value { display: block; font-family: var(--font-display); font-weight: 700; font-size: clamp(2.6rem, 5.5vw, 4.25rem); line-height: 1; letter-spacing: -0.03em; font-variant-numeric: tabular-nums; color: var(--ink); }
+  .b-label { display: block; margin-top: 0.5rem; font-size: var(--ds-text-lead); line-height: 1.3; text-wrap: pretty; }
+  .top li p { margin: 0.5rem 0 0; font-size: var(--ds-text-body); line-height: 1.4; color: var(--ink-2); }
+  .top strong { color: var(--ink); }
+
+  .all { padding-top: clamp(2.25rem, 4.5vw, 3.5rem); }
+  .all-head p { margin: 0.4rem 0 0; color: var(--ink-2); }
+  .key { display: flex; align-items: center; gap: 0.45rem; margin: 1.25rem 0 0; font-family: var(--font-semi); font-size: var(--ds-text-small); color: var(--ink-2); }
+  .k-me { width: 0.8rem; height: 0.8rem; border-radius: 50%; background: var(--focus); }
+  .k-ref { width: 3px; height: 1.05rem; margin-left: 1rem; background: var(--eu); }
+  /* La UE va en su azul; otro país, en tinta */
+  .versus .k-ref, .versus .r { background: var(--ink); }
+  .group { margin-top: 1.75rem; }
+  .group h3 { padding-bottom: 0.6rem; border-bottom: 2px solid var(--ink); font-size: var(--ds-text-h3); }
+  .group ul { list-style: none; margin: 0; padding: 0; }
+  .row { display: grid; grid-template-columns: minmax(0, 1.25fr) 6.5rem minmax(0, 1.3fr) 8rem 5rem; align-items: center; column-gap: 1.5rem; min-height: 4.25rem; padding-block: 0.6rem; border-bottom: 1px solid var(--rule); color: var(--ink); text-decoration: none; }
+  .i-name { font-family: var(--font-semi); font-weight: 600; font-size: var(--ds-text-body); line-height: 1.3; text-wrap: pretty; }
+  .i-name small { display: block; font-family: var(--font-sans); font-weight: 400; }
+  .row:hover .i-name { text-decoration: underline; text-underline-offset: 0.15em; }
+  .row:hover .i-name small { display: inline-block; text-decoration: none; }
+  .i-me { text-align: right; white-space: nowrap; font-family: var(--font-display); font-weight: 700; font-size: 1.35rem; letter-spacing: -0.01em; font-variant-numeric: tabular-nums; }
+  .i-ref { font-variant-numeric: tabular-nums; }
+  .i-ref small { display: block; }
+  .i-rank { text-align: right; white-space: nowrap; font-size: var(--ds-text-small); color: var(--ink-2); }
+  .strip { position: relative; height: 1.6rem; margin-inline: 0.5rem; }
+  .strip::before { content: ""; position: absolute; inset: 50% -0.5rem auto; border-top: 1px solid var(--rule-strong); }
+  .d { position: absolute; top: 50%; width: 0.6rem; height: 0.6rem; margin: -0.3rem 0 0 -0.3rem; border-radius: 50%; background: var(--ink-3); opacity: 0.42; }
+  .d.me { width: 1rem; height: 1rem; margin: -0.5rem 0 0 -0.5rem; background: var(--focus); opacity: 1; box-shadow: 0 0 0 2px var(--paper); }
+  .r { position: absolute; top: 0; width: 3px; height: 100%; margin-left: -1.5px; background: var(--eu); transition: left 0.25s ease-out; }
+  .r[hidden] { display: none; }
+  .all > .small { margin: 1.25rem 0 0; }
+  .more { display: inline-flex; align-items: center; min-height: 44px; margin-top: 0.5rem; font-family: var(--font-semi); font-weight: 600; }
+  @media (prefers-reduced-motion: reduce) { .r { transition: none; } }
+  @media (max-width: 800px) {
+    .top ul { grid-template-columns: minmax(0, 1fr); }
+    .row { grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: "name me" "strip strip" "ref rank"; gap: 0.35rem 1rem; padding-block: 0.9rem; }
+    .i-name { grid-area: name; align-self: start; } .i-me { grid-area: me; align-self: start; } .strip { grid-area: strip; } .i-ref { grid-area: ref; font-size: var(--ds-text-small); } .i-rank { grid-area: rank; }
+    .i-ref small { display: inline; }
+    .i-ref small::after { content: ":"; }
+  }
+</style>
