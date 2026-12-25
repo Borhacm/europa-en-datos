@@ -1,0 +1,10 @@
+---
+import View from "../../../views/Country.astro";
+import { countries } from "../../../lib/countries";
+
+export function getStaticPaths() {
+  return countries().map((country) => ({ params: { country: country.slug.en }, props: { country } }));
+}
+const { country } = Astro.props;
+---
+<View lang="en" country={country} />

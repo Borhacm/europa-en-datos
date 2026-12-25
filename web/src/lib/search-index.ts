@@ -2,7 +2,8 @@
 // gráficos por título y subtítulo, y las páginas sueltas. Se publica en /search/<idioma>.json.
 import type { Block, Bi } from "./content-types";
 import { loadChart } from "./data";
-import { formatDate, lensPath, notePath, paths, themePath, type Lang } from "./i18n";
+import { countries } from "./countries";
+import { countryPath, formatDate, lensPath, notePath, paths, themePath, type Lang } from "./i18n";
 import { words, type Entry, type Kind } from "./search";
 import { LENSES, NOTES, figuresOf, noteFigures, published } from "./themes";
 
@@ -16,6 +17,9 @@ const KIND: Record<Lang, Record<"articulo" | "nota" | "analisis", string>> = {
   es: { articulo: "Artículo", nota: "Nota", analisis: "Análisis" },
   en: { articulo: "Article", nota: "Note", analisis: "Analysis" },
 };
+
+/** Otros nombres con los que se busca un país */
+const ALIASES: Record<string, string> = { NLD: "Holanda Holland", CZE: "República Checa Czech Republic" };
 
 /** Todo el texto de una pieza en un idioma. Los gráficos tienen su propia entrada. */
 function textOf(v: unknown, lang: Lang): string {
@@ -48,6 +52,8 @@ export function searchIndex(lang: Lang): Entry[] {
   return [
     ...published().toReversed().map((t) => piece("articulo", t.title, t.dek, themePath(t.slug), t.published!, t.lenses)),
     ...NOTES.map((n) => piece(n.kind ?? "nota", n.title, n.dek, notePath(n.slug), n.published, n.body)),
+    ...countries().map((c) => page(c.name[lang], lang === "es" ? "Sus cifras en cada tema, frente a la UE y a los demás países." : "Its figures in each theme, against the EU and the other countries.", countryPath(c.slug), `${c.name.es} ${c.name.en} ${ALIASES[c.code] ?? ""}`)),
+    page(lang === "es" ? "Países" : "Countries", lang === "es" ? "Los 27 países de la UE, ordenados por el indicador que elijas." : "The 27 EU countries, ranked by the indicator you choose.", paths.countries),
     ...LENSES.map((l) => page(l.name[lang], l.about[lang], lensPath(l.slug))),
     page(lang === "es" ? "Metodología" : "Methodology", lang === "es" ? "Fuentes, criterios y límites de los datos." : "Sources, criteria and limits of the data.", paths.method),
     ...published().toReversed().flatMap((t) => figuresOf(t).flatMap((f) => chart(f.fig, themePath(t.slug), t.title[lang]))),

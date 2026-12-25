@@ -24,7 +24,7 @@ interface Props {
 const { lang, path, section, title, description, image = "default", jsonLd, noindex } = Astro.props;
 const t = ui[lang];
 const other: Lang = lang === "es" ? "en" : "es";
-const NAV = [["themes", t.navThemes], ["notes", t.navNotes], ["lenses", t.navLenses], ["method", t.navMethod]] as const;
+const NAV = [["themes", t.navThemes], ["notes", t.navNotes], ["countries", t.navCountries], ["lenses", t.navLenses], ["method", t.navMethod]] as const;
 const fullTitle = title ? `${title} | ${t.siteName}` : t.siteName;
 const desc = description ?? t.siteDescription;
 const site = Astro.site ?? new URL("https://europa.bocal.online");

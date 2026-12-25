@@ -3,14 +3,15 @@
 import type { OgSpec } from "./og";
 import { C } from "./og";
 import { HOME_CARDS, cardData, sparkPaths, type CardData } from "./home";
+import { countries, countryCards, standout } from "./countries";
 import { NOTES, published } from "./themes";
 import { ui, type Lang } from "./i18n";
 
 export interface OgPage { lang: Lang; key: string; spec: OgSpec }
 
 const K = {
-  es: { theme: "Tema", note: "Nota", analysis: "Análisis", data: "La UE frente a EE. UU. y China" },
-  en: { theme: "Theme", note: "Note", analysis: "Analysis", data: "The EU against the US and China" },
+  es: { theme: "Tema", note: "Nota", analysis: "Análisis", country: "Frente a la UE", data: "La UE frente a EE. UU. y China" },
+  en: { theme: "Theme", note: "Note", analysis: "Analysis", country: "Against the EU", data: "The EU against the US and China" },
 };
 const COLOR = { eu: C.eu, usa: C.usa, chn: C.chn };
 
@@ -40,6 +41,8 @@ export function ogPages(): OgPage[] {
         : { kicker: k.theme, title: th.title[lang], dek: th.dek?.[lang] } });
     }
     for (const n of NOTES) out.push({ lang, key: `note-${n.id}`, spec: { kicker: n.kind === "analisis" ? k.analysis : k.note, title: n.title[lang], dek: n.dek[lang] } });
+    // Países: las tres cifras que abren su página
+    for (const c of countries()) out.push({ lang, key: `country-${c.code}`, spec: { kicker: k.country, title: c.name[lang], stats: standout(countryCards(c.code, lang)).map((x) => ({ value: x.value, label: x.fig.label[lang] })) } });
   }
   return out;
 }
