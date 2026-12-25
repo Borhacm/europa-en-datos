@@ -207,13 +207,6 @@
  },
  "targets": [
   {
-   "value": 45,
-   "label": {
-    "es": "Objetivo de 2021: 45 %",
-    "en": "2021 target: 45%"
-   }
-  },
-  {
    "value": 47,
    "label": {
     "es": "Objetivo 2030: 47 %",

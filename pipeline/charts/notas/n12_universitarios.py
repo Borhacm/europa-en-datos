@@ -6,7 +6,7 @@ from lib.output import chart
 from ..common import eurostat_source, from_eurostat
 
 YEAR = "2025"
-TARGET, OLD_TARGET = 47, 45
+TARGET = 47
 FILTERS = dict(isced11="ED5-8", age="Y25-34", unit="PC", time=YEAR)
 
 SEX = {
@@ -50,7 +50,6 @@ def universitarios_paises():
         rows=sorted(out, key=lambda r: r["geo"]),
         geos=geo.geo_table(r["geo"] for r in out),
         extra={"targets": [
-            {"value": OLD_TARGET, "label": {"es": f"Objetivo de 2021: {OLD_TARGET} %", "en": f"2021 target: {OLD_TARGET}%"}},
             {"value": TARGET, "label": {"es": f"Objetivo 2030: {TARGET} %", "en": f"2030 target: {TARGET}%"}},
         ]},
     )
