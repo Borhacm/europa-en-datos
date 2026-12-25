@@ -1,0 +1,468 @@
+{
+ "id": "sld1-minimo-euros-epa",
+ "lens": "dentro",
+ "theme": "salarios",
+ "title": {
+  "es": "En euros, el salario mínimo más alto de la UE es 4,5 veces el más bajo; en poder adquisitivo, 2,3 veces",
+  "en": "In euros, the EU's highest minimum wage is 4.5 times the lowest; in purchasing power, 2.3 times"
+ },
+ "subtitle": {
+  "es": "Salario mínimo mensual bruto, en euros y en estándares de poder adquisitivo (EPA), segundo semestre de 2026. Luxemburgo, 2.771 euros; Bulgaria, 620",
+  "en": "Gross monthly minimum wage, in euros and in purchasing power standards (PPS), second half of 2026. Luxembourg, 2,771 euros; Bulgaria, 620"
+ },
+ "unit": {
+  "es": "euros o EPA al mes",
+  "en": "euros or PPS per month"
+ },
+ "source": {
+  "name": "Eurostat",
+  "dataset": "earn_mw_cur",
+  "url": "https://ec.europa.eu/eurostat/databrowser/view/earn_mw_cur/default/table",
+  "license": "CC BY 4.0"
+ },
+ "notes": {
+  "es": [
+   "Salario mínimo legal mensual, antes de impuestos y cotizaciones del trabajador, a 1 de julio de 2026. Donde se cobra en más de doce pagas al año (como en España, con catorce), Eurostat lo reparte en doce. El estándar de poder adquisitivo (EPA) descuenta el nivel de precios de cada país: con un EPA se compra lo mismo en todos.",
+   "Austria, Dinamarca, Finlandia, Italia y Suecia no tienen salario mínimo legal: lo fijan los convenios colectivos. Para comparar, Eurostat publica el mínimo federal de EE. UU.: 1.103 euros y 834 EPA al mes, menos en poder adquisitivo que cualquier país de la UE; muchos estados tienen uno más alto.",
+   "En 15 países el salario mínimo vale más en EPA que en euros, porque allí los precios son más bajos que la media de la UE. Es el salario mínimo general: algunos países tienen mínimos más bajos para jóvenes o aprendices."
+  ],
+  "en": [
+   "Monthly statutory minimum wage, before income tax and employee contributions, on 1 July 2026. Where it is paid in more than twelve instalments a year (as in Spain, with fourteen), Eurostat spreads it over twelve. The purchasing power standard (PPS) takes out each country's price level: one PPS buys the same everywhere.",
+   "Austria, Denmark, Finland, Italy and Sweden have no statutory minimum wage: it is set by collective agreements. For comparison, Eurostat publishes the US federal minimum: 1,103 euros and 834 PPS a month, less in purchasing power than any EU country; many states have a higher one.",
+   "In 15 countries the minimum wage is worth more in PPS than in euros, because prices there are below the EU average. This is the general minimum wage: some countries have lower minimums for young people or apprentices."
+  ]
+ },
+ "retrieved": "2026-12-25",
+ "geos": {
+  "BEL": {
+   "es": "Bélgica",
+   "en": "Belgium",
+   "eu": true,
+   "aggregate": false
+  },
+  "BGR": {
+   "es": "Bulgaria",
+   "en": "Bulgaria",
+   "eu": true,
+   "aggregate": false
+  },
+  "CYP": {
+   "es": "Chipre",
+   "en": "Cyprus",
+   "eu": true,
+   "aggregate": false
+  },
+  "CZE": {
+   "es": "Chequia",
+   "en": "Czechia",
+   "eu": true,
+   "aggregate": false
+  },
+  "DEU": {
+   "es": "Alemania",
+   "en": "Germany",
+   "eu": true,
+   "aggregate": false
+  },
+  "ESP": {
+   "es": "España",
+   "en": "Spain",
+   "eu": true,
+   "aggregate": false
+  },
+  "EST": {
+   "es": "Estonia",
+   "en": "Estonia",
+   "eu": true,
+   "aggregate": false
+  },
+  "FRA": {
+   "es": "Francia",
+   "en": "France",
+   "eu": true,
+   "aggregate": false
+  },
+  "GRC": {
+   "es": "Grecia",
+   "en": "Greece",
+   "eu": true,
+   "aggregate": false
+  },
+  "HRV": {
+   "es": "Croacia",
+   "en": "Croatia",
+   "eu": true,
+   "aggregate": false
+  },
+  "HUN": {
+   "es": "Hungría",
+   "en": "Hungary",
+   "eu": true,
+   "aggregate": false
+  },
+  "IRL": {
+   "es": "Irlanda",
+   "en": "Ireland",
+   "eu": true,
+   "aggregate": false
+  },
+  "LTU": {
+   "es": "Lituania",
+   "en": "Lithuania",
+   "eu": true,
+   "aggregate": false
+  },
+  "LUX": {
+   "es": "Luxemburgo",
+   "en": "Luxembourg",
+   "eu": true,
+   "aggregate": false
+  },
+  "LVA": {
+   "es": "Letonia",
+   "en": "Latvia",
+   "eu": true,
+   "aggregate": false
+  },
+  "MLT": {
+   "es": "Malta",
+   "en": "Malta",
+   "eu": true,
+   "aggregate": false
+  },
+  "NLD": {
+   "es": "Países Bajos",
+   "en": "Netherlands",
+   "eu": true,
+   "aggregate": false
+  },
+  "POL": {
+   "es": "Polonia",
+   "en": "Poland",
+   "eu": true,
+   "aggregate": false
+  },
+  "PRT": {
+   "es": "Portugal",
+   "en": "Portugal",
+   "eu": true,
+   "aggregate": false
+  },
+  "ROU": {
+   "es": "Rumanía",
+   "en": "Romania",
+   "eu": true,
+   "aggregate": false
+  },
+  "SVK": {
+   "es": "Eslovaquia",
+   "en": "Slovakia",
+   "eu": true,
+   "aggregate": false
+  },
+  "SVN": {
+   "es": "Eslovenia",
+   "en": "Slovenia",
+   "eu": true,
+   "aggregate": false
+  },
+  "USA": {
+   "es": "Estados Unidos",
+   "en": "United States",
+   "eu": false,
+   "aggregate": false
+  }
+ },
+ "dimensions": {
+  "currency": {
+   "EUR": {
+    "es": "En euros",
+    "en": "In euros"
+   },
+   "PPS": {
+    "es": "En poder adquisitivo (EPA)",
+    "en": "In purchasing power (PPS)"
+   }
+  }
+ },
+ "ratio_eur": 4.5,
+ "ratio_pps": 2.3,
+ "rows": [
+  {
+   "geo": "BEL",
+   "time": "2026-S2",
+   "currency": "EUR",
+   "value": 2234
+  },
+  {
+   "geo": "BEL",
+   "time": "2026-S2",
+   "currency": "PPS",
+   "value": 1922
+  },
+  {
+   "geo": "BGR",
+   "time": "2026-S2",
+   "currency": "EUR",
+   "value": 620
+  },
+  {
+   "geo": "BGR",
+   "time": "2026-S2",
+   "currency": "PPS",
+   "value": 993
+  },
+  {
+   "geo": "CYP",
+   "time": "2026-S2",
+   "currency": "EUR",
+   "value": 1088
+  },
+  {
+   "geo": "CYP",
+   "time": "2026-S2",
+   "currency": "PPS",
+   "value": 1220
+  },
+  {
+   "geo": "CZE",
+   "time": "2026-S2",
+   "currency": "EUR",
+   "value": 923
+  },
+  {
+   "geo": "CZE",
+   "time": "2026-S2",
+   "currency": "PPS",
+   "value": 1015
+  },
+  {
+   "geo": "DEU",
+   "time": "2026-S2",
+   "currency": "EUR",
+   "value": 2343
+  },
+  {
+   "geo": "DEU",
+   "time": "2026-S2",
+   "currency": "PPS",
+   "value": 2164
+  },
+  {
+   "geo": "ESP",
+   "time": "2026-S2",
+   "currency": "EUR",
+   "value": 1425
+  },
+  {
+   "geo": "ESP",
+   "time": "2026-S2",
+   "currency": "PPS",
+   "value": 1556
+  },
+  {
+   "geo": "EST",
+   "time": "2026-S2",
+   "currency": "EUR",
+   "value": 946
+  },
+  {
+   "geo": "EST",
+   "time": "2026-S2",
+   "currency": "PPS",
+   "value": 935
+  },
+  {
+   "geo": "FRA",
+   "time": "2026-S2",
+   "currency": "EUR",
+   "value": 1867
+  },
+  {
+   "geo": "FRA",
+   "time": "2026-S2",
+   "currency": "PPS",
+   "value": 1692
+  },
+  {
+   "geo": "GRC",
+   "time": "2026-S2",
+   "currency": "EUR",
+   "value": 1073
+  },
+  {
+   "geo": "GRC",
+   "time": "2026-S2",
+   "currency": "PPS",
+   "value": 1229
+  },
+  {
+   "geo": "HRV",
+   "time": "2026-S2",
+   "currency": "EUR",
+   "value": 1050
+  },
+  {
+   "geo": "HRV",
+   "time": "2026-S2",
+   "currency": "PPS",
+   "value": 1339
+  },
+  {
+   "geo": "HUN",
+   "time": "2026-S2",
+   "currency": "EUR",
+   "value": 906
+  },
+  {
+   "geo": "HUN",
+   "time": "2026-S2",
+   "currency": "PPS",
+   "value": 1048
+  },
+  {
+   "geo": "IRL",
+   "time": "2026-S2",
+   "currency": "EUR",
+   "value": 2391
+  },
+  {
+   "geo": "IRL",
+   "time": "2026-S2",
+   "currency": "PPS",
+   "value": 1756
+  },
+  {
+   "geo": "LTU",
+   "time": "2026-S2",
+   "currency": "EUR",
+   "value": 1153
+  },
+  {
+   "geo": "LTU",
+   "time": "2026-S2",
+   "currency": "PPS",
+   "value": 1393
+  },
+  {
+   "geo": "LUX",
+   "time": "2026-S2",
+   "currency": "EUR",
+   "value": 2771
+  },
+  {
+   "geo": "LUX",
+   "time": "2026-S2",
+   "currency": "PPS",
+   "value": 2108
+  },
+  {
+   "geo": "LVA",
+   "time": "2026-S2",
+   "currency": "EUR",
+   "value": 780
+  },
+  {
+   "geo": "LVA",
+   "time": "2026-S2",
+   "currency": "PPS",
+   "value": 938
+  },
+  {
+   "geo": "MLT",
+   "time": "2026-S2",
+   "currency": "EUR",
+   "value": 994
+  },
+  {
+   "geo": "MLT",
+   "time": "2026-S2",
+   "currency": "PPS",
+   "value": 1081
+  },
+  {
+   "geo": "NLD",
+   "time": "2026-S2",
+   "currency": "EUR",
+   "value": 2338
+  },
+  {
+   "geo": "NLD",
+   "time": "2026-S2",
+   "currency": "PPS",
+   "value": 2023
+  },
+  {
+   "geo": "POL",
+   "time": "2026-S2",
+   "currency": "EUR",
+   "value": 1119
+  },
+  {
+   "geo": "POL",
+   "time": "2026-S2",
+   "currency": "PPS",
+   "value": 1547
+  },
+  {
+   "geo": "PRT",
+   "time": "2026-S2",
+   "currency": "EUR",
+   "value": 1073
+  },
+  {
+   "geo": "PRT",
+   "time": "2026-S2",
+   "currency": "PPS",
+   "value": 1240
+  },
+  {
+   "geo": "ROU",
+   "time": "2026-S2",
+   "currency": "EUR",
+   "value": 825
+  },
+  {
+   "geo": "ROU",
+   "time": "2026-S2",
+   "currency": "PPS",
+   "value": 1317
+  },
+  {
+   "geo": "SVK",
+   "time": "2026-S2",
+   "currency": "EUR",
+   "value": 915
+  },
+  {
+   "geo": "SVK",
+   "time": "2026-S2",
+   "currency": "PPS",
+   "value": 1074
+  },
+  {
+   "geo": "SVN",
+   "time": "2026-S2",
+   "currency": "EUR",
+   "value": 1482
+  },
+  {
+   "geo": "SVN",
+   "time": "2026-S2",
+   "currency": "PPS",
+   "value": 1660
+  },
+  {
+   "geo": "USA",
+   "time": "2026-S2",
+   "currency": "EUR",
+   "value": 1103
+  },
+  {
+   "geo": "USA",
+   "time": "2026-S2",
+   "currency": "PPS",
+   "value": 834
+  }
+ ]
+}

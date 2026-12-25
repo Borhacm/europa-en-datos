@@ -1,0 +1,318 @@
+{
+ "id": "slg1-salario-medio",
+ "lens": "gigantes",
+ "theme": "salarios",
+ "title": {
+  "es": "Solo en Luxemburgo el salario medio supera al de EE. UU.; en Alemania es un 12 % más bajo",
+  "en": "Only in Luxembourg is the average wage higher than in the US; in Germany it is 12% lower"
+ },
+ "subtitle": {
+  "es": "Salario medio anual por asalariado a tiempo completo, en dólares de 2025 en paridad de poder adquisitivo, 2025. En Grecia, el 37 % del de EE. UU.",
+  "en": "Average annual wage per full-time employee, in 2025 dollars at purchasing power parity, 2025. In Greece, 37% of the US level"
+ },
+ "unit": {
+  "es": "dólares PPA de 2025",
+  "en": "2025 PPP dollars"
+ },
+ "source": {
+  "name": "OCDE, Average annual wages",
+  "dataset": "DSD_EARNINGS@AV_AN_WAGE",
+  "url": "https://data-explorer.oecd.org/vis?df[ds]=dsDisseminateFinalDMZ&df[id]=DSD_EARNINGS%40AV_AN_WAGE&df[ag]=OECD.ELS.SAE",
+  "license": "CC BY 4.0"
+ },
+ "notes": {
+  "es": [
+   "Masa salarial bruta de las cuentas nacionales dividida por el número de asalariados en equivalentes a tiempo completo, convertida a dólares con la paridad de poder adquisitivo del consumo y a precios de 2025. Incluye las cotizaciones del trabajador, pero no las de la empresa.",
+   "La OCDE no publica un dato para el conjunto de la UE ni para Bulgaria, Chipre, Croacia, Malta y Rumanía, que no son miembros. China tampoco es miembro y no está en esta base: no hay una serie comparable en paridad de poder adquisitivo.",
+   "Es una media: la pueden subir los sueldos más altos. Desde 2000, el salario medio real ha subido un 30,2 % en EE. UU. y ha bajado en Italia (-2,9 %) y Grecia (-0,9 %)."
+  ],
+  "en": [
+   "Gross wage bill from the national accounts divided by the number of employees in full-time equivalents, converted to dollars with the purchasing power parity for consumption and at 2025 prices. It includes employee social contributions but not employer ones.",
+   "The OECD publishes no figure for the EU as a whole or for Bulgaria, Cyprus, Croatia, Malta and Romania, which are not members. China is not a member either and is not in this database: there is no comparable series at purchasing power parity.",
+   "It is an average: the highest pay can pull it up. Since 2000, the real average wage has risen 30.2% in the US and fallen in Italy (-2.9%) and Greece (-0.9%)."
+  ]
+ },
+ "retrieved": "2026-12-25",
+ "geos": {
+  "AUT": {
+   "es": "Austria",
+   "en": "Austria",
+   "eu": true,
+   "aggregate": false
+  },
+  "BEL": {
+   "es": "Bélgica",
+   "en": "Belgium",
+   "eu": true,
+   "aggregate": false
+  },
+  "CZE": {
+   "es": "Chequia",
+   "en": "Czechia",
+   "eu": true,
+   "aggregate": false
+  },
+  "DEU": {
+   "es": "Alemania",
+   "en": "Germany",
+   "eu": true,
+   "aggregate": false
+  },
+  "DNK": {
+   "es": "Dinamarca",
+   "en": "Denmark",
+   "eu": true,
+   "aggregate": false
+  },
+  "ESP": {
+   "es": "España",
+   "en": "Spain",
+   "eu": true,
+   "aggregate": false
+  },
+  "EST": {
+   "es": "Estonia",
+   "en": "Estonia",
+   "eu": true,
+   "aggregate": false
+  },
+  "FIN": {
+   "es": "Finlandia",
+   "en": "Finland",
+   "eu": true,
+   "aggregate": false
+  },
+  "FRA": {
+   "es": "Francia",
+   "en": "France",
+   "eu": true,
+   "aggregate": false
+  },
+  "GRC": {
+   "es": "Grecia",
+   "en": "Greece",
+   "eu": true,
+   "aggregate": false
+  },
+  "HUN": {
+   "es": "Hungría",
+   "en": "Hungary",
+   "eu": true,
+   "aggregate": false
+  },
+  "IRL": {
+   "es": "Irlanda",
+   "en": "Ireland",
+   "eu": true,
+   "aggregate": false
+  },
+  "ITA": {
+   "es": "Italia",
+   "en": "Italy",
+   "eu": true,
+   "aggregate": false
+  },
+  "LTU": {
+   "es": "Lituania",
+   "en": "Lithuania",
+   "eu": true,
+   "aggregate": false
+  },
+  "LUX": {
+   "es": "Luxemburgo",
+   "en": "Luxembourg",
+   "eu": true,
+   "aggregate": false
+  },
+  "LVA": {
+   "es": "Letonia",
+   "en": "Latvia",
+   "eu": true,
+   "aggregate": false
+  },
+  "NLD": {
+   "es": "Países Bajos",
+   "en": "Netherlands",
+   "eu": true,
+   "aggregate": false
+  },
+  "POL": {
+   "es": "Polonia",
+   "en": "Poland",
+   "eu": true,
+   "aggregate": false
+  },
+  "PRT": {
+   "es": "Portugal",
+   "en": "Portugal",
+   "eu": true,
+   "aggregate": false
+  },
+  "SVK": {
+   "es": "Eslovaquia",
+   "en": "Slovakia",
+   "eu": true,
+   "aggregate": false
+  },
+  "SVN": {
+   "es": "Eslovenia",
+   "en": "Slovenia",
+   "eu": true,
+   "aggregate": false
+  },
+  "SWE": {
+   "es": "Suecia",
+   "en": "Sweden",
+   "eu": true,
+   "aggregate": false
+  },
+  "USA": {
+   "es": "Estados Unidos",
+   "en": "United States",
+   "eu": false,
+   "aggregate": false
+  }
+ },
+ "growth_since_2000_pct": {
+  "AUT": 15.7,
+  "BEL": 11.7,
+  "CZE": 80.2,
+  "DNK": 30.0,
+  "EST": 143.2,
+  "FIN": 20.7,
+  "FRA": 20.2,
+  "DEU": 19.1,
+  "GRC": -0.9,
+  "HUN": 92.8,
+  "IRL": 45.7,
+  "ITA": -2.9,
+  "LVA": 192.2,
+  "LTU": 208.6,
+  "LUX": 27.2,
+  "NLD": 6.7,
+  "POL": 75.6,
+  "PRT": 16.4,
+  "SVK": 70.4,
+  "SVN": 66.5,
+  "ESP": 8.2,
+  "SWE": 34.0,
+  "USA": 30.2
+ },
+ "rows": [
+  {
+   "geo": "AUT",
+   "time": "2025",
+   "value": 78301
+  },
+  {
+   "geo": "BEL",
+   "time": "2025",
+   "value": 80009
+  },
+  {
+   "geo": "CZE",
+   "time": "2025",
+   "value": 43607
+  },
+  {
+   "geo": "DEU",
+   "time": "2025",
+   "value": 76285
+  },
+  {
+   "geo": "DNK",
+   "time": "2025",
+   "value": 78090
+  },
+  {
+   "geo": "ESP",
+   "time": "2025",
+   "value": 57779
+  },
+  {
+   "geo": "EST",
+   "time": "2025",
+   "value": 41019
+  },
+  {
+   "geo": "FIN",
+   "time": "2025",
+   "value": 63053
+  },
+  {
+   "geo": "FRA",
+   "time": "2025",
+   "value": 60483
+  },
+  {
+   "geo": "GRC",
+   "time": "2025",
+   "value": 32412
+  },
+  {
+   "geo": "HUN",
+   "time": "2025",
+   "value": 39145
+  },
+  {
+   "geo": "IRL",
+   "time": "2025",
+   "value": 70113
+  },
+  {
+   "geo": "ITA",
+   "time": "2025",
+   "value": 53864
+  },
+  {
+   "geo": "LTU",
+   "time": "2025",
+   "value": 58112
+  },
+  {
+   "geo": "LUX",
+   "time": "2025",
+   "value": 98530
+  },
+  {
+   "geo": "LVA",
+   "time": "2025",
+   "value": 44709
+  },
+  {
+   "geo": "NLD",
+   "time": "2025",
+   "value": 80136
+  },
+  {
+   "geo": "POL",
+   "time": "2025",
+   "value": 49074
+  },
+  {
+   "geo": "PRT",
+   "time": "2025",
+   "value": 44937
+  },
+  {
+   "geo": "SVK",
+   "time": "2025",
+   "value": 37832
+  },
+  {
+   "geo": "SVN",
+   "time": "2025",
+   "value": 63376
+  },
+  {
+   "geo": "SWE",
+   "time": "2025",
+   "value": 61443
+  },
+  {
+   "geo": "USA",
+   "time": "2025",
+   "value": 86977
+  }
+ ]
+}

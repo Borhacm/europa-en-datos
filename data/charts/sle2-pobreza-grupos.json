@@ -1,0 +1,1626 @@
+{
+ "id": "sle2-pobreza-grupos",
+ "lens": "elige",
+ "theme": "salarios",
+ "title": {
+  "es": "En la UE, el 19,7 % de los autónomos está en riesgo de pobreza, el triple que los asalariados",
+  "en": "In the EU, 19.7% of the self-employed are at risk of poverty, three times the rate for employees"
+ },
+ "subtitle": {
+  "es": "Tasa de riesgo de pobreza de las personas que trabajan, por grupo, en % de cada grupo, 2025. Asalariados: 6,5 %; a tiempo parcial: 13,5 %",
+  "en": "At-risk-of-poverty rate of people in work, by group, as % of each group, 2025. Employees: 6.5%; part-time: 13.5%"
+ },
+ "unit": {
+  "es": "% de cada grupo",
+  "en": "% of each group"
+ },
+ "source": {
+  "name": "Eurostat",
+  "dataset": "ilc_iw01",
+  "url": "https://ec.europa.eu/eurostat/databrowser/view/ilc_iw01/default/table",
+  "license": "CC BY 4.0",
+  "also": [
+   {
+    "name": "Eurostat",
+    "dataset": "ilc_iw05",
+    "url": "https://ec.europa.eu/eurostat/databrowser/view/ilc_iw05/default/table",
+    "license": "CC BY 4.0"
+   },
+   {
+    "name": "Eurostat",
+    "dataset": "ilc_iw07",
+    "url": "https://ec.europa.eu/eurostat/databrowser/view/ilc_iw07/default/table",
+    "license": "CC BY 4.0"
+   }
+  ]
+ },
+ "notes": {
+  "es": [
+   "Personas de 18 años o más que han estado ocupadas más de la mitad del año anterior y viven en un hogar con una renta disponible por debajo del 60 % de la mediana de su país, ajustada por el tamaño del hogar. Encuesta de condiciones de vida (EU-SILC).",
+   "Mide la renta de todo el hogar, no el sueldo de cada uno: un trabajador con un salario bajo no es pobre si vive con otras rentas, y uno con un salario medio puede serlo si mantiene a varias personas. El umbral cambia con cada país, así que el mismo porcentaje no significa el mismo nivel de vida.",
+   "La renta es la del año anterior a la encuesta. Los grupos se solapan (un autónomo puede trabajar a tiempo parcial) y no suman el total."
+  ],
+  "en": [
+   "People aged 18 or over who were in work for more than half of the previous year and live in a household with disposable income below 60% of their country's median, adjusted for household size. EU Statistics on Income and Living Conditions (EU-SILC).",
+   "It measures the income of the whole household, not each person's pay: a low-paid worker is not poor if they live with other incomes, and someone on an average wage can be if they support several people. The threshold differs by country, so the same percentage does not mean the same standard of living.",
+   "Income refers to the year before the survey. The groups overlap (a self-employed person can work part-time) and do not add up to the total."
+  ]
+ },
+ "retrieved": "2026-12-25",
+ "geos": {
+  "AUT": {
+   "es": "Austria",
+   "en": "Austria",
+   "eu": true,
+   "aggregate": false
+  },
+  "BEL": {
+   "es": "Bélgica",
+   "en": "Belgium",
+   "eu": true,
+   "aggregate": false
+  },
+  "BGR": {
+   "es": "Bulgaria",
+   "en": "Bulgaria",
+   "eu": true,
+   "aggregate": false
+  },
+  "CYP": {
+   "es": "Chipre",
+   "en": "Cyprus",
+   "eu": true,
+   "aggregate": false
+  },
+  "CZE": {
+   "es": "Chequia",
+   "en": "Czechia",
+   "eu": true,
+   "aggregate": false
+  },
+  "DEU": {
+   "es": "Alemania",
+   "en": "Germany",
+   "eu": true,
+   "aggregate": false
+  },
+  "DNK": {
+   "es": "Dinamarca",
+   "en": "Denmark",
+   "eu": true,
+   "aggregate": false
+  },
+  "ESP": {
+   "es": "España",
+   "en": "Spain",
+   "eu": true,
+   "aggregate": false
+  },
+  "EST": {
+   "es": "Estonia",
+   "en": "Estonia",
+   "eu": true,
+   "aggregate": false
+  },
+  "EU27": {
+   "es": "Unión Europea",
+   "en": "European Union",
+   "eu": true,
+   "aggregate": true
+  },
+  "FIN": {
+   "es": "Finlandia",
+   "en": "Finland",
+   "eu": true,
+   "aggregate": false
+  },
+  "FRA": {
+   "es": "Francia",
+   "en": "France",
+   "eu": true,
+   "aggregate": false
+  },
+  "GRC": {
+   "es": "Grecia",
+   "en": "Greece",
+   "eu": true,
+   "aggregate": false
+  },
+  "HRV": {
+   "es": "Croacia",
+   "en": "Croatia",
+   "eu": true,
+   "aggregate": false
+  },
+  "HUN": {
+   "es": "Hungría",
+   "en": "Hungary",
+   "eu": true,
+   "aggregate": false
+  },
+  "IRL": {
+   "es": "Irlanda",
+   "en": "Ireland",
+   "eu": true,
+   "aggregate": false
+  },
+  "ITA": {
+   "es": "Italia",
+   "en": "Italy",
+   "eu": true,
+   "aggregate": false
+  },
+  "LTU": {
+   "es": "Lituania",
+   "en": "Lithuania",
+   "eu": true,
+   "aggregate": false
+  },
+  "LUX": {
+   "es": "Luxemburgo",
+   "en": "Luxembourg",
+   "eu": true,
+   "aggregate": false
+  },
+  "LVA": {
+   "es": "Letonia",
+   "en": "Latvia",
+   "eu": true,
+   "aggregate": false
+  },
+  "MLT": {
+   "es": "Malta",
+   "en": "Malta",
+   "eu": true,
+   "aggregate": false
+  },
+  "NLD": {
+   "es": "Países Bajos",
+   "en": "Netherlands",
+   "eu": true,
+   "aggregate": false
+  },
+  "POL": {
+   "es": "Polonia",
+   "en": "Poland",
+   "eu": true,
+   "aggregate": false
+  },
+  "PRT": {
+   "es": "Portugal",
+   "en": "Portugal",
+   "eu": true,
+   "aggregate": false
+  },
+  "ROU": {
+   "es": "Rumanía",
+   "en": "Romania",
+   "eu": true,
+   "aggregate": false
+  },
+  "SVK": {
+   "es": "Eslovaquia",
+   "en": "Slovakia",
+   "eu": true,
+   "aggregate": false
+  },
+  "SVN": {
+   "es": "Eslovenia",
+   "en": "Slovenia",
+   "eu": true,
+   "aggregate": false
+  },
+  "SWE": {
+   "es": "Suecia",
+   "en": "Sweden",
+   "eu": true,
+   "aggregate": false
+  }
+ },
+ "dimensions": {
+  "reason": {
+   "NSAL": {
+    "es": "Autónomos y otros no asalariados",
+    "en": "Self-employed and other non-employees"
+   },
+   "PT": {
+    "es": "A tiempo parcial",
+    "en": "Part-time"
+   },
+   "SAL_TEMP": {
+    "es": "Asalariados con contrato temporal",
+    "en": "Employees on temporary contracts"
+   },
+   "Y18-24": {
+    "es": "De 18 a 24 años",
+    "en": "Aged 18-24"
+   },
+   "EMP": {
+    "es": "Todos los ocupados",
+    "en": "All people in work"
+   },
+   "FT": {
+    "es": "A tiempo completo",
+    "en": "Full-time"
+   },
+   "SAL": {
+    "es": "Asalariados",
+    "en": "Employees"
+   },
+   "SAL_PERM": {
+    "es": "Asalariados con contrato indefinido",
+    "en": "Employees on permanent contracts"
+   }
+  }
+ },
+ "rows": [
+  {
+   "geo": "AUT",
+   "time": "2025",
+   "reason": "EMP",
+   "value": 8.9
+  },
+  {
+   "geo": "AUT",
+   "time": "2025",
+   "reason": "FT",
+   "value": 7.5
+  },
+  {
+   "geo": "AUT",
+   "time": "2025",
+   "reason": "NSAL",
+   "value": 21.1
+  },
+  {
+   "geo": "AUT",
+   "time": "2025",
+   "reason": "PT",
+   "value": 10.4
+  },
+  {
+   "geo": "AUT",
+   "time": "2025",
+   "reason": "SAL",
+   "value": 7.7
+  },
+  {
+   "geo": "AUT",
+   "time": "2025",
+   "reason": "SAL_PERM",
+   "value": 6.3
+  },
+  {
+   "geo": "AUT",
+   "time": "2025",
+   "reason": "SAL_TEMP",
+   "value": 10.1
+  },
+  {
+   "geo": "AUT",
+   "time": "2025",
+   "reason": "Y18-24",
+   "value": 9.6
+  },
+  {
+   "geo": "BEL",
+   "time": "2025",
+   "reason": "EMP",
+   "value": 4.1
+  },
+  {
+   "geo": "BEL",
+   "time": "2025",
+   "reason": "FT",
+   "value": 3.4
+  },
+  {
+   "geo": "BEL",
+   "time": "2025",
+   "reason": "NSAL",
+   "value": 11.8
+  },
+  {
+   "geo": "BEL",
+   "time": "2025",
+   "reason": "PT",
+   "value": 4.6
+  },
+  {
+   "geo": "BEL",
+   "time": "2025",
+   "reason": "SAL",
+   "value": 2.9
+  },
+  {
+   "geo": "BEL",
+   "time": "2025",
+   "reason": "SAL_PERM",
+   "value": 2.0
+  },
+  {
+   "geo": "BEL",
+   "time": "2025",
+   "reason": "SAL_TEMP",
+   "value": 11.2
+  },
+  {
+   "geo": "BEL",
+   "time": "2025",
+   "reason": "Y18-24",
+   "value": 4.8
+  },
+  {
+   "geo": "BGR",
+   "time": "2025",
+   "reason": "EMP",
+   "value": 11.5
+  },
+  {
+   "geo": "BGR",
+   "time": "2025",
+   "reason": "FT",
+   "value": 10.0
+  },
+  {
+   "geo": "BGR",
+   "time": "2025",
+   "reason": "NSAL",
+   "value": 16.5
+  },
+  {
+   "geo": "BGR",
+   "time": "2025",
+   "reason": "PT",
+   "value": 34.2
+  },
+  {
+   "geo": "BGR",
+   "time": "2025",
+   "reason": "SAL",
+   "value": 11.0
+  },
+  {
+   "geo": "BGR",
+   "time": "2025",
+   "reason": "SAL_PERM",
+   "value": 10.2
+  },
+  {
+   "geo": "BGR",
+   "time": "2025",
+   "reason": "SAL_TEMP",
+   "value": 36.1
+  },
+  {
+   "geo": "BGR",
+   "time": "2025",
+   "reason": "Y18-24",
+   "value": 15.2
+  },
+  {
+   "geo": "CYP",
+   "time": "2025",
+   "reason": "EMP",
+   "value": 6.8
+  },
+  {
+   "geo": "CYP",
+   "time": "2025",
+   "reason": "FT",
+   "value": 6.5
+  },
+  {
+   "geo": "CYP",
+   "time": "2025",
+   "reason": "NSAL",
+   "value": 6.1
+  },
+  {
+   "geo": "CYP",
+   "time": "2025",
+   "reason": "PT",
+   "value": 11.1
+  },
+  {
+   "geo": "CYP",
+   "time": "2025",
+   "reason": "SAL",
+   "value": 6.9
+  },
+  {
+   "geo": "CYP",
+   "time": "2025",
+   "reason": "SAL_PERM",
+   "value": 4.0
+  },
+  {
+   "geo": "CYP",
+   "time": "2025",
+   "reason": "SAL_TEMP",
+   "value": 25.3
+  },
+  {
+   "geo": "CYP",
+   "time": "2025",
+   "reason": "Y18-24",
+   "value": 10.4
+  },
+  {
+   "geo": "CZE",
+   "time": "2025",
+   "reason": "EMP",
+   "value": 4.0
+  },
+  {
+   "geo": "CZE",
+   "time": "2025",
+   "reason": "FT",
+   "value": 3.6
+  },
+  {
+   "geo": "CZE",
+   "time": "2025",
+   "reason": "NSAL",
+   "value": 5.7
+  },
+  {
+   "geo": "CZE",
+   "time": "2025",
+   "reason": "PT",
+   "value": 8.2
+  },
+  {
+   "geo": "CZE",
+   "time": "2025",
+   "reason": "SAL",
+   "value": 3.7
+  },
+  {
+   "geo": "CZE",
+   "time": "2025",
+   "reason": "SAL_PERM",
+   "value": 3.2
+  },
+  {
+   "geo": "CZE",
+   "time": "2025",
+   "reason": "SAL_TEMP",
+   "value": 7.7
+  },
+  {
+   "geo": "CZE",
+   "time": "2025",
+   "reason": "Y18-24",
+   "value": 2.5
+  },
+  {
+   "geo": "DEU",
+   "time": "2025",
+   "reason": "EMP",
+   "value": 6.8
+  },
+  {
+   "geo": "DEU",
+   "time": "2025",
+   "reason": "FT",
+   "value": 4.6
+  },
+  {
+   "geo": "DEU",
+   "time": "2025",
+   "reason": "NSAL",
+   "value": 12.5
+  },
+  {
+   "geo": "DEU",
+   "time": "2025",
+   "reason": "PT",
+   "value": 9.9
+  },
+  {
+   "geo": "DEU",
+   "time": "2025",
+   "reason": "SAL",
+   "value": 6.3
+  },
+  {
+   "geo": "DEU",
+   "time": "2025",
+   "reason": "SAL_PERM",
+   "value": 4.5
+  },
+  {
+   "geo": "DEU",
+   "time": "2025",
+   "reason": "SAL_TEMP",
+   "value": 13.9
+  },
+  {
+   "geo": "DEU",
+   "time": "2025",
+   "reason": "Y18-24",
+   "value": 11.6
+  },
+  {
+   "geo": "DNK",
+   "time": "2025",
+   "reason": "EMP",
+   "value": 5.9
+  },
+  {
+   "geo": "DNK",
+   "time": "2025",
+   "reason": "FT",
+   "value": 3.3
+  },
+  {
+   "geo": "DNK",
+   "time": "2025",
+   "reason": "NSAL",
+   "value": 18.3
+  },
+  {
+   "geo": "DNK",
+   "time": "2025",
+   "reason": "PT",
+   "value": 11.3
+  },
+  {
+   "geo": "DNK",
+   "time": "2025",
+   "reason": "SAL",
+   "value": 4.8
+  },
+  {
+   "geo": "DNK",
+   "time": "2025",
+   "reason": "SAL_PERM",
+   "value": 3.0
+  },
+  {
+   "geo": "DNK",
+   "time": "2025",
+   "reason": "SAL_TEMP",
+   "value": 11.8
+  },
+  {
+   "geo": "DNK",
+   "time": "2025",
+   "reason": "Y18-24",
+   "value": 19.7
+  },
+  {
+   "geo": "ESP",
+   "time": "2025",
+   "reason": "EMP",
+   "value": 11.2
+  },
+  {
+   "geo": "ESP",
+   "time": "2025",
+   "reason": "FT",
+   "value": 9.5
+  },
+  {
+   "geo": "ESP",
+   "time": "2025",
+   "reason": "NSAL",
+   "value": 21.3
+  },
+  {
+   "geo": "ESP",
+   "time": "2025",
+   "reason": "PT",
+   "value": 18.6
+  },
+  {
+   "geo": "ESP",
+   "time": "2025",
+   "reason": "SAL",
+   "value": 9.5
+  },
+  {
+   "geo": "ESP",
+   "time": "2025",
+   "reason": "SAL_PERM",
+   "value": 8.1
+  },
+  {
+   "geo": "ESP",
+   "time": "2025",
+   "reason": "SAL_TEMP",
+   "value": 14.7
+  },
+  {
+   "geo": "ESP",
+   "time": "2025",
+   "reason": "Y18-24",
+   "value": 12.2
+  },
+  {
+   "geo": "EST",
+   "time": "2025",
+   "reason": "EMP",
+   "value": 10.1
+  },
+  {
+   "geo": "EST",
+   "time": "2025",
+   "reason": "FT",
+   "value": 7.5
+  },
+  {
+   "geo": "EST",
+   "time": "2025",
+   "reason": "NSAL",
+   "value": 32.4
+  },
+  {
+   "geo": "EST",
+   "time": "2025",
+   "reason": "PT",
+   "value": 18.5
+  },
+  {
+   "geo": "EST",
+   "time": "2025",
+   "reason": "SAL",
+   "value": 7.9
+  },
+  {
+   "geo": "EST",
+   "time": "2025",
+   "reason": "SAL_PERM",
+   "value": 6.6
+  },
+  {
+   "geo": "EST",
+   "time": "2025",
+   "reason": "SAL_TEMP",
+   "value": 9.6
+  },
+  {
+   "geo": "EST",
+   "time": "2025",
+   "reason": "Y18-24",
+   "value": 15.0
+  },
+  {
+   "geo": "EU27",
+   "time": "2025",
+   "reason": "EMP",
+   "value": 8.3
+  },
+  {
+   "geo": "EU27",
+   "time": "2025",
+   "reason": "FT",
+   "value": 6.8
+  },
+  {
+   "geo": "EU27",
+   "time": "2025",
+   "reason": "NSAL",
+   "value": 19.7
+  },
+  {
+   "geo": "EU27",
+   "time": "2025",
+   "reason": "PT",
+   "value": 13.5
+  },
+  {
+   "geo": "EU27",
+   "time": "2025",
+   "reason": "SAL",
+   "value": 6.5
+  },
+  {
+   "geo": "EU27",
+   "time": "2025",
+   "reason": "SAL_PERM",
+   "value": 5.2
+  },
+  {
+   "geo": "EU27",
+   "time": "2025",
+   "reason": "SAL_TEMP",
+   "value": 12.9
+  },
+  {
+   "geo": "EU27",
+   "time": "2025",
+   "reason": "Y18-24",
+   "value": 10.9
+  },
+  {
+   "geo": "FIN",
+   "time": "2025",
+   "reason": "EMP",
+   "value": 3.1
+  },
+  {
+   "geo": "FIN",
+   "time": "2025",
+   "reason": "FT",
+   "value": 2.2
+  },
+  {
+   "geo": "FIN",
+   "time": "2025",
+   "reason": "NSAL",
+   "value": 12.4
+  },
+  {
+   "geo": "FIN",
+   "time": "2025",
+   "reason": "PT",
+   "value": 9.0
+  },
+  {
+   "geo": "FIN",
+   "time": "2025",
+   "reason": "SAL",
+   "value": 1.9
+  },
+  {
+   "geo": "FIN",
+   "time": "2025",
+   "reason": "SAL_PERM",
+   "value": 1.1
+  },
+  {
+   "geo": "FIN",
+   "time": "2025",
+   "reason": "SAL_TEMP",
+   "value": 5.8
+  },
+  {
+   "geo": "FIN",
+   "time": "2025",
+   "reason": "Y18-24",
+   "value": 7.8
+  },
+  {
+   "geo": "FRA",
+   "time": "2025",
+   "reason": "EMP",
+   "value": 8.7
+  },
+  {
+   "geo": "FRA",
+   "time": "2025",
+   "reason": "FT",
+   "value": 6.0
+  },
+  {
+   "geo": "FRA",
+   "time": "2025",
+   "reason": "NSAL",
+   "value": 21.8
+  },
+  {
+   "geo": "FRA",
+   "time": "2025",
+   "reason": "PT",
+   "value": 20.2
+  },
+  {
+   "geo": "FRA",
+   "time": "2025",
+   "reason": "SAL",
+   "value": 6.8
+  },
+  {
+   "geo": "FRA",
+   "time": "2025",
+   "reason": "SAL_PERM",
+   "value": 4.9
+  },
+  {
+   "geo": "FRA",
+   "time": "2025",
+   "reason": "SAL_TEMP",
+   "value": 18.2
+  },
+  {
+   "geo": "FRA",
+   "time": "2025",
+   "reason": "Y18-24",
+   "value": 12.7
+  },
+  {
+   "geo": "GRC",
+   "time": "2025",
+   "reason": "EMP",
+   "value": 9.9
+  },
+  {
+   "geo": "GRC",
+   "time": "2025",
+   "reason": "FT",
+   "value": 9.1
+  },
+  {
+   "geo": "GRC",
+   "time": "2025",
+   "reason": "NSAL",
+   "value": 23.0
+  },
+  {
+   "geo": "GRC",
+   "time": "2025",
+   "reason": "PT",
+   "value": 21.4
+  },
+  {
+   "geo": "GRC",
+   "time": "2025",
+   "reason": "SAL",
+   "value": 5.7
+  },
+  {
+   "geo": "GRC",
+   "time": "2025",
+   "reason": "SAL_PERM",
+   "value": 4.5
+  },
+  {
+   "geo": "GRC",
+   "time": "2025",
+   "reason": "SAL_TEMP",
+   "value": 9.4
+  },
+  {
+   "geo": "GRC",
+   "time": "2025",
+   "reason": "Y18-24",
+   "value": 3.3
+  },
+  {
+   "geo": "HRV",
+   "time": "2025",
+   "reason": "EMP",
+   "value": 7.9
+  },
+  {
+   "geo": "HRV",
+   "time": "2025",
+   "reason": "FT",
+   "value": 7.2
+  },
+  {
+   "geo": "HRV",
+   "time": "2025",
+   "reason": "NSAL",
+   "value": 21.8
+  },
+  {
+   "geo": "HRV",
+   "time": "2025",
+   "reason": "PT",
+   "value": 20.6
+  },
+  {
+   "geo": "HRV",
+   "time": "2025",
+   "reason": "SAL",
+   "value": 6.1
+  },
+  {
+   "geo": "HRV",
+   "time": "2025",
+   "reason": "SAL_PERM",
+   "value": 5.3
+  },
+  {
+   "geo": "HRV",
+   "time": "2025",
+   "reason": "SAL_TEMP",
+   "value": 11.2
+  },
+  {
+   "geo": "HRV",
+   "time": "2025",
+   "reason": "Y18-24",
+   "value": 7.0
+  },
+  {
+   "geo": "HUN",
+   "time": "2025",
+   "reason": "EMP",
+   "value": 8.1
+  },
+  {
+   "geo": "HUN",
+   "time": "2025",
+   "reason": "FT",
+   "value": 7.4
+  },
+  {
+   "geo": "HUN",
+   "time": "2025",
+   "reason": "NSAL",
+   "value": 7.4
+  },
+  {
+   "geo": "HUN",
+   "time": "2025",
+   "reason": "PT",
+   "value": 14.1
+  },
+  {
+   "geo": "HUN",
+   "time": "2025",
+   "reason": "SAL",
+   "value": 8.2
+  },
+  {
+   "geo": "HUN",
+   "time": "2025",
+   "reason": "SAL_PERM",
+   "value": 6.6
+  },
+  {
+   "geo": "HUN",
+   "time": "2025",
+   "reason": "SAL_TEMP",
+   "value": 26.2
+  },
+  {
+   "geo": "HUN",
+   "time": "2025",
+   "reason": "Y18-24",
+   "value": 10.9
+  },
+  {
+   "geo": "IRL",
+   "time": "2025",
+   "reason": "EMP",
+   "value": 5.7
+  },
+  {
+   "geo": "IRL",
+   "time": "2025",
+   "reason": "FT",
+   "value": 4.4
+  },
+  {
+   "geo": "IRL",
+   "time": "2025",
+   "reason": "NSAL",
+   "value": 12.4
+  },
+  {
+   "geo": "IRL",
+   "time": "2025",
+   "reason": "PT",
+   "value": 9.4
+  },
+  {
+   "geo": "IRL",
+   "time": "2025",
+   "reason": "SAL",
+   "value": 4.8
+  },
+  {
+   "geo": "IRL",
+   "time": "2025",
+   "reason": "SAL_PERM",
+   "value": 4.1
+  },
+  {
+   "geo": "IRL",
+   "time": "2025",
+   "reason": "SAL_TEMP",
+   "value": 6.4
+  },
+  {
+   "geo": "IRL",
+   "time": "2025",
+   "reason": "Y18-24",
+   "value": 4.8
+  },
+  {
+   "geo": "ITA",
+   "time": "2025",
+   "reason": "EMP",
+   "value": 10.2
+  },
+  {
+   "geo": "ITA",
+   "time": "2025",
+   "reason": "FT",
+   "value": 8.9
+  },
+  {
+   "geo": "ITA",
+   "time": "2025",
+   "reason": "NSAL",
+   "value": 18.8
+  },
+  {
+   "geo": "ITA",
+   "time": "2025",
+   "reason": "PT",
+   "value": 16.2
+  },
+  {
+   "geo": "ITA",
+   "time": "2025",
+   "reason": "SAL",
+   "value": 7.9
+  },
+  {
+   "geo": "ITA",
+   "time": "2025",
+   "reason": "SAL_PERM",
+   "value": 6.8
+  },
+  {
+   "geo": "ITA",
+   "time": "2025",
+   "reason": "SAL_TEMP",
+   "value": 14.1
+  },
+  {
+   "geo": "ITA",
+   "time": "2025",
+   "reason": "Y18-24",
+   "value": 10.6
+  },
+  {
+   "geo": "LTU",
+   "time": "2025",
+   "reason": "EMP",
+   "value": 8.4,
+   "flag": "p"
+  },
+  {
+   "geo": "LTU",
+   "time": "2025",
+   "reason": "FT",
+   "value": 7.0,
+   "flag": "p"
+  },
+  {
+   "geo": "LTU",
+   "time": "2025",
+   "reason": "NSAL",
+   "value": 25.2,
+   "flag": "p"
+  },
+  {
+   "geo": "LTU",
+   "time": "2025",
+   "reason": "PT",
+   "value": 17.7,
+   "flag": "p"
+  },
+  {
+   "geo": "LTU",
+   "time": "2025",
+   "reason": "SAL",
+   "value": 6.2,
+   "flag": "p"
+  },
+  {
+   "geo": "LTU",
+   "time": "2025",
+   "reason": "SAL_PERM",
+   "value": 5.6,
+   "flag": "p"
+  },
+  {
+   "geo": "LTU",
+   "time": "2025",
+   "reason": "SAL_TEMP",
+   "value": 5.2,
+   "flag": "p"
+  },
+  {
+   "geo": "LTU",
+   "time": "2025",
+   "reason": "Y18-24",
+   "value": 17.2,
+   "flag": "p"
+  },
+  {
+   "geo": "LUX",
+   "time": "2025",
+   "reason": "EMP",
+   "value": 9.5,
+   "flag": "b"
+  },
+  {
+   "geo": "LUX",
+   "time": "2025",
+   "reason": "FT",
+   "value": 7.2,
+   "flag": "b"
+  },
+  {
+   "geo": "LUX",
+   "time": "2025",
+   "reason": "NSAL",
+   "value": 15.9,
+   "flag": "b"
+  },
+  {
+   "geo": "LUX",
+   "time": "2025",
+   "reason": "PT",
+   "value": 14.2,
+   "flag": "b"
+  },
+  {
+   "geo": "LUX",
+   "time": "2025",
+   "reason": "SAL",
+   "value": 9.1,
+   "flag": "b"
+  },
+  {
+   "geo": "LUX",
+   "time": "2025",
+   "reason": "SAL_PERM",
+   "value": 6.2,
+   "flag": "b"
+  },
+  {
+   "geo": "LUX",
+   "time": "2025",
+   "reason": "SAL_TEMP",
+   "value": 16.6,
+   "flag": "b"
+  },
+  {
+   "geo": "LUX",
+   "time": "2025",
+   "reason": "Y18-24",
+   "value": 13.6,
+   "flag": "b"
+  },
+  {
+   "geo": "LVA",
+   "time": "2025",
+   "reason": "EMP",
+   "value": 8.7
+  },
+  {
+   "geo": "LVA",
+   "time": "2025",
+   "reason": "FT",
+   "value": 7.4
+  },
+  {
+   "geo": "LVA",
+   "time": "2025",
+   "reason": "NSAL",
+   "value": 25.1
+  },
+  {
+   "geo": "LVA",
+   "time": "2025",
+   "reason": "PT",
+   "value": 18.8
+  },
+  {
+   "geo": "LVA",
+   "time": "2025",
+   "reason": "SAL",
+   "value": 7.0
+  },
+  {
+   "geo": "LVA",
+   "time": "2025",
+   "reason": "SAL_PERM",
+   "value": 6.4
+  },
+  {
+   "geo": "LVA",
+   "time": "2025",
+   "reason": "SAL_TEMP",
+   "value": 12.6
+  },
+  {
+   "geo": "LVA",
+   "time": "2025",
+   "reason": "Y18-24",
+   "value": 3.6
+  },
+  {
+   "geo": "MLT",
+   "time": "2025",
+   "reason": "EMP",
+   "value": 9.2
+  },
+  {
+   "geo": "MLT",
+   "time": "2025",
+   "reason": "FT",
+   "value": 8.8
+  },
+  {
+   "geo": "MLT",
+   "time": "2025",
+   "reason": "NSAL",
+   "value": 15.7
+  },
+  {
+   "geo": "MLT",
+   "time": "2025",
+   "reason": "PT",
+   "value": 16.0
+  },
+  {
+   "geo": "MLT",
+   "time": "2025",
+   "reason": "SAL",
+   "value": 8.4
+  },
+  {
+   "geo": "MLT",
+   "time": "2025",
+   "reason": "SAL_PERM",
+   "value": 7.9
+  },
+  {
+   "geo": "MLT",
+   "time": "2025",
+   "reason": "SAL_TEMP",
+   "value": 15.1
+  },
+  {
+   "geo": "MLT",
+   "time": "2025",
+   "reason": "Y18-24",
+   "value": 4.4
+  },
+  {
+   "geo": "NLD",
+   "time": "2025",
+   "reason": "EMP",
+   "value": 5.3
+  },
+  {
+   "geo": "NLD",
+   "time": "2025",
+   "reason": "FT",
+   "value": 4.3
+  },
+  {
+   "geo": "NLD",
+   "time": "2025",
+   "reason": "NSAL",
+   "value": 15.5
+  },
+  {
+   "geo": "NLD",
+   "time": "2025",
+   "reason": "PT",
+   "value": 5.5
+  },
+  {
+   "geo": "NLD",
+   "time": "2025",
+   "reason": "SAL",
+   "value": 3.6
+  },
+  {
+   "geo": "NLD",
+   "time": "2025",
+   "reason": "SAL_PERM",
+   "value": 2.7
+  },
+  {
+   "geo": "NLD",
+   "time": "2025",
+   "reason": "SAL_TEMP",
+   "value": 9.8
+  },
+  {
+   "geo": "NLD",
+   "time": "2025",
+   "reason": "Y18-24",
+   "value": 9.4
+  },
+  {
+   "geo": "POL",
+   "time": "2025",
+   "reason": "EMP",
+   "value": 8.4
+  },
+  {
+   "geo": "POL",
+   "time": "2025",
+   "reason": "FT",
+   "value": 8.0
+  },
+  {
+   "geo": "POL",
+   "time": "2025",
+   "reason": "NSAL",
+   "value": 25.4
+  },
+  {
+   "geo": "POL",
+   "time": "2025",
+   "reason": "PT",
+   "value": 13.4
+  },
+  {
+   "geo": "POL",
+   "time": "2025",
+   "reason": "SAL",
+   "value": 4.4
+  },
+  {
+   "geo": "POL",
+   "time": "2025",
+   "reason": "SAL_PERM",
+   "value": 3.9
+  },
+  {
+   "geo": "POL",
+   "time": "2025",
+   "reason": "SAL_TEMP",
+   "value": 5.6
+  },
+  {
+   "geo": "POL",
+   "time": "2025",
+   "reason": "Y18-24",
+   "value": 8.1
+  },
+  {
+   "geo": "PRT",
+   "time": "2025",
+   "reason": "EMP",
+   "value": 8.6
+  },
+  {
+   "geo": "PRT",
+   "time": "2025",
+   "reason": "FT",
+   "value": 7.7
+  },
+  {
+   "geo": "PRT",
+   "time": "2025",
+   "reason": "NSAL",
+   "value": 22.8
+  },
+  {
+   "geo": "PRT",
+   "time": "2025",
+   "reason": "PT",
+   "value": 19.0
+  },
+  {
+   "geo": "PRT",
+   "time": "2025",
+   "reason": "SAL",
+   "value": 6.7
+  },
+  {
+   "geo": "PRT",
+   "time": "2025",
+   "reason": "SAL_PERM",
+   "value": 6.1
+  },
+  {
+   "geo": "PRT",
+   "time": "2025",
+   "reason": "SAL_TEMP",
+   "value": 10.7
+  },
+  {
+   "geo": "PRT",
+   "time": "2025",
+   "reason": "Y18-24",
+   "value": 5.9
+  },
+  {
+   "geo": "ROU",
+   "time": "2025",
+   "reason": "EMP",
+   "value": 10.8
+  },
+  {
+   "geo": "ROU",
+   "time": "2025",
+   "reason": "FT",
+   "value": 8.5
+  },
+  {
+   "geo": "ROU",
+   "time": "2025",
+   "reason": "NSAL",
+   "value": 48.4
+  },
+  {
+   "geo": "ROU",
+   "time": "2025",
+   "reason": "PT",
+   "value": 57.3
+  },
+  {
+   "geo": "ROU",
+   "time": "2025",
+   "reason": "SAL",
+   "value": 4.3
+  },
+  {
+   "geo": "ROU",
+   "time": "2025",
+   "reason": "SAL_PERM",
+   "value": 4.1
+  },
+  {
+   "geo": "ROU",
+   "time": "2025",
+   "reason": "SAL_TEMP",
+   "value": 6.9
+  },
+  {
+   "geo": "ROU",
+   "time": "2025",
+   "reason": "Y18-24",
+   "value": 13.6
+  },
+  {
+   "geo": "SVK",
+   "time": "2025",
+   "reason": "EMP",
+   "value": 6.5,
+   "flag": "b"
+  },
+  {
+   "geo": "SVK",
+   "time": "2025",
+   "reason": "FT",
+   "value": 6.3,
+   "flag": "b"
+  },
+  {
+   "geo": "SVK",
+   "time": "2025",
+   "reason": "NSAL",
+   "value": 15.4,
+   "flag": "b"
+  },
+  {
+   "geo": "SVK",
+   "time": "2025",
+   "reason": "PT",
+   "value": 11.6,
+   "flag": "b"
+  },
+  {
+   "geo": "SVK",
+   "time": "2025",
+   "reason": "SAL",
+   "value": 3.6,
+   "flag": "b"
+  },
+  {
+   "geo": "SVK",
+   "time": "2025",
+   "reason": "SAL_PERM",
+   "value": 3.2,
+   "flag": "b"
+  },
+  {
+   "geo": "SVK",
+   "time": "2025",
+   "reason": "SAL_TEMP",
+   "value": 7.5,
+   "flag": "b"
+  },
+  {
+   "geo": "SVK",
+   "time": "2025",
+   "reason": "Y18-24",
+   "value": 6.1,
+   "flag": "b"
+  },
+  {
+   "geo": "SVN",
+   "time": "2025",
+   "reason": "EMP",
+   "value": 5.6
+  },
+  {
+   "geo": "SVN",
+   "time": "2025",
+   "reason": "FT",
+   "value": 5.1
+  },
+  {
+   "geo": "SVN",
+   "time": "2025",
+   "reason": "NSAL",
+   "value": 23.4
+  },
+  {
+   "geo": "SVN",
+   "time": "2025",
+   "reason": "PT",
+   "value": 9.7
+  },
+  {
+   "geo": "SVN",
+   "time": "2025",
+   "reason": "SAL",
+   "value": 3.1
+  },
+  {
+   "geo": "SVN",
+   "time": "2025",
+   "reason": "SAL_PERM",
+   "value": 2.5
+  },
+  {
+   "geo": "SVN",
+   "time": "2025",
+   "reason": "SAL_TEMP",
+   "value": 6.6
+  },
+  {
+   "geo": "SVN",
+   "time": "2025",
+   "reason": "Y18-24",
+   "value": 2.4
+  },
+  {
+   "geo": "SWE",
+   "time": "2025",
+   "reason": "EMP",
+   "value": 7.1
+  },
+  {
+   "geo": "SWE",
+   "time": "2025",
+   "reason": "FT",
+   "value": 5.5
+  },
+  {
+   "geo": "SWE",
+   "time": "2025",
+   "reason": "NSAL",
+   "value": 13.5
+  },
+  {
+   "geo": "SWE",
+   "time": "2025",
+   "reason": "PT",
+   "value": 13.3
+  },
+  {
+   "geo": "SWE",
+   "time": "2025",
+   "reason": "SAL",
+   "value": 6.5
+  },
+  {
+   "geo": "SWE",
+   "time": "2025",
+   "reason": "SAL_PERM",
+   "value": 5.3
+  },
+  {
+   "geo": "SWE",
+   "time": "2025",
+   "reason": "SAL_TEMP",
+   "value": 18.0
+  },
+  {
+   "geo": "SWE",
+   "time": "2025",
+   "reason": "Y18-24",
+   "value": 12.3
+  }
+ ]
+}
