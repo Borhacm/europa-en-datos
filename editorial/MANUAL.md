@@ -133,7 +133,7 @@ Mira los ejemplos: `web/src/content/notes/n01.ts` y `web/src/content/charts/n01.
 - **Artículo:** `web/src/content/themes/<tema_id>.ts` con `code` (el del calendario), `slug`, `title`, `status: "published"`, `published` (hoy), `dek`, `lenses` (entradilla y cuerpo de cada mirada, con gráficos `G1`, `G2`, `E1`...) y `sources` (normas y estudios citados en el texto). Si el calendario indica `relacionada`, añade `notes: ["<id de la nota>"]` y menciona la nota en el texto. La ficha de política, el párrafo de "Lo que no dicen estos datos" y los enlaces a otras piezas siguen el paso 2b.
 - **Fila de portada (solo artículos):** cada tema nuevo necesita su entrada en `HOME_CARDS` (`web/src/lib/home.ts`): grupo, gráfico de la UE frente a EE. UU. y China, decimales y texto en los dos idiomas. Si falta, el build falla y dice cuál. Si un bloque no tiene dato comparable, decláralo en `missing`; no lo sustituyas por otra medida.
 - **Apertura de portada:** la abre sola la última pieza publicada; si salen dos el mismo día, el artículo. En una nota se leen su título y el del primer gráfico; en un artículo, el título del gráfico de su fila hace de titular. Tienen que entenderse sin haber leído la pieza. Para fijar otra, `PINNED` en `web/src/lib/home.ts`; solo si Borja lo pide.
-- Lo demás es automático: «Lo último» de la portada, los índices, la metodología, el RSS y el mapa del sitio.
+- Lo demás es automático: «Lo último» de la portada, los índices, la metodología, el RSS, el mapa del sitio y el buscador.
 - **Las notas de los gráficos no repiten el texto:** explican qué mide la serie, qué falta y qué no es comparable. Cada gráfico lleva al menos una nota.
 
 ### Estilo

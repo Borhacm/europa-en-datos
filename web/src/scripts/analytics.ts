@@ -9,6 +9,8 @@
 //   source_click      sigue el enlace a una fuente (chart_id, link_domain)
 //   focus_region      elige un país para destacar (region)
 //   home_click        clic en un enlace de la portada (location: bloque, link_path)
+//   search            búsqueda terminada (search_term, results_count); search_no_results si no hay nada
+//   search_click      abre un resultado (search_term, link_path, position)
 //   menu_open         abre el menú en pantallas estrechas
 // Del DS, sin configurar nada: web_vital, js_error, outbound_click, page_not_found (página 404).
 import {

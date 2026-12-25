@@ -8,6 +8,8 @@ export const ui = {
       "La Unión Europea frente a Estados Unidos y China, y las diferencias entre sus 27 países, contadas con datos abiertos oficiales.",
     navLabel: "Principal",
     menu: "Menú",
+    search: "Buscar",
+    searchLabel: "Buscar en la web",
     sibling: "Proyecto hermano",
     siblingName: "España en datos",
     siblingUrl: "https://espanaendatos.bocal.online/",
@@ -43,6 +45,8 @@ export const ui = {
       "The European Union against the United States and China, and the differences between its 27 countries, told with official open data.",
     navLabel: "Main",
     menu: "Menu",
+    search: "Search",
+    searchLabel: "Search the site",
     sibling: "Sister project",
     siblingName: "Spain in data",
     siblingUrl: "https://espanaendatos.bocal.online/en/",
@@ -85,6 +89,7 @@ export const paths = {
 } as const;
 
 export const feedPath: Bi = { es: "/es/rss.xml", en: "/en/rss.xml" };
+export const searchPath: Bi = { es: "/es/buscar/", en: "/en/search/" };
 
 export type Section = "home" | "themes" | "notes" | "lenses" | "method";
 

@@ -4,7 +4,7 @@ import "@bocalma/ds/dataviz.css";
 import "../styles/global.css";
 import Mark from "../components/Mark.astro";
 import Consent from "../components/Consent.astro";
-import { ui, paths, feedPath, type Lang, type Bi, type Section } from "../lib/i18n";
+import { ui, paths, feedPath, searchPath, type Lang, type Bi, type Section } from "../lib/i18n";
 
 interface Props {
   lang: Lang;
@@ -17,9 +17,11 @@ interface Props {
   image?: string;
   /** Datos estructurados de la página (schema.org, ver lib/seo.ts) */
   jsonLd?: object;
+  /** Página que no debe salir en los buscadores (la de búsqueda) */
+  noindex?: boolean;
 }
 
-const { lang, path, section, title, description, image = "default", jsonLd } = Astro.props;
+const { lang, path, section, title, description, image = "default", jsonLd, noindex } = Astro.props;
 const t = ui[lang];
 const other: Lang = lang === "es" ? "en" : "es";
 const NAV = [["themes", t.navThemes], ["notes", t.navNotes], ["lenses", t.navLenses], ["method", t.navMethod]] as const;
@@ -37,6 +39,7 @@ const ogImage = new URL(`/og/${lang}/${image}.png`, site);
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{fullTitle}</title>
     <meta name="description" content={desc} />
+    {noindex && <meta name="robots" content="noindex" />}
     <link rel="canonical" href={canonical} />
     <link rel="alternate" hreflang={lang} href={canonical} />
     <link rel="alternate" hreflang={other} href={new URL(path[other], site)} />
@@ -70,6 +73,10 @@ const ogImage = new URL(`/og/${lang}/${image}.png`, site);
         <a class="brand" href={paths.home[lang]}>
           <Mark size={30} class="brand-mark" />
           <span>{t.siteName}</span>
+        </a>
+        <a class="search-link" href={searchPath[lang]} aria-current={path[lang] === searchPath[lang] ? "page" : undefined}>
+          <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" /><path d="M15.5 15.5 21 21" /></svg>
+          <span>{t.search}</span>
         </a>
         <button type="button" class="menu-btn" aria-expanded="false" aria-controls="site-nav" data-menu>{t.menu}</button>
         <nav id="site-nav" aria-label={t.navLabel}>
@@ -170,6 +177,13 @@ const ogImage = new URL(`/og/${lang}/${image}.png`, site);
 
   /* En pantallas estrechas no caben todas las secciones en una línea: van en un menú. Sin JavaScript se ven siempre. */
   .menu-btn { display: none; }
+  .bar > .brand { margin-right: auto; }
+  .search-link { display: inline-flex; align-items: center; justify-content: center; gap: 0.4rem; min-width: 44px; min-height: 44px; font-family: var(--font-semi); font-weight: 500; font-size: 1rem; color: var(--ink-2); text-decoration: none; }
+  .search-link:hover, .search-link[aria-current] { color: var(--ink); }
+  .search-link svg { fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; }
+  @media (min-width: 1121px) { .search-link { margin-right: 0.6rem; } }
+  /* Donde no cabe, solo la lupa: el nombre sigue ahí para los lectores de pantalla */
+  @media (max-width: 1120px) { .search-link span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; } }
   @media (max-width: 680px) {
     .bar { flex-wrap: wrap; row-gap: 0; }
     .brand { min-height: 3.75rem; }
@@ -180,6 +194,7 @@ const ogImage = new URL(`/og/${lang}/${image}.png`, site);
     nav a { display: flex; align-items: center; justify-self: start; min-height: 44px; font-size: 1.05rem; }
     :global(.js) nav:not([data-open]) { display: none; }
   }
+  @media (max-width: 375px) { .bar { column-gap: 0.25rem; } .site-header .brand { font-size: 1.35rem; gap: 0.35rem; } :global(.js) .menu-btn { padding-inline: 0.65rem; } }
 
   .site-footer {
     margin-top: 6rem;
