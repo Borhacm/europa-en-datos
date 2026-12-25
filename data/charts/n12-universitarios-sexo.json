@@ -3,8 +3,8 @@
  "lens": "dentro",
  "theme": "educacion",
  "title": {
-  "es": "En la UE, el 50,5 % de las mujeres de 25 a 34 años tiene estudios superiores, frente al 39,3 % de los hombres; ellas van por delante en los 27 países",
-  "en": "In the EU, 50.5% of women aged 25 to 34 have tertiary education, against 39.3% of men; women lead in all 27 countries"
+  "es": "Las mujeres jóvenes tienen más estudios superiores que los hombres en los 27 países: 50,5 % y 39,3 % en la UE",
+  "en": "Young women are more likely than men to have tertiary education in all 27 countries: 50.5% v 39.3% in the EU"
  },
  "subtitle": {
   "es": "Personas de 25 a 34 años con estudios superiores, por sexo, en % de la población de esa edad y sexo, 2025",
@@ -22,15 +22,15 @@
  },
  "notes": {
   "es": [
-   "Encuesta de Población Activa de la UE. Estudios superiores: niveles 5 a 8 de la clasificación ISCED 2011 (ciclos cortos de educación superior, como la FP de grado superior en España, grado, máster y doctorado).",
+   "Personas de 25 a 34 años con estudios superiores terminados, según la Encuesta de Población Activa de la UE. Estudios superiores: niveles 5 a 8 de la clasificación ISCED 2011 (ciclos cortos de educación superior, como la FP de grado superior en España, grado, máster y doctorado).",
    "El objetivo europeo del 47 % es para hombres y mujeres juntos; no hay objetivo por sexo."
   ],
   "en": [
-   "EU Labour Force Survey. Tertiary education: ISCED 2011 levels 5 to 8 (short-cycle tertiary, such as higher vocational training in Spain, bachelor's, master's and doctorate).",
+   "People aged 25 to 34 who have completed tertiary education, from the EU Labour Force Survey. Tertiary education: ISCED 2011 levels 5 to 8 (short-cycle tertiary, such as higher vocational training in Spain, bachelor's, master's and doctorate).",
    "The EU's 47% target is for men and women together; there is no target by sex."
   ]
  },
- "retrieved": "2026-11-10",
+ "retrieved": "2026-12-25",
  "geos": {
   "AUT": {
    "es": "Austria",
@@ -397,7 +397,7 @@
   {
    "geo": "IRL",
    "time": "2025",
-   "value": 70.2,
+   "value": 70.3,
    "sex": "F"
   },
   {
@@ -457,13 +457,13 @@
   {
    "geo": "MLT",
    "time": "2025",
-   "value": 56.2,
+   "value": 57.8,
    "sex": "F"
   },
   {
    "geo": "MLT",
    "time": "2025",
-   "value": 41.5,
+   "value": 43.2,
    "sex": "M"
   },
   {

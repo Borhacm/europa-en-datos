@@ -1,0 +1,564 @@
+{
+ "id": "n14-infantil-cambio",
+ "lens": "dentro",
+ "theme": "educacion",
+ "title": {
+  "es": "La asistencia a educación infantil antes de los 3 años ha subido en 20 de los 27 países desde 2017-2021",
+  "en": "Attendance at early childhood education before age 3 has risen in 20 of the 27 countries since 2017-2021"
+ },
+ "subtitle": {
+  "es": "Menores de 3 años en educación y cuidados formales de la primera infancia, en % de los niños de esa edad: media de 2017-2021 y 2025",
+  "en": "Children under 3 in formal early childhood education and care, as % of all children that age: 2017-2021 average and 2025"
+ },
+ "unit": {
+  "es": "% de los menores de 3 años",
+  "en": "% of children under 3"
+ },
+ "source": {
+  "name": "Eurostat",
+  "dataset": "ilc_caindformal",
+  "url": "https://ec.europa.eu/eurostat/databrowser/view/ilc_caindformal/default/table",
+  "license": "CC BY 4.0"
+ },
+ "notes": {
+  "es": [
+   "Niños menores de 3 años que van a educación y cuidados formales de la primera infancia (escuelas infantiles, guarderías y cuidado profesional organizado), en % de todos los niños de esa edad, según la encuesta de condiciones de vida (EU-SILC). La encuesta pregunta por las horas en una semana normal y no tiene en cuenta el cuidado de abuelos, familiares o canguros.",
+   "La asistencia total es la suma de «de 1 a 29 horas» y «30 horas o más», calculada aquí con los valores publicados por Eurostat, redondeados a una décima.",
+   "Mide asistencia: no dice nada de la calidad de los centros, de su precio ni de cuántas plazas hay. Cuánto tiempo pagan los permisos parentales en cada país influye mucho en a qué edad empiezan los niños.",
+   "La media de 2017-2021 es la referencia que usa la Recomendación del Consejo de 2022 para fijar el aumento que pide a cada país. Aquí se calcula como media simple de las cinco tasas anuales; en Italia, de cuatro, porque falta 2020. Puede diferir en alguna décima de la que publique la Comisión.",
+   "Entre 2017 y 2025 hay rupturas de serie (marca «b» de Eurostat) en Bélgica, Hungría e Irlanda (2019), Alemania, Francia, Irlanda y Luxemburgo (2020), Francia y Luxemburgo (2022), Dinamarca (2023) y Luxemburgo (2025): en esos países, parte del cambio puede deberse al método. Además, 2020 y 2021 fueron años de pandemia, con centros cerrados en parte del periodo.",
+   "Luxemburgo tiene ruptura de serie en 2025 (marca «b» de Eurostat) y el dato de Lituania de 2025 es provisional (marca «p»)."
+  ],
+  "en": [
+   "Children under 3 in formal early childhood education and care (nurseries, day-care centres and organised professional childminding), as % of all children of that age, from the EU survey on income and living conditions (EU-SILC). The survey asks about hours in a usual week and does not count care by grandparents, relatives or babysitters.",
+   "Total attendance is the sum of \"1 to 29 hours\" and \"30 hours or more\", calculated here from the values published by Eurostat, rounded to one decimal place.",
+   "It measures attendance: it says nothing about the quality of the centres, their price or how many places there are. How long parental leave is paid in each country strongly affects the age at which children start.",
+   "The 2017-2021 average is the baseline the 2022 Council Recommendation uses to set the increase it asks of each country. Here it is calculated as the simple average of the five annual rates; for Italy, of four, because 2020 is missing. It may differ by a tenth or so from any figure published by the Commission.",
+   "Between 2017 and 2025 there are breaks in series (Eurostat flag \"b\") in Belgium, Hungary and Ireland (2019), Germany, France, Ireland and Luxembourg (2020), France and Luxembourg (2022), Denmark (2023) and Luxembourg (2025): in those countries, part of the change may be due to the method. Also, 2020 and 2021 were pandemic years, with centres closed for part of the period.",
+   "Luxembourg has a break in series in 2025 (Eurostat flag \"b\") and the 2025 figure for Lithuania is provisional (flag \"p\")."
+  ]
+ },
+ "retrieved": "2026-12-22",
+ "geos": {
+  "AUT": {
+   "es": "Austria",
+   "en": "Austria",
+   "eu": true,
+   "aggregate": false
+  },
+  "BEL": {
+   "es": "Bélgica",
+   "en": "Belgium",
+   "eu": true,
+   "aggregate": false
+  },
+  "BGR": {
+   "es": "Bulgaria",
+   "en": "Bulgaria",
+   "eu": true,
+   "aggregate": false
+  },
+  "CYP": {
+   "es": "Chipre",
+   "en": "Cyprus",
+   "eu": true,
+   "aggregate": false
+  },
+  "CZE": {
+   "es": "Chequia",
+   "en": "Czechia",
+   "eu": true,
+   "aggregate": false
+  },
+  "DEU": {
+   "es": "Alemania",
+   "en": "Germany",
+   "eu": true,
+   "aggregate": false
+  },
+  "DNK": {
+   "es": "Dinamarca",
+   "en": "Denmark",
+   "eu": true,
+   "aggregate": false
+  },
+  "ESP": {
+   "es": "España",
+   "en": "Spain",
+   "eu": true,
+   "aggregate": false
+  },
+  "EST": {
+   "es": "Estonia",
+   "en": "Estonia",
+   "eu": true,
+   "aggregate": false
+  },
+  "EU27": {
+   "es": "Unión Europea",
+   "en": "European Union",
+   "eu": true,
+   "aggregate": true
+  },
+  "FIN": {
+   "es": "Finlandia",
+   "en": "Finland",
+   "eu": true,
+   "aggregate": false
+  },
+  "FRA": {
+   "es": "Francia",
+   "en": "France",
+   "eu": true,
+   "aggregate": false
+  },
+  "GRC": {
+   "es": "Grecia",
+   "en": "Greece",
+   "eu": true,
+   "aggregate": false
+  },
+  "HRV": {
+   "es": "Croacia",
+   "en": "Croatia",
+   "eu": true,
+   "aggregate": false
+  },
+  "HUN": {
+   "es": "Hungría",
+   "en": "Hungary",
+   "eu": true,
+   "aggregate": false
+  },
+  "IRL": {
+   "es": "Irlanda",
+   "en": "Ireland",
+   "eu": true,
+   "aggregate": false
+  },
+  "ITA": {
+   "es": "Italia",
+   "en": "Italy",
+   "eu": true,
+   "aggregate": false
+  },
+  "LTU": {
+   "es": "Lituania",
+   "en": "Lithuania",
+   "eu": true,
+   "aggregate": false
+  },
+  "LUX": {
+   "es": "Luxemburgo",
+   "en": "Luxembourg",
+   "eu": true,
+   "aggregate": false
+  },
+  "LVA": {
+   "es": "Letonia",
+   "en": "Latvia",
+   "eu": true,
+   "aggregate": false
+  },
+  "MLT": {
+   "es": "Malta",
+   "en": "Malta",
+   "eu": true,
+   "aggregate": false
+  },
+  "NLD": {
+   "es": "Países Bajos",
+   "en": "Netherlands",
+   "eu": true,
+   "aggregate": false
+  },
+  "POL": {
+   "es": "Polonia",
+   "en": "Poland",
+   "eu": true,
+   "aggregate": false
+  },
+  "PRT": {
+   "es": "Portugal",
+   "en": "Portugal",
+   "eu": true,
+   "aggregate": false
+  },
+  "ROU": {
+   "es": "Rumanía",
+   "en": "Romania",
+   "eu": true,
+   "aggregate": false
+  },
+  "SVK": {
+   "es": "Eslovaquia",
+   "en": "Slovakia",
+   "eu": true,
+   "aggregate": false
+  },
+  "SVN": {
+   "es": "Eslovenia",
+   "en": "Slovenia",
+   "eu": true,
+   "aggregate": false
+  },
+  "SWE": {
+   "es": "Suecia",
+   "en": "Sweden",
+   "eu": true,
+   "aggregate": false
+  }
+ },
+ "dimensions": {
+  "period": {
+   "base": {
+    "es": "Media 2017-2021",
+    "en": "2017-2021 average"
+   },
+   "last": {
+    "es": "2025",
+    "en": "2025"
+   }
+  }
+ },
+ "rows": [
+  {
+   "geo": "AUT",
+   "time": "2017-2021",
+   "period": "base",
+   "value": 22.1
+  },
+  {
+   "geo": "AUT",
+   "time": "2025",
+   "period": "last",
+   "value": 30.9
+  },
+  {
+   "geo": "BEL",
+   "time": "2017-2021",
+   "period": "base",
+   "value": 53.6
+  },
+  {
+   "geo": "BEL",
+   "time": "2025",
+   "period": "last",
+   "value": 48.0
+  },
+  {
+   "geo": "BGR",
+   "time": "2017-2021",
+   "period": "base",
+   "value": 15.8
+  },
+  {
+   "geo": "BGR",
+   "time": "2025",
+   "period": "last",
+   "value": 22.1
+  },
+  {
+   "geo": "HRV",
+   "time": "2017-2021",
+   "period": "base",
+   "value": 20.6
+  },
+  {
+   "geo": "HRV",
+   "time": "2025",
+   "period": "last",
+   "value": 32.5
+  },
+  {
+   "geo": "CYP",
+   "time": "2017-2021",
+   "period": "base",
+   "value": 26.8
+  },
+  {
+   "geo": "CYP",
+   "time": "2025",
+   "period": "last",
+   "value": 42.4
+  },
+  {
+   "geo": "CZE",
+   "time": "2017-2021",
+   "period": "base",
+   "value": 6.3
+  },
+  {
+   "geo": "CZE",
+   "time": "2025",
+   "period": "last",
+   "value": 7.9
+  },
+  {
+   "geo": "DNK",
+   "time": "2017-2021",
+   "period": "base",
+   "value": 67.5
+  },
+  {
+   "geo": "DNK",
+   "time": "2025",
+   "period": "last",
+   "value": 67.2
+  },
+  {
+   "geo": "EST",
+   "time": "2017-2021",
+   "period": "base",
+   "value": 27.9
+  },
+  {
+   "geo": "EST",
+   "time": "2025",
+   "period": "last",
+   "value": 34.8
+  },
+  {
+   "geo": "FIN",
+   "time": "2017-2021",
+   "period": "base",
+   "value": 35.2
+  },
+  {
+   "geo": "FIN",
+   "time": "2025",
+   "period": "last",
+   "value": 43.2
+  },
+  {
+   "geo": "FRA",
+   "time": "2017-2021",
+   "period": "base",
+   "value": 53.1
+  },
+  {
+   "geo": "FRA",
+   "time": "2025",
+   "period": "last",
+   "value": 59.7
+  },
+  {
+   "geo": "DEU",
+   "time": "2017-2021",
+   "period": "base",
+   "value": 27.8
+  },
+  {
+   "geo": "DEU",
+   "time": "2025",
+   "period": "last",
+   "value": 26.2
+  },
+  {
+   "geo": "GRC",
+   "time": "2017-2021",
+   "period": "base",
+   "value": 29.5
+  },
+  {
+   "geo": "GRC",
+   "time": "2025",
+   "period": "last",
+   "value": 23.7
+  },
+  {
+   "geo": "HUN",
+   "time": "2017-2021",
+   "period": "base",
+   "value": 14.6
+  },
+  {
+   "geo": "HUN",
+   "time": "2025",
+   "period": "last",
+   "value": 21.1
+  },
+  {
+   "geo": "IRL",
+   "time": "2017-2021",
+   "period": "base",
+   "value": 23.8
+  },
+  {
+   "geo": "IRL",
+   "time": "2025",
+   "period": "last",
+   "value": 27.0
+  },
+  {
+   "geo": "ITA",
+   "time": "2017-2021",
+   "period": "base",
+   "value": 28.5
+  },
+  {
+   "geo": "ITA",
+   "time": "2025",
+   "period": "last",
+   "value": 35.5
+  },
+  {
+   "geo": "LVA",
+   "time": "2017-2021",
+   "period": "base",
+   "value": 26.0
+  },
+  {
+   "geo": "LVA",
+   "time": "2025",
+   "period": "last",
+   "value": 45.1
+  },
+  {
+   "geo": "LTU",
+   "time": "2017-2021",
+   "period": "base",
+   "value": 21.1
+  },
+  {
+   "geo": "LTU",
+   "time": "2025",
+   "period": "last",
+   "value": 43.8,
+   "flag": "p"
+  },
+  {
+   "geo": "LUX",
+   "time": "2017-2021",
+   "period": "base",
+   "value": 61.3
+  },
+  {
+   "geo": "LUX",
+   "time": "2025",
+   "period": "last",
+   "value": 56.4,
+   "flag": "b"
+  },
+  {
+   "geo": "MLT",
+   "time": "2017-2021",
+   "period": "base",
+   "value": 32.1
+  },
+  {
+   "geo": "MLT",
+   "time": "2025",
+   "period": "last",
+   "value": 55.9
+  },
+  {
+   "geo": "NLD",
+   "time": "2017-2021",
+   "period": "base",
+   "value": 65.0
+  },
+  {
+   "geo": "NLD",
+   "time": "2025",
+   "period": "last",
+   "value": 66.5
+  },
+  {
+   "geo": "POL",
+   "time": "2017-2021",
+   "period": "base",
+   "value": 12.2
+  },
+  {
+   "geo": "POL",
+   "time": "2025",
+   "period": "last",
+   "value": 21.0
+  },
+  {
+   "geo": "PRT",
+   "time": "2017-2021",
+   "period": "base",
+   "value": 44.9
+  },
+  {
+   "geo": "PRT",
+   "time": "2025",
+   "period": "last",
+   "value": 57.9
+  },
+  {
+   "geo": "ROU",
+   "time": "2017-2021",
+   "period": "base",
+   "value": 11.9
+  },
+  {
+   "geo": "ROU",
+   "time": "2025",
+   "period": "last",
+   "value": 11.1
+  },
+  {
+   "geo": "SVK",
+   "time": "2017-2021",
+   "period": "base",
+   "value": 2.9
+  },
+  {
+   "geo": "SVK",
+   "time": "2025",
+   "period": "last",
+   "value": 1.8
+  },
+  {
+   "geo": "SVN",
+   "time": "2017-2021",
+   "period": "base",
+   "value": 46.0
+  },
+  {
+   "geo": "SVN",
+   "time": "2025",
+   "period": "last",
+   "value": 60.3
+  },
+  {
+   "geo": "ESP",
+   "time": "2017-2021",
+   "period": "base",
+   "value": 50.9
+  },
+  {
+   "geo": "ESP",
+   "time": "2025",
+   "period": "last",
+   "value": 56.8
+  },
+  {
+   "geo": "SWE",
+   "time": "2017-2021",
+   "period": "base",
+   "value": 53.0
+  },
+  {
+   "geo": "SWE",
+   "time": "2025",
+   "period": "last",
+   "value": 59.6
+  },
+  {
+   "geo": "EU27",
+   "time": "2017-2021",
+   "period": "base",
+   "value": 34.9
+  },
+  {
+   "geo": "EU27",
+   "time": "2025",
+   "period": "last",
+   "value": 40.5
+  }
+ ]
+}

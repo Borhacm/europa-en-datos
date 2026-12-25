@@ -74,11 +74,28 @@ const theme: Theme = {
         en: "In Germany, 7.1% of young people in the labour force are unemployed; in Romania and Spain, one in four. And the age at which they leave home has barely changed in ten years.",
       },
       body: [
+        // Predicción del lector: estima el dato de su país antes de ver el gráfico; el párrafo con las cifras va después
+        {
+          fig: "emd1-paro-juvenil-paises",
+          code: "D1",
+          guess: {
+            question: {
+              es: "¿Qué tasa de paro crees que tienen los jóvenes de 15 a 24 años de tu país?",
+              en: "What unemployment rate do you think young people aged 15 to 24 have in your country?",
+            },
+            max: 40,
+            step: 0.5,
+            tolerance: 2,
+            answer: {
+              es: "En {geo}, en 2025, era del {value} %[ (en la UE, del {ref} %)].",
+              en: "In {geo}, in 2025, it was {value}%[ (EU: {ref}%)].",
+            },
+          },
+        },
         p(
           "En 2025, la tasa de paro de los jóvenes de 15 a 24 años fue del 15,2 % en la UE, según Eurostat. En Rumanía llegó al 26,1 % y en España, al 24,9 %; en Alemania se quedó en el 7,1 % y en los Países Bajos, en el 8,8 %. La tasa solo cuenta a los jóvenes que trabajan o buscan empleo, así que no siempre mide lo mismo: sube donde muchos estudiantes buscan trabajo a la vez, y baja donde los aprendices, que cuentan como ocupados, son muchos.",
           "In 2025, the unemployment rate for young people aged 15 to 24 was 15.2% in the EU, according to Eurostat. In Romania it reached 26.1% and in Spain 24.9%; in Germany it stood at 7.1% and in the Netherlands at 8.8%. The rate only counts young people who work or look for work, so it does not always measure the same thing: it rises where many students look for work at the same time, and falls where apprentices, who count as employed, are numerous.",
         ),
-        { fig: "emd1-paro-juvenil-paises", code: "D1" },
         p(
           "Una medida que no depende de quién busca empleo es la de los jóvenes que ni estudian ni trabajan. En 2025 eran el 11 % de los europeos de 15 a 29 años, frente al 15,2 % en 2015. En España han bajado del 19,4 % al 11,5 %. El máximo está en Rumanía (19,2 %) y el mínimo, en los Países Bajos (5,3 %).",
           "A measure that does not depend on who is looking for work is the share of young people neither in employment nor in education or training. In 2025 they were 11% of Europeans aged 15 to 29, against 15.2% in 2015. In Spain the share has fallen from 19.4% to 11.5%. The highest is in Romania (19.2%) and the lowest in the Netherlands (5.3%).",

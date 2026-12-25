@@ -33,7 +33,9 @@ const copy = {
 const PER_ROW = 32;
 let order = 0;
 ---
-<figure class="units wrap" aria-label={copy.label} role="img">
+<figure class="units wrap">
+  <!-- Las filas de puntos son decorativas (aria-hidden); el dato va en este texto y en el pie -->
+  <p class="visually-hidden">{copy.label}</p>
   {blocs.map((b) => (
     <div class={`unit-row${b.geo === "EU27" ? " eu" : ""}`} aria-hidden="true">
       <div class="unit-label">

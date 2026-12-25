@@ -1,7 +1,11 @@
+import type { StoryView } from "../../lib/content-types";
 import type { ChartConfig } from "../../lib/charts-config";
 import { EXTRA_DIMENSIONS } from "../../lib/charts-config";
+import { cssVar, type Lang } from "@bocalma/ds/dataviz";
 
-export type Lang = "es" | "en";
+// Primitivas comunes (SVG, números, tooltip, leyenda, ticks): en @bocalma/ds/dataviz. Aquí, lo propio de Europa en datos.
+export { svg, cssVar, nf, tooltip, tipRow, legend, niceTicks, type Lang } from "@bocalma/ds/dataviz";
+
 export type Row = Record<string, any> & { value: number };
 export type Bi = { es: string; en: string };
 
@@ -24,23 +28,10 @@ export interface RenderContext {
   plot: HTMLElement;
   legend: HTMLElement;
   width: number;
-}
-
-const SVG_NS = "http://www.w3.org/2000/svg";
-
-export function svg<K extends keyof SVGElementTagNameMap>(
-  tag: K,
-  attrs: Record<string, string | number | undefined> = {},
-  parent?: Element,
-): SVGElementTagNameMap[K] {
-  const el = document.createElementNS(SVG_NS, tag);
-  for (const [k, v] of Object.entries(attrs)) if (v !== undefined) el.setAttribute(k, String(v));
-  parent?.appendChild(el);
-  return el;
-}
-
-export function cssVar(name: string): string {
-  return getComputedStyle(document.documentElement).getPropertyValue(name).trim();
+  /** Estado pedido por el paso activo de una historia guiada (solo gráficos de líneas) */
+  view?: StoryView;
+  /** Estimación del lector (predicción antes del dato): país y valor */
+  guess?: { geo: string; value: number };
 }
 
 const BLOC_VAR: Record<string, string> = { USA: "--usa", CHN: "--chn", EU27: "--eu", GBR: "--context-strong" };
@@ -53,11 +44,6 @@ export function colorFor(geo: string, focus: string | null): string {
 
 export function isHighlighted(geo: string, focus: string | null): boolean {
   return geo === "EU27" || geo === focus || geo in BLOC_VAR;
-}
-
-export function nf(lang: Lang, digits = 1) {
-  const f = new Intl.NumberFormat(lang === "es" ? "es-ES" : "en-GB", { maximumFractionDigits: digits });
-  return (v: number) => f.format(v);
 }
 
 export function geoName(chart: Chart, geo: string, lang: Lang): string {
@@ -88,57 +74,4 @@ export function slice(ctx: RenderContext, skip: string[] = []): Row[] {
     if (typeof value === "number") out.push({ ...r, value });
   }
   return out;
-}
-
-// ---------- Tooltip ----------
-
-export function tooltip(plot: HTMLElement) {
-  let tip = plot.querySelector<HTMLDivElement>(".tip");
-  if (!tip) {
-    tip = document.createElement("div");
-    tip.className = "tip";
-    tip.setAttribute("role", "status");
-    plot.appendChild(tip);
-  }
-  const el = tip;
-  return {
-    show(x: number, y: number, html: string) {
-      el.innerHTML = html;
-      el.style.display = "block";
-      const w = el.offsetWidth;
-      let left = x + 14;
-      if (left + w > plot.clientWidth) left = x - w - 14;
-      el.style.left = `${Math.max(left, 0)}px`;
-      el.style.top = `${Math.max(y - el.offsetHeight - 10, 0)}px`;
-    },
-    hide() { el.style.display = "none"; },
-  };
-}
-
-export function tipRow(color: string, label: string, value: string, strong = false): string {
-  return `<div class="tip-row${strong ? " strong" : ""}"><span class="key" style="background:${color}"></span><span>${label}</span><span class="v">${value}</span></div>`;
-}
-
-// ---------- Leyenda ----------
-
-export function legend(el: HTMLElement, items: { color: string; label: string; kind?: "line" | "dot" | "swatch" }[]) {
-  el.innerHTML = "";
-  for (const it of items) {
-    const span = document.createElement("span");
-    span.className = `lg lg-${it.kind ?? "line"}`;
-    span.innerHTML = `<span class="key" style="background:${it.color}"></span>${it.label}`;
-    el.appendChild(span);
-  }
-}
-
-// ---------- Ejes ----------
-
-export function niceTicks(max: number, min = 0, count = 5): number[] {
-  const span = max - min;
-  const step0 = span / count;
-  const mag = 10 ** Math.floor(Math.log10(step0));
-  const step = [1, 2, 2.5, 5, 10].map((m) => m * mag).find((s) => span / s <= count) ?? step0;
-  const ticks: number[] = [];
-  for (let v = Math.floor(min / step) * step; v < max + step - 1e-9; v += step) ticks.push(+v.toFixed(10));
-  return ticks;
 }

@@ -15,10 +15,10 @@ SEX = {
 }
 
 COMMON_NOTES = {
-    "es": ["Encuesta de Población Activa de la UE. Estudios superiores: niveles 5 a 8 de la clasificación ISCED 2011 (ciclos cortos de educación superior, como la FP de grado superior en España, grado, máster y doctorado).",
+    "es": ["Personas de 25 a 34 años con estudios superiores terminados, según la Encuesta de Población Activa de la UE. Estudios superiores: niveles 5 a 8 de la clasificación ISCED 2011 (ciclos cortos de educación superior, como la FP de grado superior en España, grado, máster y doctorado).",
            "El objetivo es para la media de la UE, no para cada país: la resolución del Consejo de 2026 lo subió del 45 % al 47 % de las personas de 25 a 34 años para 2030. La educación es competencia de cada Estado.",
            "Cuenta dónde viven las personas, no dónde estudiaron: un país que recibe titulados de otros sube y uno que los pierde baja."],
-    "en": ["EU Labour Force Survey. Tertiary education: ISCED 2011 levels 5 to 8 (short-cycle tertiary, such as higher vocational training in Spain, bachelor's, master's and doctorate).",
+    "en": ["People aged 25 to 34 who have completed tertiary education, from the EU Labour Force Survey. Tertiary education: ISCED 2011 levels 5 to 8 (short-cycle tertiary, such as higher vocational training in Spain, bachelor's, master's and doctorate).",
            "The target applies to the EU average, not to each country: the Council's 2026 resolution raised it from 45% to 47% of 25 to 34-year-olds by 2030. Education is a national competence.",
            "It counts where people live, not where they studied: a country that attracts graduates from elsewhere rises and one that loses them falls."],
 }
@@ -37,8 +37,8 @@ def universitarios_paises():
     return chart(
         id="n12-universitarios-paises",
         lens="dentro", theme="educacion",
-        title={"es": f"{len(above)} de los 27 países superan ya el {TARGET} % de personas de 25 a 34 años con estudios superiores que la UE se ha fijado para 2030; Rumanía, con el 23 %, no llega a la mitad",
-               "en": f"{len(above)} of the 27 countries already exceed the {TARGET}% of 25 to 34-year-olds with tertiary education the EU has set for 2030; Romania, at 23%, is below half of it"},
+        title={"es": f"{len(above)} de los 27 países superan ya el objetivo de la UE para 2030: un {TARGET} % de jóvenes con estudios superiores",
+               "en": f"{len(above)} of the 27 countries already exceed the EU's 2030 target: {TARGET}% of young people with tertiary education"},
         subtitle={"es": f"Personas de 25 a 34 años con estudios superiores, en % de la población de esa edad, {YEAR}. UE: {str(v['EU27']).replace('.', ',')} %",
                   "en": f"People aged 25 to 34 with tertiary education, % of the population of that age, {YEAR}. EU: {v['EU27']:g}%"},
         unit={"es": "% de la población de 25 a 34 años", "en": "% of the population aged 25-34"},
@@ -64,8 +64,8 @@ def universitarios_sexo():
     return chart(
         id="n12-universitarios-sexo",
         lens="dentro", theme="educacion",
-        title={"es": f"En la UE, el {v[('EU27', 'F')]:g} % de las mujeres de 25 a 34 años tiene estudios superiores, frente al {v[('EU27', 'M')]:g} % de los hombres; ellas van por delante en los 27 países".replace(".", ","),
-               "en": f"In the EU, {v[('EU27', 'F')]:g}% of women aged 25 to 34 have tertiary education, against {v[('EU27', 'M')]:g}% of men; women lead in all 27 countries"},
+        title={"es": f"Las mujeres jóvenes tienen más estudios superiores que los hombres en los 27 países: {v[('EU27', 'F')]:g} % y {v[('EU27', 'M')]:g} % en la UE".replace(".", ","),
+               "en": f"Young women are more likely than men to have tertiary education in all 27 countries: {v[('EU27', 'F')]:g}% v {v[('EU27', 'M')]:g}% in the EU"},
         subtitle={"es": f"Personas de 25 a 34 años con estudios superiores, por sexo, en % de la población de esa edad y sexo, {YEAR}",
                   "en": f"People aged 25 to 34 with tertiary education, by sex, % of the population of that age and sex, {YEAR}"},
         unit={"es": "% de cada sexo", "en": "% of each sex"},

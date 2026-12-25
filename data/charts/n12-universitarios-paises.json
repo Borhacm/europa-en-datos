@@ -3,8 +3,8 @@
  "lens": "dentro",
  "theme": "educacion",
  "title": {
-  "es": "11 de los 27 países superan ya el 47 % de personas de 25 a 34 años con estudios superiores que la UE se ha fijado para 2030; Rumanía, con el 23 %, no llega a la mitad",
-  "en": "11 of the 27 countries already exceed the 47% of 25 to 34-year-olds with tertiary education the EU has set for 2030; Romania, at 23%, is below half of it"
+  "es": "11 de los 27 países superan ya el objetivo de la UE para 2030: un 47 % de jóvenes con estudios superiores",
+  "en": "11 of the 27 countries already exceed the EU's 2030 target: 47% of young people with tertiary education"
  },
  "subtitle": {
   "es": "Personas de 25 a 34 años con estudios superiores, en % de la población de esa edad, 2025. UE: 44,8 %",
@@ -22,19 +22,19 @@
  },
  "notes": {
   "es": [
-   "Encuesta de Población Activa de la UE. Estudios superiores: niveles 5 a 8 de la clasificación ISCED 2011 (ciclos cortos de educación superior, como la FP de grado superior en España, grado, máster y doctorado).",
+   "Personas de 25 a 34 años con estudios superiores terminados, según la Encuesta de Población Activa de la UE. Estudios superiores: niveles 5 a 8 de la clasificación ISCED 2011 (ciclos cortos de educación superior, como la FP de grado superior en España, grado, máster y doctorado).",
    "El objetivo es para la media de la UE, no para cada país: la resolución del Consejo de 2026 lo subió del 45 % al 47 % de las personas de 25 a 34 años para 2030. La educación es competencia de cada Estado.",
    "Cuenta dónde viven las personas, no dónde estudiaron: un país que recibe titulados de otros sube y uno que los pierde baja.",
    "Hay una ruptura de serie en 2021 en casi todos los países por el nuevo reglamento de la encuesta: por eso esta nota no compara con años anteriores."
   ],
   "en": [
-   "EU Labour Force Survey. Tertiary education: ISCED 2011 levels 5 to 8 (short-cycle tertiary, such as higher vocational training in Spain, bachelor's, master's and doctorate).",
+   "People aged 25 to 34 who have completed tertiary education, from the EU Labour Force Survey. Tertiary education: ISCED 2011 levels 5 to 8 (short-cycle tertiary, such as higher vocational training in Spain, bachelor's, master's and doctorate).",
    "The target applies to the EU average, not to each country: the Council's 2026 resolution raised it from 45% to 47% of 25 to 34-year-olds by 2030. Education is a national competence.",
    "It counts where people live, not where they studied: a country that attracts graduates from elsewhere rises and one that loses them falls.",
    "There is a break in series in 2021 in almost every country because of the survey's new regulation: that is why this note does not compare with earlier years."
   ]
  },
- "retrieved": "2026-11-10",
+ "retrieved": "2026-12-25",
  "geos": {
   "AUT": {
    "es": "Austria",
@@ -325,7 +325,7 @@
   {
    "geo": "MLT",
    "time": "2025",
-   "value": 47.7
+   "value": 49.5
   },
   {
    "geo": "NLD",

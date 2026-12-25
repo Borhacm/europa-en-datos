@@ -1,0 +1,462 @@
+{
+ "id": "agg1-empleo-agrario",
+ "lens": "gigantes",
+ "theme": "agricultura",
+ "title": {
+  "es": "En China, el 21,7 % de los ocupados trabaja en el campo; en la UE, el 3,2 %, y en EE. UU., el 1,5 %",
+  "en": "In China, 21.7% of workers are employed in farming; in the EU, 3.2%, and in the US, 1.5%"
+ },
+ "subtitle": {
+  "es": "Empleo en agricultura, silvicultura y pesca, en % del empleo total, 2000-2025. En 2000: China, 50 %; UE, 7,8 %",
+  "en": "Employment in agriculture, forestry and fishing, as % of total employment, 2000-2025. In 2000: China, 50%; EU, 7.8%"
+ },
+ "unit": {
+  "es": "% del empleo",
+  "en": "% of employment"
+ },
+ "source": {
+  "name": "Banco Mundial, Empleo en agricultura (% del empleo total), estimaciones modelizadas de la OIT",
+  "dataset": "SL.AGR.EMPL.ZS",
+  "url": "https://data.worldbank.org/indicator/SL.AGR.EMPL.ZS",
+  "license": "CC BY 4.0"
+ },
+ "notes": {
+  "es": [
+   "Personas ocupadas en agricultura, ganadería, silvicultura, caza y pesca, en % de todas las personas ocupadas. Son estimaciones modelizadas de la Organización Internacional del Trabajo (OIT) a partir de las encuestas de población activa de cada país.",
+   "El peso del sector en la economía es menor que en el empleo. Su valor añadido supone el 1,6 % del PIB en la UE (2025), el 0,9 % en EE. UU. (2024) y el 6,7 % en China (2025), según el Banco Mundial (NV.AGR.TOTL.ZS).",
+   "Las estimaciones de la OIT para los últimos años pueden revisarse cuando llegan las encuestas nacionales. Las definiciones de ocupado no son idénticas en todos los países."
+  ],
+  "en": [
+   "People employed in agriculture, livestock, forestry, hunting and fishing, as % of all employed people. These are modelled estimates by the International Labour Organization (ILO) based on each country's labour force surveys.",
+   "The sector weighs less in the economy than in employment. Its value added is 1.6% of GDP in the EU (2025), 0.9% in the US (2024) and 6.7% in China (2025), according to the World Bank (NV.AGR.TOTL.ZS).",
+   "ILO estimates for recent years may be revised when national surveys come in. The definition of employment is not identical in every country."
+  ]
+ },
+ "retrieved": "2026-12-18",
+ "geos": {
+  "CHN": {
+   "es": "China",
+   "en": "China",
+   "eu": false,
+   "aggregate": false
+  },
+  "EU27": {
+   "es": "Unión Europea",
+   "en": "European Union",
+   "eu": true,
+   "aggregate": true
+  },
+  "USA": {
+   "es": "Estados Unidos",
+   "en": "United States",
+   "eu": false,
+   "aggregate": false
+  }
+ },
+ "gdp_share": {
+  "EU27": {
+   "time": "2025",
+   "value": 1.6
+  },
+  "USA": {
+   "time": "2024",
+   "value": 0.9
+  },
+  "CHN": {
+   "time": "2025",
+   "value": 6.7
+  }
+ },
+ "rows": [
+  {
+   "geo": "CHN",
+   "time": "2000",
+   "value": 50.0
+  },
+  {
+   "geo": "CHN",
+   "time": "2001",
+   "value": 50.0
+  },
+  {
+   "geo": "CHN",
+   "time": "2002",
+   "value": 50.0
+  },
+  {
+   "geo": "CHN",
+   "time": "2003",
+   "value": 49.1
+  },
+  {
+   "geo": "CHN",
+   "time": "2004",
+   "value": 46.9
+  },
+  {
+   "geo": "CHN",
+   "time": "2005",
+   "value": 44.8
+  },
+  {
+   "geo": "CHN",
+   "time": "2006",
+   "value": 42.6
+  },
+  {
+   "geo": "CHN",
+   "time": "2007",
+   "value": 40.8
+  },
+  {
+   "geo": "CHN",
+   "time": "2008",
+   "value": 39.6
+  },
+  {
+   "geo": "CHN",
+   "time": "2009",
+   "value": 38.1
+  },
+  {
+   "geo": "CHN",
+   "time": "2010",
+   "value": 36.7
+  },
+  {
+   "geo": "CHN",
+   "time": "2011",
+   "value": 34.8
+  },
+  {
+   "geo": "CHN",
+   "time": "2012",
+   "value": 33.6
+  },
+  {
+   "geo": "CHN",
+   "time": "2013",
+   "value": 31.4
+  },
+  {
+   "geo": "CHN",
+   "time": "2014",
+   "value": 29.5
+  },
+  {
+   "geo": "CHN",
+   "time": "2015",
+   "value": 28.3
+  },
+  {
+   "geo": "CHN",
+   "time": "2016",
+   "value": 27.4
+  },
+  {
+   "geo": "CHN",
+   "time": "2017",
+   "value": 26.7
+  },
+  {
+   "geo": "CHN",
+   "time": "2018",
+   "value": 25.8
+  },
+  {
+   "geo": "CHN",
+   "time": "2019",
+   "value": 24.7
+  },
+  {
+   "geo": "CHN",
+   "time": "2020",
+   "value": 23.6
+  },
+  {
+   "geo": "CHN",
+   "time": "2021",
+   "value": 22.9
+  },
+  {
+   "geo": "CHN",
+   "time": "2022",
+   "value": 24.1
+  },
+  {
+   "geo": "CHN",
+   "time": "2023",
+   "value": 22.8
+  },
+  {
+   "geo": "CHN",
+   "time": "2024",
+   "value": 22.2
+  },
+  {
+   "geo": "CHN",
+   "time": "2025",
+   "value": 21.7
+  },
+  {
+   "geo": "EU27",
+   "time": "2000",
+   "value": 7.8
+  },
+  {
+   "geo": "EU27",
+   "time": "2001",
+   "value": 7.5
+  },
+  {
+   "geo": "EU27",
+   "time": "2002",
+   "value": 7.0
+  },
+  {
+   "geo": "EU27",
+   "time": "2003",
+   "value": 6.9
+  },
+  {
+   "geo": "EU27",
+   "time": "2004",
+   "value": 6.4
+  },
+  {
+   "geo": "EU27",
+   "time": "2005",
+   "value": 6.2
+  },
+  {
+   "geo": "EU27",
+   "time": "2006",
+   "value": 6.0
+  },
+  {
+   "geo": "EU27",
+   "time": "2007",
+   "value": 5.6
+  },
+  {
+   "geo": "EU27",
+   "time": "2008",
+   "value": 5.1
+  },
+  {
+   "geo": "EU27",
+   "time": "2009",
+   "value": 5.1
+  },
+  {
+   "geo": "EU27",
+   "time": "2010",
+   "value": 5.2
+  },
+  {
+   "geo": "EU27",
+   "time": "2011",
+   "value": 5.0
+  },
+  {
+   "geo": "EU27",
+   "time": "2012",
+   "value": 5.0
+  },
+  {
+   "geo": "EU27",
+   "time": "2013",
+   "value": 4.9
+  },
+  {
+   "geo": "EU27",
+   "time": "2014",
+   "value": 4.7
+  },
+  {
+   "geo": "EU27",
+   "time": "2015",
+   "value": 4.5
+  },
+  {
+   "geo": "EU27",
+   "time": "2016",
+   "value": 4.3
+  },
+  {
+   "geo": "EU27",
+   "time": "2017",
+   "value": 4.2
+  },
+  {
+   "geo": "EU27",
+   "time": "2018",
+   "value": 4.0
+  },
+  {
+   "geo": "EU27",
+   "time": "2019",
+   "value": 3.9
+  },
+  {
+   "geo": "EU27",
+   "time": "2020",
+   "value": 3.9
+  },
+  {
+   "geo": "EU27",
+   "time": "2021",
+   "value": 3.9
+  },
+  {
+   "geo": "EU27",
+   "time": "2022",
+   "value": 3.8
+  },
+  {
+   "geo": "EU27",
+   "time": "2023",
+   "value": 3.7
+  },
+  {
+   "geo": "EU27",
+   "time": "2024",
+   "value": 3.3
+  },
+  {
+   "geo": "EU27",
+   "time": "2025",
+   "value": 3.2
+  },
+  {
+   "geo": "USA",
+   "time": "2000",
+   "value": 2.4
+  },
+  {
+   "geo": "USA",
+   "time": "2001",
+   "value": 2.2
+  },
+  {
+   "geo": "USA",
+   "time": "2002",
+   "value": 2.1
+  },
+  {
+   "geo": "USA",
+   "time": "2003",
+   "value": 1.9
+  },
+  {
+   "geo": "USA",
+   "time": "2004",
+   "value": 1.9
+  },
+  {
+   "geo": "USA",
+   "time": "2005",
+   "value": 1.8
+  },
+  {
+   "geo": "USA",
+   "time": "2006",
+   "value": 1.8
+  },
+  {
+   "geo": "USA",
+   "time": "2007",
+   "value": 1.7
+  },
+  {
+   "geo": "USA",
+   "time": "2008",
+   "value": 1.7
+  },
+  {
+   "geo": "USA",
+   "time": "2009",
+   "value": 1.7
+  },
+  {
+   "geo": "USA",
+   "time": "2010",
+   "value": 1.9
+  },
+  {
+   "geo": "USA",
+   "time": "2011",
+   "value": 1.9
+  },
+  {
+   "geo": "USA",
+   "time": "2012",
+   "value": 1.8
+  },
+  {
+   "geo": "USA",
+   "time": "2013",
+   "value": 1.7
+  },
+  {
+   "geo": "USA",
+   "time": "2014",
+   "value": 1.8
+  },
+  {
+   "geo": "USA",
+   "time": "2015",
+   "value": 1.9
+  },
+  {
+   "geo": "USA",
+   "time": "2016",
+   "value": 1.9
+  },
+  {
+   "geo": "USA",
+   "time": "2017",
+   "value": 1.9
+  },
+  {
+   "geo": "USA",
+   "time": "2018",
+   "value": 1.8
+  },
+  {
+   "geo": "USA",
+   "time": "2019",
+   "value": 1.8
+  },
+  {
+   "geo": "USA",
+   "time": "2020",
+   "value": 1.7
+  },
+  {
+   "geo": "USA",
+   "time": "2021",
+   "value": 1.7
+  },
+  {
+   "geo": "USA",
+   "time": "2022",
+   "value": 1.6
+  },
+  {
+   "geo": "USA",
+   "time": "2023",
+   "value": 1.6
+  },
+  {
+   "geo": "USA",
+   "time": "2024",
+   "value": 1.6
+  },
+  {
+   "geo": "USA",
+   "time": "2025",
+   "value": 1.5
+  }
+ ]
+}

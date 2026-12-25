@@ -53,7 +53,8 @@ export function renderStack(ctx: RenderContext) {
         t.textContent = label;
       }
       const show = () => tip.show(x0 + (x1 - x0) / 2, y,
-        `<div class="tip-title">${geoName(chart, g, lang)}</div>${tipRow(fill, dimLabel(chart, "access", a, lang), `${fmt(r.value)} % (${r.count})`)}`);
+        `<div class="tip-title">${geoName(chart, g, lang)}</div>${tipRow(fill, dimLabel(chart, "access", a, lang), `${fmt(r.value)} % (${r.count})`)}`,
+        { row: [y, y + BAR], minLeft: left });
       seg.addEventListener("pointerenter", show);
       seg.addEventListener("focus", show);
       seg.addEventListener("pointerleave", () => tip.hide());

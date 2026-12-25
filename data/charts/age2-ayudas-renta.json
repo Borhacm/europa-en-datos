@@ -1,0 +1,462 @@
+{
+ "id": "age2-ayudas-renta",
+ "lens": "elige",
+ "theme": "agricultura",
+ "title": {
+  "es": "Las subvenciones son el 26,6 % de la renta agraria de la UE; en Finlandia, el 84,7 %",
+  "en": "Subsidies make up 26.6% of EU farm income; in Finland, 84.7%"
+ },
+ "subtitle": {
+  "es": "Subvenciones a la producción y a los productos agrarios, en % de la renta de los factores de la agricultura, 2025. UE: 58,3 mil millones de euros. En 6 países, más de la mitad",
+  "en": "Subsidies on agricultural production and products, as % of agricultural factor income, 2025. EU: 58.3 billion euros. In 6 countries, more than half"
+ },
+ "unit": {
+  "es": "% de la renta de los factores",
+  "en": "% of factor income"
+ },
+ "source": {
+  "name": "Eurostat",
+  "dataset": "aact_eaa01",
+  "url": "https://ec.europa.eu/eurostat/databrowser/view/aact_eaa01/default/table",
+  "license": "CC BY 4.0"
+ },
+ "notes": {
+  "es": [
+   "Cuentas económicas de la agricultura, a precios corrientes. La renta de los factores es lo que queda de la producción agraria después de pagar los insumos, la depreciación y los impuestos, más las subvenciones: con ella se pagan los salarios, los alquileres de la tierra, los intereses y el beneficio del agricultor.",
+   "Se suman las «otras subvenciones a la producción», que no dependen de cuánto se produce (en la UE, el 24 % de la renta), y las subvenciones a los productos, ligadas a un cultivo o a un tipo de ganado (2,6 %). La mayoría son pagos de la PAC, pero también entran las ayudas nacionales.",
+   "Un porcentaje alto puede deberse a ayudas grandes o a una renta pequeña: en un mal año, la misma ayuda pesa más. No incluye las ayudas a la inversión, que son transferencias de capital."
+  ],
+  "en": [
+   "Economic accounts for agriculture, at current prices. Factor income is what remains of farm output after paying for inputs, depreciation and taxes, plus subsidies: it pays wages, land rents, interest and the farmer's profit.",
+   "It adds up «other subsidies on production», which do not depend on how much is produced (in the EU, 24% of income), and subsidies on products, linked to a crop or type of livestock (2.6%). Most are CAP payments, but national aid is included too.",
+   "A high share can reflect large subsidies or a small income: in a bad year, the same aid weighs more. Investment aid, which is a capital transfer, is not included."
+  ]
+ },
+ "retrieved": "2026-12-18",
+ "geos": {
+  "AUT": {
+   "es": "Austria",
+   "en": "Austria",
+   "eu": true,
+   "aggregate": false
+  },
+  "BEL": {
+   "es": "Bélgica",
+   "en": "Belgium",
+   "eu": true,
+   "aggregate": false
+  },
+  "BGR": {
+   "es": "Bulgaria",
+   "en": "Bulgaria",
+   "eu": true,
+   "aggregate": false
+  },
+  "CYP": {
+   "es": "Chipre",
+   "en": "Cyprus",
+   "eu": true,
+   "aggregate": false
+  },
+  "CZE": {
+   "es": "Chequia",
+   "en": "Czechia",
+   "eu": true,
+   "aggregate": false
+  },
+  "DEU": {
+   "es": "Alemania",
+   "en": "Germany",
+   "eu": true,
+   "aggregate": false
+  },
+  "DNK": {
+   "es": "Dinamarca",
+   "en": "Denmark",
+   "eu": true,
+   "aggregate": false
+  },
+  "ESP": {
+   "es": "España",
+   "en": "Spain",
+   "eu": true,
+   "aggregate": false
+  },
+  "EST": {
+   "es": "Estonia",
+   "en": "Estonia",
+   "eu": true,
+   "aggregate": false
+  },
+  "EU27": {
+   "es": "Unión Europea",
+   "en": "European Union",
+   "eu": true,
+   "aggregate": true
+  },
+  "FIN": {
+   "es": "Finlandia",
+   "en": "Finland",
+   "eu": true,
+   "aggregate": false
+  },
+  "FRA": {
+   "es": "Francia",
+   "en": "France",
+   "eu": true,
+   "aggregate": false
+  },
+  "GRC": {
+   "es": "Grecia",
+   "en": "Greece",
+   "eu": true,
+   "aggregate": false
+  },
+  "HRV": {
+   "es": "Croacia",
+   "en": "Croatia",
+   "eu": true,
+   "aggregate": false
+  },
+  "HUN": {
+   "es": "Hungría",
+   "en": "Hungary",
+   "eu": true,
+   "aggregate": false
+  },
+  "IRL": {
+   "es": "Irlanda",
+   "en": "Ireland",
+   "eu": true,
+   "aggregate": false
+  },
+  "ITA": {
+   "es": "Italia",
+   "en": "Italy",
+   "eu": true,
+   "aggregate": false
+  },
+  "LTU": {
+   "es": "Lituania",
+   "en": "Lithuania",
+   "eu": true,
+   "aggregate": false
+  },
+  "LUX": {
+   "es": "Luxemburgo",
+   "en": "Luxembourg",
+   "eu": true,
+   "aggregate": false
+  },
+  "LVA": {
+   "es": "Letonia",
+   "en": "Latvia",
+   "eu": true,
+   "aggregate": false
+  },
+  "MLT": {
+   "es": "Malta",
+   "en": "Malta",
+   "eu": true,
+   "aggregate": false
+  },
+  "NLD": {
+   "es": "Países Bajos",
+   "en": "Netherlands",
+   "eu": true,
+   "aggregate": false
+  },
+  "POL": {
+   "es": "Polonia",
+   "en": "Poland",
+   "eu": true,
+   "aggregate": false
+  },
+  "PRT": {
+   "es": "Portugal",
+   "en": "Portugal",
+   "eu": true,
+   "aggregate": false
+  },
+  "ROU": {
+   "es": "Rumanía",
+   "en": "Romania",
+   "eu": true,
+   "aggregate": false
+  },
+  "SVK": {
+   "es": "Eslovaquia",
+   "en": "Slovakia",
+   "eu": true,
+   "aggregate": false
+  },
+  "SVN": {
+   "es": "Eslovenia",
+   "en": "Slovenia",
+   "eu": true,
+   "aggregate": false
+  },
+  "SWE": {
+   "es": "Suecia",
+   "en": "Sweden",
+   "eu": true,
+   "aggregate": false
+  }
+ },
+ "parts": {
+  "EU27": {
+   "production": 24.0,
+   "products": 2.6
+  },
+  "AUT": {
+   "production": 44.8,
+   "products": 0.2
+  },
+  "BEL": {
+   "production": 14.2,
+   "products": 1.7
+  },
+  "BGR": {
+   "production": 38.5,
+   "products": 4.8
+  },
+  "HRV": {
+   "production": 27.8,
+   "products": 4.8
+  },
+  "CYP": {
+   "production": 14.7,
+   "products": 0.0
+  },
+  "CZE": {
+   "production": 41.6,
+   "products": 2.4
+  },
+  "DNK": {
+   "production": 27.8,
+   "products": 1.1
+  },
+  "EST": {
+   "production": 47.9,
+   "products": 9.6
+  },
+  "FIN": {
+   "production": 66.7,
+   "products": 18.0
+  },
+  "FRA": {
+   "production": 26.8,
+   "products": 3.7
+  },
+  "DEU": {
+   "production": 28.1,
+   "products": 0.0
+  },
+  "GRC": {
+   "production": 30.3,
+   "products": 5.2
+  },
+  "HUN": {
+   "production": 43.6,
+   "products": 9.6
+  },
+  "IRL": {
+   "production": 30.6,
+   "products": 1.9
+  },
+  "ITA": {
+   "production": 16.1,
+   "products": 0.4
+  },
+  "LVA": {
+   "production": 46.3,
+   "products": 8.7
+  },
+  "LTU": {
+   "production": 13.7,
+   "products": 31.1
+  },
+  "LUX": {
+   "production": 56.3,
+   "products": 2.1
+  },
+  "MLT": {
+   "production": 38.0,
+   "products": 0.0
+  },
+  "NLD": {
+   "production": 10.7,
+   "products": 1.6
+  },
+  "POL": {
+   "production": 25.7,
+   "products": 3.4
+  },
+  "PRT": {
+   "production": 22.7,
+   "products": 5.1
+  },
+  "ROU": {
+   "production": 34.5,
+   "products": 0.0
+  },
+  "SVK": {
+   "production": 56.6,
+   "products": 2.6
+  },
+  "SVN": {
+   "production": 44.7,
+   "products": 0.0
+  },
+  "ESP": {
+   "production": 15.3,
+   "products": 2.3
+  },
+  "SWE": {
+   "production": 35.2,
+   "products": 5.0
+  }
+ },
+ "rows": [
+  {
+   "geo": "AUT",
+   "time": "2025",
+   "value": 45.1
+  },
+  {
+   "geo": "BEL",
+   "time": "2025",
+   "value": 15.9
+  },
+  {
+   "geo": "BGR",
+   "time": "2025",
+   "value": 43.3
+  },
+  {
+   "geo": "CYP",
+   "time": "2025",
+   "value": 14.7
+  },
+  {
+   "geo": "CZE",
+   "time": "2025",
+   "value": 44.0
+  },
+  {
+   "geo": "DEU",
+   "time": "2025",
+   "value": 28.1
+  },
+  {
+   "geo": "DNK",
+   "time": "2025",
+   "value": 28.8
+  },
+  {
+   "geo": "ESP",
+   "time": "2025",
+   "value": 17.6
+  },
+  {
+   "geo": "EST",
+   "time": "2025",
+   "value": 57.5
+  },
+  {
+   "geo": "EU27",
+   "time": "2025",
+   "value": 26.6
+  },
+  {
+   "geo": "FIN",
+   "time": "2025",
+   "value": 84.7
+  },
+  {
+   "geo": "FRA",
+   "time": "2025",
+   "value": 30.5
+  },
+  {
+   "geo": "GRC",
+   "time": "2025",
+   "value": 35.5
+  },
+  {
+   "geo": "HRV",
+   "time": "2025",
+   "value": 32.7
+  },
+  {
+   "geo": "HUN",
+   "time": "2025",
+   "value": 53.2
+  },
+  {
+   "geo": "IRL",
+   "time": "2025",
+   "value": 32.5
+  },
+  {
+   "geo": "ITA",
+   "time": "2025",
+   "value": 16.4
+  },
+  {
+   "geo": "LTU",
+   "time": "2025",
+   "value": 44.9
+  },
+  {
+   "geo": "LUX",
+   "time": "2025",
+   "value": 58.4
+  },
+  {
+   "geo": "LVA",
+   "time": "2025",
+   "value": 55.0
+  },
+  {
+   "geo": "MLT",
+   "time": "2025",
+   "value": 38.0
+  },
+  {
+   "geo": "NLD",
+   "time": "2025",
+   "value": 12.3
+  },
+  {
+   "geo": "POL",
+   "time": "2025",
+   "value": 29.1
+  },
+  {
+   "geo": "PRT",
+   "time": "2025",
+   "value": 27.8
+  },
+  {
+   "geo": "ROU",
+   "time": "2025",
+   "value": 34.5
+  },
+  {
+   "geo": "SVK",
+   "time": "2025",
+   "value": 59.1
+  },
+  {
+   "geo": "SVN",
+   "time": "2025",
+   "value": 44.7
+  },
+  {
+   "geo": "SWE",
+   "time": "2025",
+   "value": 40.2
+  }
+ ]
+}
