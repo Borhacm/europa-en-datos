@@ -5,6 +5,7 @@ import { renderRank, renderPaired, renderDumbbell } from "./charts/bars";
 import { renderStack } from "./charts/stack";
 import { renderMap } from "./charts/map";
 import { snapshot, morph, rovingFocus, focusFromUrl, focusSlug, chartStateFromUrl, chartLink, urlWithFocus, copy } from "@bocalma/ds/dataviz";
+import { track } from "@bocalma/ds/analytics/core";
 import type { StoryView } from "../lib/content-types";
 import { renderChoropleth } from "./charts/choropleth";
 import { mapKind, loadMapGeo } from "./charts/mapgeo";
@@ -294,6 +295,7 @@ async function mount(fig: HTMLElement) {
     copyBtn.hidden = false;
     copyBtn.addEventListener("click", async () => {
       const ok = await copy(chartLink(id, lang, focusSlug(focusSel, focus), kind ? { ...state, view: mode } : state, kind ? { ...defaults, view: "chart" } : defaults));
+      if (ok) track("chart_link_copy", { chart_id: id });
       const msg = ok ? copyBtn.dataset.done! : copyBtn.dataset.fail!;
       labelEl.textContent = msg;
       if (copyMsg) copyMsg.textContent = msg;
@@ -317,6 +319,7 @@ async function mount(fig: HTMLElement) {
     const g: { geo: string; value: number } | undefined = fig.dataset.guess ? JSON.parse(fig.dataset.guess) : undefined;
     const at = (geo: string) => chart.rows.find((r) => r.geo === geo && (!guessTime || r.time === guessTime))?.value;
     const real = g && at(g.geo);
+    if (g) track("guess_submit", { chart_id: id, region: geoName(chart, g.geo, lang), guess_value: g.value, guess_error: real === undefined ? undefined : Math.round((real - g.value) * 10) / 10 });
     if (!g || real === undefined) { verdict.textContent = ""; return; }
     const digits = cfg.digits ?? 1;
     const f = nf(lang, digits);
