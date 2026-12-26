@@ -47,6 +47,12 @@ docs/              inventario de datos y decisiones del piloto
 data/              salida del pipeline (data/raw es caché, no se versiona)
 ```
 
+## Animación de los gráficos
+
+- Cada gráfico hace su entrada una vez, cuando el lector llega a él: su renderizador deja en `ctx.scene` una función que lo dibuja en cualquier punto entre 0 y 1 (`web/src/scripts/charts/motion.ts`).
+- Las series de ocho fechas o más llevan «Reproducir», salvo en las historias guiadas. En las líneas, las etiquetas solo enseñan datos publicados, nunca cifras interpoladas.
+- Un gráfico nuevo no necesita configurar nada. Con «menos movimiento» activado en el sistema no hay animación, y al imprimir todo sale en su estado final.
+
 ## Licencias de los datos
 
 Cada gráfico indica su fuente y su licencia, y lo mismo aplica a sus datos en `data/charts/`.

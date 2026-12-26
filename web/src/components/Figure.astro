@@ -3,6 +3,8 @@ import { loadChart } from "../lib/data";
 import { pivot } from "../lib/table";
 import { ui, formatDate, type Lang } from "../lib/i18n";
 import type { StoryStep, Guess } from "../lib/content-types";
+import { CHARTS } from "../lib/charts-config";
+import PlayButton from "./PlayButton.astro";
 
 interface Props { id: string; lang: Lang; code: string; story?: StoryStep[]; guess?: Guess }
 const { id, lang, code, story, guess } = Astro.props;
@@ -23,6 +25,8 @@ const countries = Object.entries(chart.geos).filter(([, g]) => g.eu && !g.aggreg
   .map(([v, g]) => ({ v, name: g[lang] })).sort((a, b) => a.name.localeCompare(b.name, lang));
 const pctUnit = lang === "es" ? "\u00a0%" : "%";
 const mid = guess ? Math.round(guess.max / 2) : 0;
+// Las historias guiadas ya avanzan paso a paso: sin «Reproducir»
+const playable = !story && CHARTS[id]?.renderer === "line";
 ---
 <figure class:list={["fig", { story: !!story }]} id={id} data-chart={id} data-lang={lang} data-error={t.loadError}
   data-story={story ? "" : undefined} aria-labelledby={story ? headId : undefined}>
@@ -67,7 +71,9 @@ const mid = guess ? Math.round(guess.max / 2) : 0;
   {guess && <p class="guess-verdict" data-guess-verdict aria-live="polite"></p>}
 
   <div class="controls" data-controls></div>
-  <div class="legend" data-legend></div>
+  {playable ? (
+    <div class="legend-row"><div class="legend" data-legend></div><PlayButton lang={lang} code={code} /></div>
+  ) : <div class="legend" data-legend></div>}
   <div class="plot" data-plot role="group" aria-label={`${chart.title[lang]}. ${chart.subtitle[lang]}`}>
     <p class="plot-status" data-status>{t.loading}</p>
   </div>
@@ -160,6 +166,8 @@ const mid = guess ? Math.round(guess.max / 2) : 0;
   .fig:global(.view-table) .table-view { margin-top: 1rem; }
   .controls { margin-top: 1.25rem; display: flex; flex-wrap: wrap; gap: 0.75rem 1.5rem; }
   .legend { margin-top: 1rem; }
+  .legend-row { margin-top: 1rem; }
+  .legend-row .legend { margin-top: 0; }
 
   .plot { position: relative; margin-top: 1.25rem; min-height: 16rem; }
   .plot-status { color: var(--ink-3); font-size: 0.95rem; padding-top: 5rem; text-align: center; }
