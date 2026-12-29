@@ -1,0 +1,740 @@
+{
+ "id": "n16-ninis-inactivos",
+ "lens": "dentro",
+ "theme": "empleo",
+ "title": {
+  "es": "En la UE, 6 de cada 10 jóvenes que ni estudian ni trabajan no cuentan como parados; en Bulgaria, 8 de cada 10",
+  "en": "In the EU, 6 in 10 young people neither working nor studying do not count as unemployed; in Bulgaria, 8 in 10"
+ },
+ "subtitle": {
+  "es": "Jóvenes de 15 a 29 años inactivos (no buscan empleo o no pueden empezar a trabajar), en % de los que ni trabajan ni reciben educación o formación, 2025",
+  "en": "Inactive young people aged 15 to 29 (not looking for work or not available to start), as % of those neither in employment nor in education or training, 2025"
+ },
+ "unit": {
+  "es": "% de los jóvenes que ni estudian ni trabajan",
+  "en": "% of young people not in employment, education or training"
+ },
+ "source": {
+  "name": "Eurostat",
+  "dataset": "edat_lfse_20",
+  "url": "https://ec.europa.eu/eurostat/databrowser/view/edat_lfse_20/default/table",
+  "license": "CC BY 4.0"
+ },
+ "notes": {
+  "es": [
+   "Qué parte de los jóvenes de 15 a 29 años que ni trabajan ni reciben educación o formación es inactiva: no busca empleo, o lo busca pero no puede empezar a trabajar en dos semanas. El resto está parado según la definición de la OIT.",
+   "Se calcula aquí dividiendo la tasa de inactivos entre la tasa total, las dos en % de los jóvenes y redondeadas a una décima por Eurostat: el resultado puede variar en algún punto, sobre todo en los países pequeños.",
+   "La encuesta no dice por qué no buscan empleo (cuidado de hijos o familiares, enfermedad, desánimo, esperar a empezar unos estudios). En Luxemburgo, la cifra de inactivos de los hombres tiene baja fiabilidad (marca «u» de Eurostat).",
+   "Francia y España tienen una definición que difiere de la común (marca «d» de Eurostat) y Dinamarca, una ruptura de serie en 2025 (marca «b»)."
+  ],
+  "en": [
+   "The share of young people aged 15 to 29 neither in employment nor in education or training who are inactive: not looking for work, or looking but unable to start within two weeks. The rest are unemployed under the ILO definition.",
+   "Calculated here by dividing the inactive rate by the total rate, both as % of young people and rounded to one decimal by Eurostat: the result may vary by a point or so, especially in small countries.",
+   "The survey does not say why they are not looking for work (caring for children or relatives, illness, discouragement, waiting to start a course). In Luxembourg, the figure for inactive men has low reliability (Eurostat flag \"u\").",
+   "France and Spain use a definition that differs from the common one (Eurostat flag \"d\") and Denmark has a break in series in 2025 (flag \"b\")."
+  ]
+ },
+ "retrieved": "2026-12-29",
+ "geos": {
+  "AUT": {
+   "es": "Austria",
+   "en": "Austria",
+   "eu": true,
+   "aggregate": false
+  },
+  "BEL": {
+   "es": "Bélgica",
+   "en": "Belgium",
+   "eu": true,
+   "aggregate": false
+  },
+  "BGR": {
+   "es": "Bulgaria",
+   "en": "Bulgaria",
+   "eu": true,
+   "aggregate": false
+  },
+  "CYP": {
+   "es": "Chipre",
+   "en": "Cyprus",
+   "eu": true,
+   "aggregate": false
+  },
+  "CZE": {
+   "es": "Chequia",
+   "en": "Czechia",
+   "eu": true,
+   "aggregate": false
+  },
+  "DEU": {
+   "es": "Alemania",
+   "en": "Germany",
+   "eu": true,
+   "aggregate": false
+  },
+  "DNK": {
+   "es": "Dinamarca",
+   "en": "Denmark",
+   "eu": true,
+   "aggregate": false
+  },
+  "ESP": {
+   "es": "España",
+   "en": "Spain",
+   "eu": true,
+   "aggregate": false
+  },
+  "EST": {
+   "es": "Estonia",
+   "en": "Estonia",
+   "eu": true,
+   "aggregate": false
+  },
+  "EU27": {
+   "es": "Unión Europea",
+   "en": "European Union",
+   "eu": true,
+   "aggregate": true
+  },
+  "FIN": {
+   "es": "Finlandia",
+   "en": "Finland",
+   "eu": true,
+   "aggregate": false
+  },
+  "FRA": {
+   "es": "Francia",
+   "en": "France",
+   "eu": true,
+   "aggregate": false
+  },
+  "GRC": {
+   "es": "Grecia",
+   "en": "Greece",
+   "eu": true,
+   "aggregate": false
+  },
+  "HRV": {
+   "es": "Croacia",
+   "en": "Croatia",
+   "eu": true,
+   "aggregate": false
+  },
+  "HUN": {
+   "es": "Hungría",
+   "en": "Hungary",
+   "eu": true,
+   "aggregate": false
+  },
+  "IRL": {
+   "es": "Irlanda",
+   "en": "Ireland",
+   "eu": true,
+   "aggregate": false
+  },
+  "ITA": {
+   "es": "Italia",
+   "en": "Italy",
+   "eu": true,
+   "aggregate": false
+  },
+  "LTU": {
+   "es": "Lituania",
+   "en": "Lithuania",
+   "eu": true,
+   "aggregate": false
+  },
+  "LUX": {
+   "es": "Luxemburgo",
+   "en": "Luxembourg",
+   "eu": true,
+   "aggregate": false
+  },
+  "LVA": {
+   "es": "Letonia",
+   "en": "Latvia",
+   "eu": true,
+   "aggregate": false
+  },
+  "MLT": {
+   "es": "Malta",
+   "en": "Malta",
+   "eu": true,
+   "aggregate": false
+  },
+  "NLD": {
+   "es": "Países Bajos",
+   "en": "Netherlands",
+   "eu": true,
+   "aggregate": false
+  },
+  "POL": {
+   "es": "Polonia",
+   "en": "Poland",
+   "eu": true,
+   "aggregate": false
+  },
+  "PRT": {
+   "es": "Portugal",
+   "en": "Portugal",
+   "eu": true,
+   "aggregate": false
+  },
+  "ROU": {
+   "es": "Rumanía",
+   "en": "Romania",
+   "eu": true,
+   "aggregate": false
+  },
+  "SVK": {
+   "es": "Eslovaquia",
+   "en": "Slovakia",
+   "eu": true,
+   "aggregate": false
+  },
+  "SVN": {
+   "es": "Eslovenia",
+   "en": "Slovenia",
+   "eu": true,
+   "aggregate": false
+  },
+  "SWE": {
+   "es": "Suecia",
+   "en": "Sweden",
+   "eu": true,
+   "aggregate": false
+  }
+ },
+ "dimensions": {
+  "sex": {
+   "T": {
+    "es": "Total",
+    "en": "Total"
+   },
+   "F": {
+    "es": "Mujeres",
+    "en": "Women"
+   },
+   "M": {
+    "es": "Hombres",
+    "en": "Men"
+   }
+  }
+ },
+ "rows": [
+  {
+   "geo": "AUT",
+   "time": "2025",
+   "sex": "F",
+   "value": 64.8
+  },
+  {
+   "geo": "BEL",
+   "time": "2025",
+   "sex": "F",
+   "value": 70.8
+  },
+  {
+   "geo": "BGR",
+   "time": "2025",
+   "sex": "F",
+   "value": 87.7
+  },
+  {
+   "geo": "CYP",
+   "time": "2025",
+   "sex": "F",
+   "value": 70.7
+  },
+  {
+   "geo": "CZE",
+   "time": "2025",
+   "sex": "F",
+   "value": 81.5
+  },
+  {
+   "geo": "DEU",
+   "time": "2025",
+   "sex": "F",
+   "value": 79.2
+  },
+  {
+   "geo": "DNK",
+   "time": "2025",
+   "sex": "F",
+   "value": 70.5,
+   "flag": "b"
+  },
+  {
+   "geo": "ESP",
+   "time": "2025",
+   "sex": "F",
+   "value": 53.9,
+   "flag": "d"
+  },
+  {
+   "geo": "EST",
+   "time": "2025",
+   "sex": "F",
+   "value": 65.0
+  },
+  {
+   "geo": "EU27",
+   "time": "2025",
+   "sex": "F",
+   "value": 69.4
+  },
+  {
+   "geo": "FIN",
+   "time": "2025",
+   "sex": "F",
+   "value": 69.7
+  },
+  {
+   "geo": "FRA",
+   "time": "2025",
+   "sex": "F",
+   "value": 62.1,
+   "flag": "d"
+  },
+  {
+   "geo": "GRC",
+   "time": "2025",
+   "sex": "F",
+   "value": 56.4
+  },
+  {
+   "geo": "HRV",
+   "time": "2025",
+   "sex": "F",
+   "value": 57.8
+  },
+  {
+   "geo": "HUN",
+   "time": "2025",
+   "sex": "F",
+   "value": 72.7
+  },
+  {
+   "geo": "IRL",
+   "time": "2025",
+   "sex": "F",
+   "value": 72.9
+  },
+  {
+   "geo": "ITA",
+   "time": "2025",
+   "sex": "F",
+   "value": 71.1
+  },
+  {
+   "geo": "LTU",
+   "time": "2025",
+   "sex": "F",
+   "value": 74.8
+  },
+  {
+   "geo": "LUX",
+   "time": "2025",
+   "sex": "F",
+   "value": 71.9
+  },
+  {
+   "geo": "LVA",
+   "time": "2025",
+   "sex": "F",
+   "value": 67.3
+  },
+  {
+   "geo": "MLT",
+   "time": "2025",
+   "sex": "F",
+   "value": 61.6
+  },
+  {
+   "geo": "NLD",
+   "time": "2025",
+   "sex": "F",
+   "value": 68.3
+  },
+  {
+   "geo": "POL",
+   "time": "2025",
+   "sex": "F",
+   "value": 73.9
+  },
+  {
+   "geo": "PRT",
+   "time": "2025",
+   "sex": "F",
+   "value": 41.8
+  },
+  {
+   "geo": "ROU",
+   "time": "2025",
+   "sex": "F",
+   "value": 82.0
+  },
+  {
+   "geo": "SVK",
+   "time": "2025",
+   "sex": "F",
+   "value": 70.9
+  },
+  {
+   "geo": "SVN",
+   "time": "2025",
+   "sex": "F",
+   "value": 70.4
+  },
+  {
+   "geo": "SWE",
+   "time": "2025",
+   "sex": "F",
+   "value": 59.1
+  },
+  {
+   "geo": "AUT",
+   "time": "2025",
+   "sex": "M",
+   "value": 49.0
+  },
+  {
+   "geo": "BEL",
+   "time": "2025",
+   "sex": "M",
+   "value": 47.5
+  },
+  {
+   "geo": "BGR",
+   "time": "2025",
+   "sex": "M",
+   "value": 74.1
+  },
+  {
+   "geo": "CYP",
+   "time": "2025",
+   "sex": "M",
+   "value": 56.7
+  },
+  {
+   "geo": "CZE",
+   "time": "2025",
+   "sex": "M",
+   "value": 48.9
+  },
+  {
+   "geo": "DEU",
+   "time": "2025",
+   "sex": "M",
+   "value": 61.2
+  },
+  {
+   "geo": "DNK",
+   "time": "2025",
+   "sex": "M",
+   "value": 60.2,
+   "flag": "b"
+  },
+  {
+   "geo": "ESP",
+   "time": "2025",
+   "sex": "M",
+   "value": 43.9,
+   "flag": "d"
+  },
+  {
+   "geo": "EST",
+   "time": "2025",
+   "sex": "M",
+   "value": 59.8
+  },
+  {
+   "geo": "EU27",
+   "time": "2025",
+   "sex": "M",
+   "value": 53.0
+  },
+  {
+   "geo": "FIN",
+   "time": "2025",
+   "sex": "M",
+   "value": 52.6
+  },
+  {
+   "geo": "FRA",
+   "time": "2025",
+   "sex": "M",
+   "value": 48.8,
+   "flag": "d"
+  },
+  {
+   "geo": "GRC",
+   "time": "2025",
+   "sex": "M",
+   "value": 50.8
+  },
+  {
+   "geo": "HRV",
+   "time": "2025",
+   "sex": "M",
+   "value": 40.6
+  },
+  {
+   "geo": "HUN",
+   "time": "2025",
+   "sex": "M",
+   "value": 46.4
+  },
+  {
+   "geo": "IRL",
+   "time": "2025",
+   "sex": "M",
+   "value": 56.4
+  },
+  {
+   "geo": "ITA",
+   "time": "2025",
+   "sex": "M",
+   "value": 57.6
+  },
+  {
+   "geo": "LTU",
+   "time": "2025",
+   "sex": "M",
+   "value": 54.0
+  },
+  {
+   "geo": "LUX",
+   "time": "2025",
+   "sex": "M",
+   "value": 52.4,
+   "flag": "u"
+  },
+  {
+   "geo": "LVA",
+   "time": "2025",
+   "sex": "M",
+   "value": 50.9
+  },
+  {
+   "geo": "MLT",
+   "time": "2025",
+   "sex": "M",
+   "value": 57.6
+  },
+  {
+   "geo": "NLD",
+   "time": "2025",
+   "sex": "M",
+   "value": 62.2
+  },
+  {
+   "geo": "POL",
+   "time": "2025",
+   "sex": "M",
+   "value": 58.9
+  },
+  {
+   "geo": "PRT",
+   "time": "2025",
+   "sex": "M",
+   "value": 38.3
+  },
+  {
+   "geo": "ROU",
+   "time": "2025",
+   "sex": "M",
+   "value": 52.2
+  },
+  {
+   "geo": "SVK",
+   "time": "2025",
+   "sex": "M",
+   "value": 40.0
+  },
+  {
+   "geo": "SVN",
+   "time": "2025",
+   "sex": "M",
+   "value": 70.4
+  },
+  {
+   "geo": "SWE",
+   "time": "2025",
+   "sex": "M",
+   "value": 38.9
+  },
+  {
+   "geo": "AUT",
+   "time": "2025",
+   "sex": "T",
+   "value": 56.3
+  },
+  {
+   "geo": "BEL",
+   "time": "2025",
+   "sex": "T",
+   "value": 59.2
+  },
+  {
+   "geo": "BGR",
+   "time": "2025",
+   "sex": "T",
+   "value": 81.9
+  },
+  {
+   "geo": "CYP",
+   "time": "2025",
+   "sex": "T",
+   "value": 65.1
+  },
+  {
+   "geo": "CZE",
+   "time": "2025",
+   "sex": "T",
+   "value": 72.5
+  },
+  {
+   "geo": "DEU",
+   "time": "2025",
+   "sex": "T",
+   "value": 70.5
+  },
+  {
+   "geo": "DNK",
+   "time": "2025",
+   "sex": "T",
+   "value": 65.2,
+   "flag": "b"
+  },
+  {
+   "geo": "ESP",
+   "time": "2025",
+   "sex": "T",
+   "value": 48.7,
+   "flag": "d"
+  },
+  {
+   "geo": "EST",
+   "time": "2025",
+   "sex": "T",
+   "value": 62.5
+  },
+  {
+   "geo": "EU27",
+   "time": "2025",
+   "sex": "T",
+   "value": 61.8
+  },
+  {
+   "geo": "FIN",
+   "time": "2025",
+   "sex": "T",
+   "value": 60.7
+  },
+  {
+   "geo": "FRA",
+   "time": "2025",
+   "sex": "T",
+   "value": 55.8,
+   "flag": "d"
+  },
+  {
+   "geo": "GRC",
+   "time": "2025",
+   "sex": "T",
+   "value": 53.7
+  },
+  {
+   "geo": "HRV",
+   "time": "2025",
+   "sex": "T",
+   "value": 48.1
+  },
+  {
+   "geo": "HUN",
+   "time": "2025",
+   "sex": "T",
+   "value": 61.3
+  },
+  {
+   "geo": "IRL",
+   "time": "2025",
+   "sex": "T",
+   "value": 65.4
+  },
+  {
+   "geo": "ITA",
+   "time": "2025",
+   "sex": "T",
+   "value": 65.4
+  },
+  {
+   "geo": "LTU",
+   "time": "2025",
+   "sex": "T",
+   "value": 63.7
+  },
+  {
+   "geo": "LUX",
+   "time": "2025",
+   "sex": "T",
+   "value": 62.2
+  },
+  {
+   "geo": "LVA",
+   "time": "2025",
+   "sex": "T",
+   "value": 59.1
+  },
+  {
+   "geo": "MLT",
+   "time": "2025",
+   "sex": "T",
+   "value": 59.3
+  },
+  {
+   "geo": "NLD",
+   "time": "2025",
+   "sex": "T",
+   "value": 64.2
+  },
+  {
+   "geo": "POL",
+   "time": "2025",
+   "sex": "T",
+   "value": 67.4
+  },
+  {
+   "geo": "PRT",
+   "time": "2025",
+   "sex": "T",
+   "value": 40.0
+  },
+  {
+   "geo": "ROU",
+   "time": "2025",
+   "sex": "T",
+   "value": 71.4
+  },
+  {
+   "geo": "SVK",
+   "time": "2025",
+   "sex": "T",
+   "value": 56.8
+  },
+  {
+   "geo": "SVN",
+   "time": "2025",
+   "sex": "T",
+   "value": 69.7
+  },
+  {
+   "geo": "SWE",
+   "time": "2025",
+   "sex": "T",
+   "value": 49.2
+  }
+ ]
+}
