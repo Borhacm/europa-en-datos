@@ -1,6 +1,8 @@
 // Datos estructurados (schema.org), mapa del sitio y RSS. Todo sale de los registros de temas, notas y miradas.
 import { LENSES, NOTES, published } from "./themes";
 import { countries } from "./countries";
+import { loadChart } from "./data";
+import { HOME_CARDS } from "./home";
 import { countryPath, feedPath, lensPath, notePath, paths, themePath, ui, type Bi, type Lang } from "./i18n";
 
 export const SITE = "https://europa.bocal.online";
@@ -34,8 +36,10 @@ export const xml = (s: string) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;")
 
 /** RSS 2.0 con los temas y las notas, de lo más nuevo a lo más antiguo. */
 export function feed(lang: Lang): string {
+  // Un artículo sale con el titular de su gráfico de portada: su título es solo el nombre del tema, y de aquí sale el correo semanal
+  const fig = new Map(HOME_CARDS.map((c) => [c.theme, c.fig]));
   const items = [
-    ...published().map((t) => ({ path: themePath(t.slug), title: t.title[lang], dek: t.dek?.[lang] ?? "", date: t.published! })),
+    ...published().map((t) => ({ path: themePath(t.slug), title: fig.has(t.id) ? loadChart(fig.get(t.id)!).title[lang] : t.title[lang], dek: t.dek?.[lang] ?? "", date: t.published! })),
     ...NOTES.map((n) => ({ path: notePath(n.slug), title: n.title[lang], dek: n.dek[lang], date: n.published })),
   ].sort((a, b) => b.date.localeCompare(a.date)).slice(0, 30);
   return `<?xml version="1.0" encoding="UTF-8"?>
