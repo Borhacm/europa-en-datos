@@ -1,0 +1,538 @@
+{
+ "id": "dsd1-arope-paises",
+ "lens": "dentro",
+ "theme": "desigualdad",
+ "title": {
+  "es": "El riesgo de pobreza o exclusión ha bajado desde 2019 en 18 países; en Rumanía, del 36,1 % al 27,4 %",
+  "en": "The risk of poverty or exclusion has fallen since 2019 in 18 countries; in Romania, from 36.1% to 27.4%"
+ },
+ "subtitle": {
+  "es": "Personas en riesgo de pobreza o exclusión social, en % de la población, 2019 y 2025. Más alta en 2025: Bulgaria, 29 %; más baja: Chequia, 11,5 %",
+  "en": "People at risk of poverty or social exclusion, as % of the population, 2019 and 2025. Highest in 2025: Bulgaria, 29%; lowest: Czechia, 11.5%"
+ },
+ "unit": {
+  "es": "% de la población",
+  "en": "% of the population"
+ },
+ "source": {
+  "name": "Eurostat",
+  "dataset": "ilc_pecs01",
+  "url": "https://ec.europa.eu/eurostat/databrowser/view/ilc_pecs01/default/table",
+  "license": "CC BY 4.0"
+ },
+ "notes": {
+  "es": [
+   "Porcentaje de la población con renta por debajo del 60 % de la mediana de su país, con carencia material y social severa o que vive en un hogar con muy baja intensidad de trabajo. Es la serie que Eurostat publica para seguir el objetivo de la UE para 2030, con 2019 como año de referencia.",
+   "Ha subido en 8 países (Austria, Dinamarca, Eslovaquia, Eslovenia, Finlandia, Francia, Lituania y Suecia); la mayor subida, en Finlandia (14,5 % y 17,2 %). No ha cambiado en Alemania, donde el dato de 2019 es una estimación de Eurostat para corregir un cambio de encuesta.",
+   "Hay rupturas de serie en 2019 o 2025 en Alemania, Bélgica, Eslovaquia, Finlandia, Hungría, Irlanda y Luxemburgo: en esos países, parte del cambio puede deberse a cambios en la encuesta. El umbral de renta es relativo a cada país, así que una tasa más baja no quiere decir que se viva igual en todos."
+  ],
+  "en": [
+   "Share of the population with income below 60% of their country's median, with severe material and social deprivation or living in a household with very low work intensity. It is the series Eurostat publishes to track the EU's 2030 target, with 2019 as the reference year.",
+   "It has risen in 8 countries (Austria, Denmark, Finland, France, Lithuania, Slovakia, Slovenia and Sweden); the biggest rise was in Finland (14.5% and 17.2%). It is unchanged in Germany, where the 2019 figure is a Eurostat estimate that corrects for a change of survey.",
+   "There are breaks in series in 2019 or 2025 in Belgium, Finland, Germany, Hungary, Ireland, Luxembourg and Slovakia: in those countries, part of the change may be due to changes in the survey. The income threshold is relative to each country, so a lower rate does not mean people live the same everywhere."
+  ]
+ },
+ "retrieved": "2027-01-01",
+ "geos": {
+  "AUT": {
+   "es": "Austria",
+   "en": "Austria",
+   "eu": true,
+   "aggregate": false
+  },
+  "BEL": {
+   "es": "Bélgica",
+   "en": "Belgium",
+   "eu": true,
+   "aggregate": false
+  },
+  "BGR": {
+   "es": "Bulgaria",
+   "en": "Bulgaria",
+   "eu": true,
+   "aggregate": false
+  },
+  "CYP": {
+   "es": "Chipre",
+   "en": "Cyprus",
+   "eu": true,
+   "aggregate": false
+  },
+  "CZE": {
+   "es": "Chequia",
+   "en": "Czechia",
+   "eu": true,
+   "aggregate": false
+  },
+  "DEU": {
+   "es": "Alemania",
+   "en": "Germany",
+   "eu": true,
+   "aggregate": false
+  },
+  "DNK": {
+   "es": "Dinamarca",
+   "en": "Denmark",
+   "eu": true,
+   "aggregate": false
+  },
+  "ESP": {
+   "es": "España",
+   "en": "Spain",
+   "eu": true,
+   "aggregate": false
+  },
+  "EST": {
+   "es": "Estonia",
+   "en": "Estonia",
+   "eu": true,
+   "aggregate": false
+  },
+  "EU27": {
+   "es": "Unión Europea",
+   "en": "European Union",
+   "eu": true,
+   "aggregate": true
+  },
+  "FIN": {
+   "es": "Finlandia",
+   "en": "Finland",
+   "eu": true,
+   "aggregate": false
+  },
+  "FRA": {
+   "es": "Francia",
+   "en": "France",
+   "eu": true,
+   "aggregate": false
+  },
+  "GRC": {
+   "es": "Grecia",
+   "en": "Greece",
+   "eu": true,
+   "aggregate": false
+  },
+  "HRV": {
+   "es": "Croacia",
+   "en": "Croatia",
+   "eu": true,
+   "aggregate": false
+  },
+  "HUN": {
+   "es": "Hungría",
+   "en": "Hungary",
+   "eu": true,
+   "aggregate": false
+  },
+  "IRL": {
+   "es": "Irlanda",
+   "en": "Ireland",
+   "eu": true,
+   "aggregate": false
+  },
+  "ITA": {
+   "es": "Italia",
+   "en": "Italy",
+   "eu": true,
+   "aggregate": false
+  },
+  "LTU": {
+   "es": "Lituania",
+   "en": "Lithuania",
+   "eu": true,
+   "aggregate": false
+  },
+  "LUX": {
+   "es": "Luxemburgo",
+   "en": "Luxembourg",
+   "eu": true,
+   "aggregate": false
+  },
+  "LVA": {
+   "es": "Letonia",
+   "en": "Latvia",
+   "eu": true,
+   "aggregate": false
+  },
+  "MLT": {
+   "es": "Malta",
+   "en": "Malta",
+   "eu": true,
+   "aggregate": false
+  },
+  "NLD": {
+   "es": "Países Bajos",
+   "en": "Netherlands",
+   "eu": true,
+   "aggregate": false
+  },
+  "POL": {
+   "es": "Polonia",
+   "en": "Poland",
+   "eu": true,
+   "aggregate": false
+  },
+  "PRT": {
+   "es": "Portugal",
+   "en": "Portugal",
+   "eu": true,
+   "aggregate": false
+  },
+  "ROU": {
+   "es": "Rumanía",
+   "en": "Romania",
+   "eu": true,
+   "aggregate": false
+  },
+  "SVK": {
+   "es": "Eslovaquia",
+   "en": "Slovakia",
+   "eu": true,
+   "aggregate": false
+  },
+  "SVN": {
+   "es": "Eslovenia",
+   "en": "Slovenia",
+   "eu": true,
+   "aggregate": false
+  },
+  "SWE": {
+   "es": "Suecia",
+   "en": "Sweden",
+   "eu": true,
+   "aggregate": false
+  }
+ },
+ "down": [
+  "BEL",
+  "BGR",
+  "HRV",
+  "CYP",
+  "CZE",
+  "EST",
+  "GRC",
+  "HUN",
+  "IRL",
+  "ITA",
+  "LVA",
+  "LUX",
+  "MLT",
+  "NLD",
+  "POL",
+  "PRT",
+  "ROU",
+  "ESP"
+ ],
+ "up": [
+  "AUT",
+  "DNK",
+  "FIN",
+  "FRA",
+  "LTU",
+  "SVK",
+  "SVN",
+  "SWE"
+ ],
+ "same": [
+  "DEU"
+ ],
+ "breaks": [
+  "BEL",
+  "DEU",
+  "FIN",
+  "HUN",
+  "IRL",
+  "LUX",
+  "SVK"
+ ],
+ "rows": [
+  {
+   "geo": "AUT",
+   "time": "2019",
+   "value": 16.5
+  },
+  {
+   "geo": "AUT",
+   "time": "2025",
+   "value": 18.6
+  },
+  {
+   "geo": "BEL",
+   "time": "2019",
+   "value": 20.1,
+   "flag": "b"
+  },
+  {
+   "geo": "BEL",
+   "time": "2025",
+   "value": 16.5
+  },
+  {
+   "geo": "BGR",
+   "time": "2019",
+   "value": 33.2
+  },
+  {
+   "geo": "BGR",
+   "time": "2025",
+   "value": 29.0
+  },
+  {
+   "geo": "CYP",
+   "time": "2019",
+   "value": 18.9
+  },
+  {
+   "geo": "CYP",
+   "time": "2025",
+   "value": 17.1
+  },
+  {
+   "geo": "CZE",
+   "time": "2019",
+   "value": 12.1
+  },
+  {
+   "geo": "CZE",
+   "time": "2025",
+   "value": 11.5
+  },
+  {
+   "geo": "DEU",
+   "time": "2019",
+   "value": 21.2,
+   "flag": "be"
+  },
+  {
+   "geo": "DEU",
+   "time": "2025",
+   "value": 21.2
+  },
+  {
+   "geo": "DNK",
+   "time": "2019",
+   "value": 17.3
+  },
+  {
+   "geo": "DNK",
+   "time": "2025",
+   "value": 17.9
+  },
+  {
+   "geo": "ESP",
+   "time": "2019",
+   "value": 26.2
+  },
+  {
+   "geo": "ESP",
+   "time": "2025",
+   "value": 25.7
+  },
+  {
+   "geo": "EST",
+   "time": "2019",
+   "value": 23.7
+  },
+  {
+   "geo": "EST",
+   "time": "2025",
+   "value": 21.8
+  },
+  {
+   "geo": "EU27",
+   "time": "2019",
+   "value": 21.8
+  },
+  {
+   "geo": "EU27",
+   "time": "2025",
+   "value": 20.9
+  },
+  {
+   "geo": "FIN",
+   "time": "2019",
+   "value": 14.5,
+   "flag": "b"
+  },
+  {
+   "geo": "FIN",
+   "time": "2025",
+   "value": 17.2
+  },
+  {
+   "geo": "FRA",
+   "time": "2019",
+   "value": 18.8
+  },
+  {
+   "geo": "FRA",
+   "time": "2025",
+   "value": 20.8
+  },
+  {
+   "geo": "GRC",
+   "time": "2019",
+   "value": 29.0
+  },
+  {
+   "geo": "GRC",
+   "time": "2025",
+   "value": 27.5
+  },
+  {
+   "geo": "HRV",
+   "time": "2019",
+   "value": 20.8
+  },
+  {
+   "geo": "HRV",
+   "time": "2025",
+   "value": 20.7
+  },
+  {
+   "geo": "HUN",
+   "time": "2019",
+   "value": 21.1,
+   "flag": "b"
+  },
+  {
+   "geo": "HUN",
+   "time": "2025",
+   "value": 19.5
+  },
+  {
+   "geo": "IRL",
+   "time": "2019",
+   "value": 20.2,
+   "flag": "b"
+  },
+  {
+   "geo": "IRL",
+   "time": "2025",
+   "value": 18.8
+  },
+  {
+   "geo": "ITA",
+   "time": "2019",
+   "value": 24.6
+  },
+  {
+   "geo": "ITA",
+   "time": "2025",
+   "value": 22.6
+  },
+  {
+   "geo": "LTU",
+   "time": "2019",
+   "value": 25.5
+  },
+  {
+   "geo": "LTU",
+   "time": "2025",
+   "value": 26.3,
+   "flag": "p"
+  },
+  {
+   "geo": "LUX",
+   "time": "2019",
+   "value": 20.1
+  },
+  {
+   "geo": "LUX",
+   "time": "2025",
+   "value": 18.2,
+   "flag": "b"
+  },
+  {
+   "geo": "LVA",
+   "time": "2019",
+   "value": 26.7
+  },
+  {
+   "geo": "LVA",
+   "time": "2025",
+   "value": 24.7
+  },
+  {
+   "geo": "MLT",
+   "time": "2019",
+   "value": 20.7
+  },
+  {
+   "geo": "MLT",
+   "time": "2025",
+   "value": 19.4
+  },
+  {
+   "geo": "NLD",
+   "time": "2019",
+   "value": 16.5
+  },
+  {
+   "geo": "NLD",
+   "time": "2025",
+   "value": 15.8
+  },
+  {
+   "geo": "POL",
+   "time": "2019",
+   "value": 17.9
+  },
+  {
+   "geo": "POL",
+   "time": "2025",
+   "value": 15.0
+  },
+  {
+   "geo": "PRT",
+   "time": "2019",
+   "value": 21.1
+  },
+  {
+   "geo": "PRT",
+   "time": "2025",
+   "value": 18.6
+  },
+  {
+   "geo": "ROU",
+   "time": "2019",
+   "value": 36.1
+  },
+  {
+   "geo": "ROU",
+   "time": "2025",
+   "value": 27.4
+  },
+  {
+   "geo": "SVK",
+   "time": "2019",
+   "value": 14.8
+  },
+  {
+   "geo": "SVK",
+   "time": "2025",
+   "value": 16.7,
+   "flag": "b"
+  },
+  {
+   "geo": "SVN",
+   "time": "2019",
+   "value": 13.7
+  },
+  {
+   "geo": "SVN",
+   "time": "2025",
+   "value": 15.5
+  },
+  {
+   "geo": "SWE",
+   "time": "2019",
+   "value": 18.4
+  },
+  {
+   "geo": "SWE",
+   "time": "2025",
+   "value": 18.6
+  }
+ ]
+}

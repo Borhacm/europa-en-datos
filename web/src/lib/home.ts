@@ -39,6 +39,7 @@ export interface HomeCard {
 }
 
 export const HOME_CARDS: HomeCard[] = [
+  { theme: "desigualdad", group: "vida", fig: "dsg2-reparto-renta", filter: { group: "B40" }, digits: 1, pct: true, label: { es: "de la renta total va al 40 % de la población con menos renta", en: "of total income goes to the 40% of the population with the lowest income" } },
   { theme: "salarios", group: "vida", fig: "slg1-salario-medio", eu: "DEU", missing: ["chn"], digits: 0, label: { es: "dólares de salario medio al año, en poder adquisitivo; no hay cifra de la UE en conjunto", en: "dollars a year in average wages, at purchasing power parity; there is no figure for the EU as a whole" } },
   { theme: "ia-digital", group: "tecnologia", fig: "g1-inversion-id", filter: { measure: "total" }, digits: 1, pct: true, label: { es: "del PIB en I+D", en: "of GDP spent on R&D" } },
   { theme: "agricultura", group: "tecnologia", fig: "agg1-empleo-agrario", digits: 1, pct: true, label: { es: "del empleo en el campo", en: "of employment in farming" } },

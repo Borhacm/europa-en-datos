@@ -1,0 +1,900 @@
+{
+ "id": "dse2-combinaciones",
+ "lens": "elige",
+ "theme": "desigualdad",
+ "title": {
+  "es": "La mitad de quienes están en riesgo de pobreza o exclusión en la UE solo tiene un problema: una renta baja",
+  "en": "Half of those at risk of poverty or exclusion in the EU have only one problem: low income"
+ },
+ "subtitle": {
+  "es": "Personas en riesgo de pobreza o exclusión social según su situación, en % del total, 2025. En la UE, solo renta baja: 50,6 %; dos o tres situaciones a la vez: 29,1 %",
+  "en": "People at risk of poverty or social exclusion by situation, as % of the total, 2025. In the EU, low income only: 50.6%; two or three situations at once: 29.1%"
+ },
+ "unit": {
+  "es": "% de las personas en riesgo",
+  "en": "% of people at risk"
+ },
+ "source": {
+  "name": "Eurostat",
+  "dataset": "ilc_pees01n",
+  "url": "https://ec.europa.eu/eurostat/databrowser/view/ilc_pees01n/default/table",
+  "license": "CC BY 4.0"
+ },
+ "notes": {
+  "es": [
+   "Reparte a las personas en riesgo de pobreza o exclusión social según cuál de las tres situaciones del indicador viven: renta por debajo del 60 % de la mediana de su país, carencia material y social severa (no poder pagar al menos 7 de 13 gastos básicos) o un hogar con muy baja intensidad de trabajo. Cada persona cuenta una vez.",
+   "«Dos o tres de estas situaciones» suma las cuatro combinaciones posibles. La renta baja se mide frente a la mediana de cada país; la carencia material, con la misma lista de gastos en todos. La parte de «solo carencia» más alta está en Rumanía (29 %), y la de «solo renta baja», en Croacia (78,8 %).",
+   "La intensidad de trabajo solo se calcula para los menores de 65 años. Los datos de renta se refieren al año anterior a la encuesta."
+  ],
+  "en": [
+   "It splits people at risk of poverty or social exclusion by which of the indicator's three situations they are in: income below 60% of their country's median, severe material and social deprivation (being unable to afford at least 7 of 13 basic items) or a household with very low work intensity. Each person is counted once.",
+   "«Two or three of these» adds up the four possible combinations. Low income is measured against each country's median; material deprivation, with the same list of items everywhere. The highest share of «deprivation only» is in Romania (29%), and of «low income only», in Croatia (78.8%).",
+   "Work intensity is only calculated for people under 65. Income data refer to the year before the survey."
+  ]
+ },
+ "retrieved": "2027-01-01",
+ "geos": {
+  "AUT": {
+   "es": "Austria",
+   "en": "Austria",
+   "eu": true,
+   "aggregate": false
+  },
+  "BEL": {
+   "es": "Bélgica",
+   "en": "Belgium",
+   "eu": true,
+   "aggregate": false
+  },
+  "BGR": {
+   "es": "Bulgaria",
+   "en": "Bulgaria",
+   "eu": true,
+   "aggregate": false
+  },
+  "CYP": {
+   "es": "Chipre",
+   "en": "Cyprus",
+   "eu": true,
+   "aggregate": false
+  },
+  "CZE": {
+   "es": "Chequia",
+   "en": "Czechia",
+   "eu": true,
+   "aggregate": false
+  },
+  "DEU": {
+   "es": "Alemania",
+   "en": "Germany",
+   "eu": true,
+   "aggregate": false
+  },
+  "DNK": {
+   "es": "Dinamarca",
+   "en": "Denmark",
+   "eu": true,
+   "aggregate": false
+  },
+  "ESP": {
+   "es": "España",
+   "en": "Spain",
+   "eu": true,
+   "aggregate": false
+  },
+  "EST": {
+   "es": "Estonia",
+   "en": "Estonia",
+   "eu": true,
+   "aggregate": false
+  },
+  "EU27": {
+   "es": "Unión Europea",
+   "en": "European Union",
+   "eu": true,
+   "aggregate": true
+  },
+  "FIN": {
+   "es": "Finlandia",
+   "en": "Finland",
+   "eu": true,
+   "aggregate": false
+  },
+  "FRA": {
+   "es": "Francia",
+   "en": "France",
+   "eu": true,
+   "aggregate": false
+  },
+  "GRC": {
+   "es": "Grecia",
+   "en": "Greece",
+   "eu": true,
+   "aggregate": false
+  },
+  "HRV": {
+   "es": "Croacia",
+   "en": "Croatia",
+   "eu": true,
+   "aggregate": false
+  },
+  "HUN": {
+   "es": "Hungría",
+   "en": "Hungary",
+   "eu": true,
+   "aggregate": false
+  },
+  "IRL": {
+   "es": "Irlanda",
+   "en": "Ireland",
+   "eu": true,
+   "aggregate": false
+  },
+  "ITA": {
+   "es": "Italia",
+   "en": "Italy",
+   "eu": true,
+   "aggregate": false
+  },
+  "LTU": {
+   "es": "Lituania",
+   "en": "Lithuania",
+   "eu": true,
+   "aggregate": false
+  },
+  "LUX": {
+   "es": "Luxemburgo",
+   "en": "Luxembourg",
+   "eu": true,
+   "aggregate": false
+  },
+  "LVA": {
+   "es": "Letonia",
+   "en": "Latvia",
+   "eu": true,
+   "aggregate": false
+  },
+  "MLT": {
+   "es": "Malta",
+   "en": "Malta",
+   "eu": true,
+   "aggregate": false
+  },
+  "NLD": {
+   "es": "Países Bajos",
+   "en": "Netherlands",
+   "eu": true,
+   "aggregate": false
+  },
+  "POL": {
+   "es": "Polonia",
+   "en": "Poland",
+   "eu": true,
+   "aggregate": false
+  },
+  "PRT": {
+   "es": "Portugal",
+   "en": "Portugal",
+   "eu": true,
+   "aggregate": false
+  },
+  "ROU": {
+   "es": "Rumanía",
+   "en": "Romania",
+   "eu": true,
+   "aggregate": false
+  },
+  "SVK": {
+   "es": "Eslovaquia",
+   "en": "Slovakia",
+   "eu": true,
+   "aggregate": false
+  },
+  "SVN": {
+   "es": "Eslovenia",
+   "en": "Slovenia",
+   "eu": true,
+   "aggregate": false
+  },
+  "SWE": {
+   "es": "Suecia",
+   "en": "Sweden",
+   "eu": true,
+   "aggregate": false
+  }
+ },
+ "dimensions": {
+  "reason": {
+   "ARP": {
+    "es": "Solo renta baja",
+    "en": "Low income only"
+   },
+   "SMSD": {
+    "es": "Solo carencia material y social severa",
+    "en": "Severe material and social deprivation only"
+   },
+   "LWI": {
+    "es": "Solo hogar con muy poco trabajo",
+    "en": "Very low work intensity only"
+   },
+   "MULTI": {
+    "es": "Dos o tres de estas situaciones",
+    "en": "Two or three of these"
+   }
+  }
+ },
+ "rows": [
+  {
+   "geo": "AUT",
+   "time": "2025",
+   "reason": "ARP",
+   "value": 64.2
+  },
+  {
+   "geo": "AUT",
+   "time": "2025",
+   "reason": "LWI",
+   "value": 7.8
+  },
+  {
+   "geo": "AUT",
+   "time": "2025",
+   "reason": "MULTI",
+   "value": 23.2
+  },
+  {
+   "geo": "AUT",
+   "time": "2025",
+   "reason": "SMSD",
+   "value": 4.8
+  },
+  {
+   "geo": "BEL",
+   "time": "2025",
+   "reason": "ARP",
+   "value": 33.4
+  },
+  {
+   "geo": "BEL",
+   "time": "2025",
+   "reason": "LWI",
+   "value": 19.2
+  },
+  {
+   "geo": "BEL",
+   "time": "2025",
+   "reason": "MULTI",
+   "value": 39.0
+  },
+  {
+   "geo": "BEL",
+   "time": "2025",
+   "reason": "SMSD",
+   "value": 8.4
+  },
+  {
+   "geo": "BGR",
+   "time": "2025",
+   "reason": "ARP",
+   "value": 40.6
+  },
+  {
+   "geo": "BGR",
+   "time": "2025",
+   "reason": "LWI",
+   "value": 3.3
+  },
+  {
+   "geo": "BGR",
+   "time": "2025",
+   "reason": "MULTI",
+   "value": 34.0
+  },
+  {
+   "geo": "BGR",
+   "time": "2025",
+   "reason": "SMSD",
+   "value": 22.0
+  },
+  {
+   "geo": "CYP",
+   "time": "2025",
+   "reason": "ARP",
+   "value": 70.7
+  },
+  {
+   "geo": "CYP",
+   "time": "2025",
+   "reason": "LWI",
+   "value": 9.6
+  },
+  {
+   "geo": "CYP",
+   "time": "2025",
+   "reason": "MULTI",
+   "value": 16.8
+  },
+  {
+   "geo": "CYP",
+   "time": "2025",
+   "reason": "SMSD",
+   "value": 3.0
+  },
+  {
+   "geo": "CZE",
+   "time": "2025",
+   "reason": "ARP",
+   "value": 54.4
+  },
+  {
+   "geo": "CZE",
+   "time": "2025",
+   "reason": "LWI",
+   "value": 8.9
+  },
+  {
+   "geo": "CZE",
+   "time": "2025",
+   "reason": "MULTI",
+   "value": 30.0
+  },
+  {
+   "geo": "CZE",
+   "time": "2025",
+   "reason": "SMSD",
+   "value": 6.7
+  },
+  {
+   "geo": "DEU",
+   "time": "2025",
+   "reason": "ARP",
+   "value": 45.8
+  },
+  {
+   "geo": "DEU",
+   "time": "2025",
+   "reason": "LWI",
+   "value": 10.3
+  },
+  {
+   "geo": "DEU",
+   "time": "2025",
+   "reason": "MULTI",
+   "value": 32.3
+  },
+  {
+   "geo": "DEU",
+   "time": "2025",
+   "reason": "SMSD",
+   "value": 11.6
+  },
+  {
+   "geo": "DNK",
+   "time": "2025",
+   "reason": "ARP",
+   "value": 43.7
+  },
+  {
+   "geo": "DNK",
+   "time": "2025",
+   "reason": "LWI",
+   "value": 17.9
+  },
+  {
+   "geo": "DNK",
+   "time": "2025",
+   "reason": "MULTI",
+   "value": 26.0
+  },
+  {
+   "geo": "DNK",
+   "time": "2025",
+   "reason": "SMSD",
+   "value": 12.4
+  },
+  {
+   "geo": "ESP",
+   "time": "2025",
+   "reason": "ARP",
+   "value": 51.3
+  },
+  {
+   "geo": "ESP",
+   "time": "2025",
+   "reason": "LWI",
+   "value": 7.5
+  },
+  {
+   "geo": "ESP",
+   "time": "2025",
+   "reason": "MULTI",
+   "value": 25.7
+  },
+  {
+   "geo": "ESP",
+   "time": "2025",
+   "reason": "SMSD",
+   "value": 15.6
+  },
+  {
+   "geo": "EST",
+   "time": "2025",
+   "reason": "ARP",
+   "value": 67.5
+  },
+  {
+   "geo": "EST",
+   "time": "2025",
+   "reason": "LWI",
+   "value": 4.4
+  },
+  {
+   "geo": "EST",
+   "time": "2025",
+   "reason": "MULTI",
+   "value": 22.7
+  },
+  {
+   "geo": "EST",
+   "time": "2025",
+   "reason": "SMSD",
+   "value": 5.4
+  },
+  {
+   "geo": "EU27",
+   "time": "2025",
+   "reason": "ARP",
+   "value": 50.6
+  },
+  {
+   "geo": "EU27",
+   "time": "2025",
+   "reason": "LWI",
+   "value": 7.8
+  },
+  {
+   "geo": "EU27",
+   "time": "2025",
+   "reason": "MULTI",
+   "value": 29.1
+  },
+  {
+   "geo": "EU27",
+   "time": "2025",
+   "reason": "SMSD",
+   "value": 12.4
+  },
+  {
+   "geo": "FIN",
+   "time": "2025",
+   "reason": "ARP",
+   "value": 46.0
+  },
+  {
+   "geo": "FIN",
+   "time": "2025",
+   "reason": "LWI",
+   "value": 11.2
+  },
+  {
+   "geo": "FIN",
+   "time": "2025",
+   "reason": "MULTI",
+   "value": 33.9
+  },
+  {
+   "geo": "FIN",
+   "time": "2025",
+   "reason": "SMSD",
+   "value": 8.9
+  },
+  {
+   "geo": "FRA",
+   "time": "2025",
+   "reason": "ARP",
+   "value": 46.6
+  },
+  {
+   "geo": "FRA",
+   "time": "2025",
+   "reason": "LWI",
+   "value": 7.2
+  },
+  {
+   "geo": "FRA",
+   "time": "2025",
+   "reason": "MULTI",
+   "value": 33.7
+  },
+  {
+   "geo": "FRA",
+   "time": "2025",
+   "reason": "SMSD",
+   "value": 12.5
+  },
+  {
+   "geo": "GRC",
+   "time": "2025",
+   "reason": "ARP",
+   "value": 37.5
+  },
+  {
+   "geo": "GRC",
+   "time": "2025",
+   "reason": "LWI",
+   "value": 4.4
+  },
+  {
+   "geo": "GRC",
+   "time": "2025",
+   "reason": "MULTI",
+   "value": 34.8
+  },
+  {
+   "geo": "GRC",
+   "time": "2025",
+   "reason": "SMSD",
+   "value": 23.3
+  },
+  {
+   "geo": "HRV",
+   "time": "2025",
+   "reason": "ARP",
+   "value": 78.8
+  },
+  {
+   "geo": "HRV",
+   "time": "2025",
+   "reason": "LWI",
+   "value": 3.9
+  },
+  {
+   "geo": "HRV",
+   "time": "2025",
+   "reason": "MULTI",
+   "value": 15.6
+  },
+  {
+   "geo": "HRV",
+   "time": "2025",
+   "reason": "SMSD",
+   "value": 1.8
+  },
+  {
+   "geo": "HUN",
+   "time": "2025",
+   "reason": "ARP",
+   "value": 47.2
+  },
+  {
+   "geo": "HUN",
+   "time": "2025",
+   "reason": "LWI",
+   "value": 3.9
+  },
+  {
+   "geo": "HUN",
+   "time": "2025",
+   "reason": "MULTI",
+   "value": 25.9
+  },
+  {
+   "geo": "HUN",
+   "time": "2025",
+   "reason": "SMSD",
+   "value": 22.9
+  },
+  {
+   "geo": "IRL",
+   "time": "2025",
+   "reason": "ARP",
+   "value": 46.5
+  },
+  {
+   "geo": "IRL",
+   "time": "2025",
+   "reason": "LWI",
+   "value": 14.5
+  },
+  {
+   "geo": "IRL",
+   "time": "2025",
+   "reason": "MULTI",
+   "value": 28.7
+  },
+  {
+   "geo": "IRL",
+   "time": "2025",
+   "reason": "SMSD",
+   "value": 10.3
+  },
+  {
+   "geo": "ITA",
+   "time": "2025",
+   "reason": "ARP",
+   "value": 58.0
+  },
+  {
+   "geo": "ITA",
+   "time": "2025",
+   "reason": "LWI",
+   "value": 7.7
+  },
+  {
+   "geo": "ITA",
+   "time": "2025",
+   "reason": "MULTI",
+   "value": 26.0
+  },
+  {
+   "geo": "ITA",
+   "time": "2025",
+   "reason": "SMSD",
+   "value": 8.3
+  },
+  {
+   "geo": "LTU",
+   "time": "2025",
+   "reason": "ARP",
+   "value": 54.1
+  },
+  {
+   "geo": "LTU",
+   "time": "2025",
+   "reason": "LWI",
+   "value": 6.6
+  },
+  {
+   "geo": "LTU",
+   "time": "2025",
+   "reason": "MULTI",
+   "value": 33.0
+  },
+  {
+   "geo": "LTU",
+   "time": "2025",
+   "reason": "SMSD",
+   "value": 6.3
+  },
+  {
+   "geo": "LUX",
+   "time": "2025",
+   "reason": "ARP",
+   "value": 63.1
+  },
+  {
+   "geo": "LUX",
+   "time": "2025",
+   "reason": "LWI",
+   "value": 9.8
+  },
+  {
+   "geo": "LUX",
+   "time": "2025",
+   "reason": "MULTI",
+   "value": 18.0
+  },
+  {
+   "geo": "LUX",
+   "time": "2025",
+   "reason": "SMSD",
+   "value": 9.0
+  },
+  {
+   "geo": "LVA",
+   "time": "2025",
+   "reason": "ARP",
+   "value": 65.5
+  },
+  {
+   "geo": "LVA",
+   "time": "2025",
+   "reason": "LWI",
+   "value": 4.0
+  },
+  {
+   "geo": "LVA",
+   "time": "2025",
+   "reason": "MULTI",
+   "value": 23.7
+  },
+  {
+   "geo": "LVA",
+   "time": "2025",
+   "reason": "SMSD",
+   "value": 6.8
+  },
+  {
+   "geo": "MLT",
+   "time": "2025",
+   "reason": "ARP",
+   "value": 66.1
+  },
+  {
+   "geo": "MLT",
+   "time": "2025",
+   "reason": "LWI",
+   "value": 2.8
+  },
+  {
+   "geo": "MLT",
+   "time": "2025",
+   "reason": "MULTI",
+   "value": 21.1
+  },
+  {
+   "geo": "MLT",
+   "time": "2025",
+   "reason": "SMSD",
+   "value": 10.1
+  },
+  {
+   "geo": "NLD",
+   "time": "2025",
+   "reason": "ARP",
+   "value": 56.6
+  },
+  {
+   "geo": "NLD",
+   "time": "2025",
+   "reason": "LWI",
+   "value": 8.1
+  },
+  {
+   "geo": "NLD",
+   "time": "2025",
+   "reason": "MULTI",
+   "value": 29.9
+  },
+  {
+   "geo": "NLD",
+   "time": "2025",
+   "reason": "SMSD",
+   "value": 5.4
+  },
+  {
+   "geo": "POL",
+   "time": "2025",
+   "reason": "ARP",
+   "value": 71.8
+  },
+  {
+   "geo": "POL",
+   "time": "2025",
+   "reason": "LWI",
+   "value": 7.0
+  },
+  {
+   "geo": "POL",
+   "time": "2025",
+   "reason": "MULTI",
+   "value": 17.1
+  },
+  {
+   "geo": "POL",
+   "time": "2025",
+   "reason": "SMSD",
+   "value": 4.1
+  },
+  {
+   "geo": "PRT",
+   "time": "2025",
+   "reason": "ARP",
+   "value": 62.4
+  },
+  {
+   "geo": "PRT",
+   "time": "2025",
+   "reason": "LWI",
+   "value": 6.5
+  },
+  {
+   "geo": "PRT",
+   "time": "2025",
+   "reason": "MULTI",
+   "value": 21.4
+  },
+  {
+   "geo": "PRT",
+   "time": "2025",
+   "reason": "SMSD",
+   "value": 9.7
+  },
+  {
+   "geo": "ROU",
+   "time": "2025",
+   "reason": "ARP",
+   "value": 32.2
+  },
+  {
+   "geo": "ROU",
+   "time": "2025",
+   "reason": "LWI",
+   "value": 3.1
+  },
+  {
+   "geo": "ROU",
+   "time": "2025",
+   "reason": "MULTI",
+   "value": 35.6
+  },
+  {
+   "geo": "ROU",
+   "time": "2025",
+   "reason": "SMSD",
+   "value": 29.0
+  },
+  {
+   "geo": "SVK",
+   "time": "2025",
+   "reason": "ARP",
+   "value": 48.9
+  },
+  {
+   "geo": "SVK",
+   "time": "2025",
+   "reason": "LWI",
+   "value": 3.0
+  },
+  {
+   "geo": "SVK",
+   "time": "2025",
+   "reason": "MULTI",
+   "value": 24.8
+  },
+  {
+   "geo": "SVK",
+   "time": "2025",
+   "reason": "SMSD",
+   "value": 23.2
+  },
+  {
+   "geo": "SVN",
+   "time": "2025",
+   "reason": "ARP",
+   "value": 73.8
+  },
+  {
+   "geo": "SVN",
+   "time": "2025",
+   "reason": "LWI",
+   "value": 3.7
+  },
+  {
+   "geo": "SVN",
+   "time": "2025",
+   "reason": "MULTI",
+   "value": 18.5
+  },
+  {
+   "geo": "SVN",
+   "time": "2025",
+   "reason": "SMSD",
+   "value": 4.0
+  },
+  {
+   "geo": "SWE",
+   "time": "2025",
+   "reason": "ARP",
+   "value": 55.2
+  },
+  {
+   "geo": "SWE",
+   "time": "2025",
+   "reason": "LWI",
+   "value": 5.3
+  },
+  {
+   "geo": "SWE",
+   "time": "2025",
+   "reason": "MULTI",
+   "value": 30.5
+  },
+  {
+   "geo": "SWE",
+   "time": "2025",
+   "reason": "SMSD",
+   "value": 9.0
+  }
+ ]
+}

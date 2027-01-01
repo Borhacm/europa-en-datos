@@ -1,0 +1,305 @@
+{
+ "id": "dsg1-gini-bloques",
+ "lens": "gigantes",
+ "theme": "desigualdad",
+ "title": {
+  "es": "La renta se reparte de forma más desigual en EE. UU. (Gini de 41,8) y China (36) que en la UE (29,2)",
+  "en": "Income is shared out more unequally in the US (Gini of 41.8) and China (36) than in the EU (29.2)"
+ },
+ "subtitle": {
+  "es": "Índice de Gini de la renta disponible, de 0 (todos igual) a 100 (uno lo tiene todo), 2010-2025. Último año: UE, 2025; EE. UU., 2024; China, 2022",
+  "en": "Gini index of disposable income, from 0 (everyone equal) to 100 (one person has everything), 2010-2025. Latest year: EU, 2025; US, 2024; China, 2022"
+ },
+ "unit": {
+  "es": "índice de Gini (0-100)",
+  "en": "Gini index (0-100)"
+ },
+ "source": {
+  "name": "Eurostat",
+  "dataset": "ilc_di12",
+  "url": "https://ec.europa.eu/eurostat/databrowser/view/ilc_di12/default/table",
+  "license": "CC BY 4.0",
+  "also": [
+   {
+    "name": "Banco Mundial, Índice de Gini (Plataforma de Pobreza y Desigualdad)",
+    "dataset": "SI.POV.GINI",
+    "url": "https://data.worldbank.org/indicator/SI.POV.GINI",
+    "license": "CC BY 4.0"
+   }
+  ]
+ },
+ "notes": {
+  "es": [
+   "Mide cómo se reparte la renta entre los hogares: 0 si todos tuvieran la misma y 100 si una sola persona lo tuviera todo. La UE, con la encuesta europea de ingresos y condiciones de vida (EU-SILC) y la renta disponible equivalente (ajustada por el tamaño del hogar); EE. UU. y China, con el Banco Mundial.",
+   "Las fuentes no son idénticas. El Banco Mundial mide la renta o el consumo por persona, sin ajustar por el tamaño del hogar, según la encuesta de cada país. Para Alemania en 2022, da un Gini de 33,7, frente al 29 de Eurostat: la distancia entre la UE y EE. UU. puede ser algo menor de lo que sugiere el gráfico, pero no desaparece.",
+   "La serie de China del Banco Mundial acaba en 2022 y no tiene todos los años. EE. UU. no baja de 39,7 en toda la serie."
+  ],
+  "en": [
+   "It measures how income is shared among households: 0 if everyone had the same and 100 if a single person had everything. The EU, with the EU survey on income and living conditions (EU-SILC) and equivalised disposable income (adjusted for household size); the US and China, with the World Bank.",
+   "The sources are not identical. The World Bank measures income or consumption per person, not adjusted for household size, depending on each country's survey. For Germany in 2022, it gives a Gini of 33.7, against 29 from Eurostat: the gap between the EU and the US may be somewhat smaller than the chart suggests, but it does not disappear.",
+   "The World Bank series for China ends in 2022 and does not cover every year. The US never falls below 39.7 in the whole series."
+  ]
+ },
+ "retrieved": "2027-01-01",
+ "geos": {
+  "CHN": {
+   "es": "China",
+   "en": "China",
+   "eu": false,
+   "aggregate": false
+  },
+  "EU27": {
+   "es": "Unión Europea",
+   "en": "European Union",
+   "eu": true,
+   "aggregate": true
+  },
+  "USA": {
+   "es": "Estados Unidos",
+   "en": "United States",
+   "eu": false,
+   "aggregate": false
+  }
+ },
+ "last": {
+  "EU27": {
+   "time": "2025",
+   "value": 29.2
+  },
+  "USA": {
+   "time": "2024",
+   "value": 41.8
+  },
+  "CHN": {
+   "time": "2022",
+   "value": 36
+  }
+ },
+ "deu_check": {
+  "time": "2022",
+  "worldbank": 33.7,
+  "eurostat": 29.0
+ },
+ "rows": [
+  {
+   "geo": "CHN",
+   "time": "2010",
+   "value": 43.7
+  },
+  {
+   "geo": "CHN",
+   "time": "2011",
+   "value": 42.3
+  },
+  {
+   "geo": "CHN",
+   "time": "2012",
+   "value": 42.1
+  },
+  {
+   "geo": "CHN",
+   "time": "2013",
+   "value": 39.7
+  },
+  {
+   "geo": "CHN",
+   "time": "2014",
+   "value": 39.2
+  },
+  {
+   "geo": "CHN",
+   "time": "2015",
+   "value": 38.6
+  },
+  {
+   "geo": "CHN",
+   "time": "2016",
+   "value": 38.5
+  },
+  {
+   "geo": "CHN",
+   "time": "2017",
+   "value": 39
+  },
+  {
+   "geo": "CHN",
+   "time": "2018",
+   "value": 38.5
+  },
+  {
+   "geo": "CHN",
+   "time": "2019",
+   "value": 38.2
+  },
+  {
+   "geo": "CHN",
+   "time": "2020",
+   "value": 37.1
+  },
+  {
+   "geo": "CHN",
+   "time": "2021",
+   "value": 35.8
+  },
+  {
+   "geo": "CHN",
+   "time": "2022",
+   "value": 36
+  },
+  {
+   "geo": "EU27",
+   "time": "2010",
+   "value": 30.2
+  },
+  {
+   "geo": "EU27",
+   "time": "2011",
+   "value": 30.5
+  },
+  {
+   "geo": "EU27",
+   "time": "2012",
+   "value": 30.4
+  },
+  {
+   "geo": "EU27",
+   "time": "2013",
+   "value": 30.6
+  },
+  {
+   "geo": "EU27",
+   "time": "2014",
+   "value": 30.9
+  },
+  {
+   "geo": "EU27",
+   "time": "2015",
+   "value": 30.8
+  },
+  {
+   "geo": "EU27",
+   "time": "2016",
+   "value": 30.6
+  },
+  {
+   "geo": "EU27",
+   "time": "2017",
+   "value": 30.3
+  },
+  {
+   "geo": "EU27",
+   "time": "2018",
+   "value": 30.4
+  },
+  {
+   "geo": "EU27",
+   "time": "2019",
+   "value": 30.1
+  },
+  {
+   "geo": "EU27",
+   "time": "2020",
+   "value": 30.0
+  },
+  {
+   "geo": "EU27",
+   "time": "2021",
+   "value": 30.2
+  },
+  {
+   "geo": "EU27",
+   "time": "2022",
+   "value": 29.6
+  },
+  {
+   "geo": "EU27",
+   "time": "2023",
+   "value": 29.6
+  },
+  {
+   "geo": "EU27",
+   "time": "2024",
+   "value": 29.4
+  },
+  {
+   "geo": "EU27",
+   "time": "2025",
+   "value": 29.2
+  },
+  {
+   "geo": "USA",
+   "time": "2010",
+   "value": 40.2
+  },
+  {
+   "geo": "USA",
+   "time": "2011",
+   "value": 41.2
+  },
+  {
+   "geo": "USA",
+   "time": "2012",
+   "value": 41.2
+  },
+  {
+   "geo": "USA",
+   "time": "2013",
+   "value": 40.9
+  },
+  {
+   "geo": "USA",
+   "time": "2014",
+   "value": 41.7
+  },
+  {
+   "geo": "USA",
+   "time": "2015",
+   "value": 41.5
+  },
+  {
+   "geo": "USA",
+   "time": "2016",
+   "value": 41.3
+  },
+  {
+   "geo": "USA",
+   "time": "2017",
+   "value": 41.4
+  },
+  {
+   "geo": "USA",
+   "time": "2018",
+   "value": 41.8
+  },
+  {
+   "geo": "USA",
+   "time": "2019",
+   "value": 41.9
+  },
+  {
+   "geo": "USA",
+   "time": "2020",
+   "value": 40
+  },
+  {
+   "geo": "USA",
+   "time": "2021",
+   "value": 39.7
+  },
+  {
+   "geo": "USA",
+   "time": "2022",
+   "value": 41.7
+  },
+  {
+   "geo": "USA",
+   "time": "2023",
+   "value": 41.8
+  },
+  {
+   "geo": "USA",
+   "time": "2024",
+   "value": 41.8
+  }
+ ]
+}
