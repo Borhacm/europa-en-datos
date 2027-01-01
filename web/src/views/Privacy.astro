@@ -2,6 +2,7 @@
 // Política de privacidad. Si cambia lo que se mide (scripts/analytics.ts), las cookies (Consent.astro) o los servicios externos, cambia aquí.
 import Base from "../layouts/Base.astro";
 import { UMAMI_ID } from "../lib/umami";
+import { formUrl } from "../lib/newsletter";
 import { formatDate, paths, type Lang } from "../lib/i18n";
 
 interface Props { lang: Lang }
@@ -21,7 +22,7 @@ const copy = {
     sections: [
       ["Quién es responsable", [
         `El responsable es Borja Calvo, titular del proyecto ${a("https://bocal.online", "Bocal")}, del que forma parte Europa en datos. Para cualquier duda sobre tus datos, escribe a ${mail}.`,
-        `La web no tiene registro ni formularios de contacto, no muestra publicidad y no vende datos.`,
+        `La web no tiene cuentas de usuario ni formularios de contacto, no muestra publicidad y no vende datos.`,
       ]],
       ["Medición de uso", [
         "Usamos Google Analytics para saber qué se lee y qué funciona. Registra las páginas vistas, las búsquedas, los gráficos, tablas y descargas que se usan, el país que eliges, las predicciones que envías, los enlaces que sigues, los errores y la velocidad de la web.",
@@ -31,6 +32,10 @@ const copy = {
         "Además contamos las visitas con Umami, que no pone cookies ni guarda nada en tu navegador. Funciona también si rechazas las cookies, y solo lo usamos para saber cuánta gente entra y qué se consulta. Los datos se guardan en la Unión Europea.",
         "Registra la página, la web de la que vienes, el país o la ciudad aproximados, el navegador, el tipo de dispositivo y lo que usas en la web: gráficos, tablas, descargas, predicciones y el país que eliges. No le enviamos lo que escribes en el buscador.",
         `Para no contar dos veces a la misma persona, Umami calcula un código a partir de tu dirección IP y tu navegador, que cambia cada mes. La IP no se guarda con las estadísticas, aunque puede quedar en los registros técnicos y de seguridad del servicio. Más información: ${a("https://umami.is/privacy", "privacidad de Umami")}.`,
+      ]]] : []),
+      ...(formUrl("es") ? [["Correo semanal", [
+        "Si te suscribes, guardamos tu dirección de correo para enviarte las piezas nuevas, con tu consentimiento, y para nada más. Tienes que confirmar la suscripción desde tu correo. Puedes darte de baja desde cualquier envío.",
+        `La lista y los envíos los gestiona Brevo por encargo nuestro: ${a("https://www.brevo.com/es/legal/privacypolicy/", "privacidad de Brevo")}. Google Analytics y Umami registran que alguien se ha suscrito, nunca la dirección.`,
       ]]] : []),
       ["Cookies y datos en tu navegador", [
         "<strong>bocalma_consent</strong>: recuerda si has aceptado o rechazado las cookies. Dura 180 días y vale para todas las webs de bocal.online.",
@@ -63,6 +68,10 @@ const copy = {
         "We also count visits with Umami, which sets no cookies and stores nothing in your browser. It works even if you reject cookies, and we only use it to know how many people visit and what they look at. The data is stored in the European Union.",
         "It records the page, the site you come from, your approximate country or city, your browser, your type of device and what you use on the site: charts, tables, downloads, predictions and the country you choose. We do not send it what you type in the search box.",
         `To avoid counting the same person twice, Umami works out a code from your IP address and your browser, which changes every month. The IP address is not stored with the statistics, although it may remain in the service's technical and security logs. More information: ${a("https://umami.is/privacy", "Umami privacy")}.`,
+      ]]] : []),
+      ...(formUrl("en") ? [["Weekly email", [
+        "If you subscribe, we store your email address to send you new pieces, with your consent, and for nothing else. You have to confirm the subscription from your inbox. You can unsubscribe from any issue.",
+        `Brevo manages the list and the sending on our behalf: ${a("https://www.brevo.com/legal/privacypolicy/", "Brevo privacy")}. Google Analytics and Umami record that someone has subscribed, never the address.`,
       ]]] : []),
       ["Cookies and data in your browser", [
         "<strong>bocalma_consent</strong>: remembers whether you accepted or rejected cookies. It lasts 180 days and applies to every bocal.online site.",

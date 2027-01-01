@@ -18,6 +18,8 @@
 //   home_click        clic en un enlace interno de la portada (location: bloque, link_path)
 //   search            búsqueda terminada (search_term, results_count); search_no_results si no hay nada
 //   search_click      abre un resultado (search_term, link_path, position)
+//   newsletter_submit  envía el alta en el correo semanal (location: home, theme o note). Nunca lleva la dirección
+//   newsletter_signup  suscripción confirmada desde el correo (página a la que devuelve Brevo)
 //   menu_open         abre el menú en pantallas estrechas
 //   language_switch   cambia de idioma (language)
 //   consent_choice    responde al aviso de cookies (choice)
@@ -91,6 +93,13 @@ document.addEventListener("change", (e) => {
   if (sel.matches?.("select[data-indicator]")) send("region_indicator", { indicator: text });
   if (sel.matches?.("select[data-other]")) send("region_compare", { region: text });
 });
+
+// Correo semanal: el envío lleva fuera de la página; la confirmación llega desde el enlace del correo
+document.addEventListener("submit", (e) => {
+  const place = (e.target as HTMLElement).dataset.signup;
+  if (place) send("newsletter_submit", { location: place });
+});
+if (document.querySelector("[data-newsletter-step=confirmed]")) send("newsletter_signup");
 
 // Gráfico visto. En pantallas bajas un gráfico puede no caber: también vale que ocupe media pantalla
 const timers = new Map<Element, number>();
