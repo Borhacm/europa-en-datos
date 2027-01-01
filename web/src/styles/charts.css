@@ -3,6 +3,14 @@
 
 .tip-row.strong .v { font-weight: 800; }
 
+/* Año que avanza con las líneas */
+.year-cursor text { fill: var(--brand-ink); font-family: var(--font-semi); font-weight: 700; font-size: 13px; paint-order: stroke; stroke: var(--paper); stroke-width: 4px; }
+
+/* Leyenda y «Reproducir» en la misma fila; las fechas clave, debajo */
+.legend-row { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 0.5rem 1.5rem; }
+.legend-row > .legend { flex: 1 1 0; min-width: min(14rem, 60%); }
+.legend-row > .event-list { order: 2; flex: 1 0 100%; margin-top: 0; }
+
 /* Añadido en main tras la adopción del DS (anotaciones, predicción del lector, pestañas y mapa de los rankings). */
 .annotation-label { fill: var(--ink); font-size: 13px; font-weight: 600; paint-order: stroke; stroke: var(--paper); stroke-width: 4px; stroke-linejoin: round; }
 .seg button[aria-selected="true"] { background: var(--ink); color: var(--paper); }

@@ -1,0 +1,193 @@
+{
+ "id": "dse1-objetivo-2030",
+ "lens": "elige",
+ "theme": "desigualdad",
+ "title": {
+  "es": "Desde 2019, la UE ha reducido en 2,8 millones las personas en riesgo de pobreza o exclusión; el objetivo es 15",
+  "en": "Since 2019, the EU has cut the number of people at risk of poverty or exclusion by 2.8 million; the goal is 15"
+ },
+ "subtitle": {
+  "es": "Personas en riesgo de pobreza o exclusión social en la UE, en millones, 2015-2025. Menores de 18 años: 19,1 millones en 2019 y 19,3 en 2025; el objetivo es reducirlos en 5",
+  "en": "People at risk of poverty or social exclusion in the EU, in millions, 2015-2025. Under-18s: 19.1 million in 2019 and 19.3 in 2025; the goal is to cut them by 5"
+ },
+ "unit": {
+  "es": "millones de personas",
+  "en": "million people"
+ },
+ "source": {
+  "name": "Eurostat",
+  "dataset": "ilc_pecs01",
+  "url": "https://ec.europa.eu/eurostat/databrowser/view/ilc_pecs01/default/table",
+  "license": "CC BY 4.0"
+ },
+ "notes": {
+  "es": [
+   "Personas que están en al menos una de estas tres situaciones: renta por debajo del 60 % de la mediana de su país, carencia material y social severa, o vivir en un hogar con muy baja intensidad de trabajo. Es el indicador con el que la UE sigue su objetivo para 2030.",
+   "El objetivo es reducir la cifra de 2019 en al menos 15 millones, 5 de ellos menores: llegar a unos 80,5 millones en total y a 14,1 millones de menores en 2030. Con los datos de 2025, se ha recorrido un 19 % del camino en el total, y el número de menores es 0,2 millones mayor que en 2019.",
+   "El Plan de Acción de 2021 hablaba de unos 91 millones en 2019, con los datos de entonces; la serie actual de Eurostat da 95,5 millones para ese año. Eurostat marca como estimados los totales de la UE de 2022 a 2024, y algunos países tienen rupturas de serie."
+  ],
+  "en": [
+   "People in at least one of three situations: income below 60% of their country's median, severe material and social deprivation, or living in a household with very low work intensity. It is the indicator the EU uses to track its 2030 target.",
+   "The target is to cut the 2019 figure by at least 15 million, 5 million of them children: to reach about 80.5 million in total and 14.1 million children in 2030. On 2025 data, 19% of the way has been covered for the total, and the number of children is 0.2 million higher than in 2019.",
+   "The 2021 Action Plan spoke of about 91 million in 2019, on the data available then; Eurostat's current series gives 95.5 million for that year. Eurostat flags the EU totals for 2022 to 2024 as estimates, and some countries have breaks in series."
+  ]
+ },
+ "retrieved": "2027-01-01",
+ "geos": {
+  "EU27": {
+   "es": "Unión Europea",
+   "en": "European Union",
+   "eu": true,
+   "aggregate": true
+  }
+ },
+ "dimensions": {
+  "series": {
+   "TOTAL": {
+    "es": "Total",
+    "en": "Total"
+   },
+   "Y_LT18": {
+    "es": "Menores",
+    "en": "Children"
+   }
+  }
+ },
+ "reduction_m": 2.8,
+ "children_change_m": 0.2,
+ "progress_pct": 19,
+ "rows": [
+  {
+   "geo": "EU27",
+   "time": "2015",
+   "series": "TOTAL",
+   "value": 104.9
+  },
+  {
+   "geo": "EU27",
+   "time": "2016",
+   "series": "TOTAL",
+   "value": 103.6
+  },
+  {
+   "geo": "EU27",
+   "time": "2017",
+   "series": "TOTAL",
+   "value": 98.1
+  },
+  {
+   "geo": "EU27",
+   "time": "2018",
+   "series": "TOTAL",
+   "value": 95.1
+  },
+  {
+   "geo": "EU27",
+   "time": "2019",
+   "series": "TOTAL",
+   "value": 95.5
+  },
+  {
+   "geo": "EU27",
+   "time": "2020",
+   "series": "TOTAL",
+   "value": 94.5
+  },
+  {
+   "geo": "EU27",
+   "time": "2021",
+   "series": "TOTAL",
+   "value": 95.4
+  },
+  {
+   "geo": "EU27",
+   "time": "2022",
+   "series": "TOTAL",
+   "value": 94.6
+  },
+  {
+   "geo": "EU27",
+   "time": "2023",
+   "series": "TOTAL",
+   "value": 93.7
+  },
+  {
+   "geo": "EU27",
+   "time": "2024",
+   "series": "TOTAL",
+   "value": 92.6
+  },
+  {
+   "geo": "EU27",
+   "time": "2025",
+   "series": "TOTAL",
+   "value": 92.7
+  },
+  {
+   "geo": "EU27",
+   "time": "2015",
+   "series": "Y_LT18",
+   "value": 22.2
+  },
+  {
+   "geo": "EU27",
+   "time": "2016",
+   "series": "Y_LT18",
+   "value": 22.1
+  },
+  {
+   "geo": "EU27",
+   "time": "2017",
+   "series": "Y_LT18",
+   "value": 20.4
+  },
+  {
+   "geo": "EU27",
+   "time": "2018",
+   "series": "Y_LT18",
+   "value": 19.3
+  },
+  {
+   "geo": "EU27",
+   "time": "2019",
+   "series": "Y_LT18",
+   "value": 19.1
+  },
+  {
+   "geo": "EU27",
+   "time": "2020",
+   "series": "Y_LT18",
+   "value": 19.5
+  },
+  {
+   "geo": "EU27",
+   "time": "2021",
+   "series": "Y_LT18",
+   "value": 19.7
+  },
+  {
+   "geo": "EU27",
+   "time": "2022",
+   "series": "Y_LT18",
+   "value": 19.8
+  },
+  {
+   "geo": "EU27",
+   "time": "2023",
+   "series": "Y_LT18",
+   "value": 19.7
+  },
+  {
+   "geo": "EU27",
+   "time": "2024",
+   "series": "Y_LT18",
+   "value": 19.4
+  },
+  {
+   "geo": "EU27",
+   "time": "2025",
+   "series": "Y_LT18",
+   "value": 19.3
+  }
+ ]
+}

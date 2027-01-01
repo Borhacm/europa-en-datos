@@ -1,0 +1,114 @@
+{
+ "id": "dsg2-reparto-renta",
+ "lens": "gigantes",
+ "theme": "desigualdad",
+ "title": {
+  "es": "En la UE, el 40 % con menos renta recibe el 21,9 % del total; en EE. UU., el 15,1 %",
+  "en": "In the EU, the bottom 40% receive 21.9% of all income; in the US, 15.1%"
+ },
+ "subtitle": {
+  "es": "Parte de la renta total que recibe el 40 % de la población con menos renta y el 10 % con más, en %. UE, 2025; EE. UU., 2024; China, 2022. El 10 % con más renta: UE, 23,2 %; EE. UU., 30,7 %",
+  "en": "Share of total income received by the 40% of the population with the lowest income and by the top 10%, in %. EU, 2025; US, 2024; China, 2022. Top 10%: EU, 23.2%; US, 30.7%"
+ },
+ "unit": {
+  "es": "% de la renta total",
+  "en": "% of total income"
+ },
+ "source": {
+  "name": "Eurostat",
+  "dataset": "ilc_di01",
+  "url": "https://ec.europa.eu/eurostat/databrowser/view/ilc_di01/default/table",
+  "license": "CC BY 4.0",
+  "also": [
+   {
+    "name": "Banco Mundial, Reparto de la renta por deciles y quintiles (SI.DST.10TH.10, SI.DST.FRST.20 y SI.DST.02ND.20)",
+    "dataset": "SI.DST.10TH.10",
+    "url": "https://data.worldbank.org/indicator/SI.DST.10TH.10",
+    "license": "CC BY 4.0"
+   }
+  ]
+ },
+ "notes": {
+  "es": [
+   "Qué parte de toda la renta de los hogares recibe cada grupo de población, ordenada de menos a más renta. El 40 % con menos renta es la suma de los dos quintiles inferiores; el 10 % con más renta, el decil superior.",
+   "La UE, con Eurostat (renta disponible equivalente, EU-SILC); EE. UU. y China, con el Banco Mundial, que usa la renta o el consumo por persona según la encuesta. Por eso las cifras de los tres bloques son orientativas y no se deben restar entre sí con decimales.",
+   "Son rentas declaradas en encuestas, después de impuestos directos y prestaciones en efectivo. No incluyen las rentas del capital que no se reparten ni los servicios públicos gratuitos, y las encuestas recogen mal las rentas más altas."
+  ],
+  "en": [
+   "What share of all household income each population group receives, ranked from lowest to highest income. The bottom 40% is the sum of the two lowest quintiles; the top 10%, the top decile.",
+   "The EU, from Eurostat (equivalised disposable income, EU-SILC); the US and China, from the World Bank, which uses income or consumption per person depending on the survey. So the figures for the three blocs are indicative and should not be subtracted from each other to the decimal.",
+   "These are incomes reported in surveys, after direct taxes and cash benefits. They do not include undistributed capital income or free public services, and surveys capture top incomes poorly."
+  ]
+ },
+ "retrieved": "2027-01-01",
+ "geos": {
+  "CHN": {
+   "es": "China",
+   "en": "China",
+   "eu": false,
+   "aggregate": false
+  },
+  "EU27": {
+   "es": "Unión Europea",
+   "en": "European Union",
+   "eu": true,
+   "aggregate": true
+  },
+  "USA": {
+   "es": "Estados Unidos",
+   "en": "United States",
+   "eu": false,
+   "aggregate": false
+  }
+ },
+ "dimensions": {
+  "group": {
+   "B40": {
+    "es": "El 40 % con menos renta",
+    "en": "The bottom 40%"
+   },
+   "T10": {
+    "es": "El 10 % con más renta",
+    "en": "The top 10%"
+   }
+  }
+ },
+ "rows": [
+  {
+   "geo": "CHN",
+   "time": "2022",
+   "group": "B40",
+   "value": 18.7
+  },
+  {
+   "geo": "CHN",
+   "time": "2022",
+   "group": "T10",
+   "value": 28.4
+  },
+  {
+   "geo": "EU27",
+   "time": "2025",
+   "group": "B40",
+   "value": 21.9
+  },
+  {
+   "geo": "EU27",
+   "time": "2025",
+   "group": "T10",
+   "value": 23.2
+  },
+  {
+   "geo": "USA",
+   "time": "2024",
+   "group": "B40",
+   "value": 15.1
+  },
+  {
+   "geo": "USA",
+   "time": "2024",
+   "group": "T10",
+   "value": 30.7
+  }
+ ]
+}

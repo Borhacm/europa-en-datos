@@ -4,6 +4,7 @@ import { interpolateLab } from "d3-interpolate";
 import { feature } from "topojson-client";
 import type { Topology, GeometryCollection } from "topojson-specification";
 import { svg, cssVar, nf, geoName, tooltip, tipRow, niceTicks, type RenderContext } from "./core";
+import { clamp01 } from "./motion";
 
 type Feat = GeoJSON.Feature<GeoJSON.Geometry, { NUTS_ID: string; CNTR_CODE: string; NAME_LATN: string }>;
 
@@ -78,11 +79,14 @@ export async function renderMap(ctx: RenderContext) {
 
   const tip = tooltip(plot);
   const layer = svg("g", { "clip-path": `url(#${clipId})` }, root);
+  const regions: { el: SVGElement; dist: number }[] = [];
   const draw = (f: Feat, p: typeof path, g: SVGGElement) => {
     const r = byId.get(f.properties.NUTS_ID)!;
     const d = p(f);
     if (!d) return;
     const el = svg("path", { d, fill: color(r.value), class: "region" }, g);
+    const [cx, cy] = p.centroid(f);
+    regions.push({ el, dist: Math.hypot(cx - width / 2, cy - height / 2) });
     el.addEventListener("pointermove", (e) => {
       const rect = plot.getBoundingClientRect();
       const region = r.level === 0 ? geoName(chart, r.country, lang) : `${r.name}`;
@@ -106,6 +110,16 @@ export async function renderMap(ctx: RenderContext) {
     svg("rect", { x: insetBox[0][0], y: insetBox[0][1], width: insetW, height: insetH, class: "inset-box" }, inset);
     for (const f of canarias) draw(f, insetPath, inset);
   }
+
+  // Entrada: las regiones aparecen en onda, del centro hacia fuera
+  const far = Math.max(1, ...regions.map((r) => r.dist));
+  ctx.scene = {
+    seconds: 1.4,
+    at: (t) => regions.forEach(({ el, dist }) => {
+      if (t === 1) el.removeAttribute("opacity");
+      else el.setAttribute("opacity", String(clamp01((t - (dist / far) * 0.7) / 0.3)));
+    }),
+  };
 
   // Leyenda de escala continua
   const lw = Math.min(260, width - 110);

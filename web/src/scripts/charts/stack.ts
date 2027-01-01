@@ -1,5 +1,6 @@
 import { scaleLinear } from "d3-scale";
 import { svg, cssVar, nf, geoName, dimLabel, slice, tooltip, tipRow, legend, type RenderContext } from "./core";
+import { rowProgress } from "./motion";
 
 const ORDER = ["abierto", "api", "cerrado"];
 const VAR: Record<string, string> = { abierto: "--ord-3", api: "--ord-2", cerrado: "--ord-1" };
@@ -29,6 +30,7 @@ export function renderStack(ctx: RenderContext) {
   plot.appendChild(root);
   const tip = tooltip(plot);
 
+  const clips: SVGElement[] = [];
   blocs.forEach((g, i) => {
     const y = m.top + i * rowH + 8;
     const total = rows.find((r) => r.geo === g)?.total ?? 0;
@@ -37,6 +39,9 @@ export function renderStack(ctx: RenderContext) {
     const n = svg("text", { x: left - 10, y: y + BAR / 2 + 17, class: "row-meta", "text-anchor": "end" }, root);
     n.textContent = lang === "es" ? `${total} modelos` : `${total} models`;
 
+    const clip = svg("clipPath", { id: `clip-${chart.id}-${i}` }, root);
+    clips.push(svg("rect", { x: left, y: y - 4, width: width - left, height: BAR + 8 }, clip));
+    const bar = svg("g", {}, root);
     let acc = 0;
     for (const a of ORDER) {
       const r = rows.find((q) => q.geo === g && q.access === a);
@@ -45,7 +50,7 @@ export function renderStack(ctx: RenderContext) {
       const x1 = x(acc + r.value) - (acc + r.value < 100 ? GAP / 2 : 0);
       acc += r.value;
       const fill = cssVar(VAR[a]);
-      const seg = svg("g", { tabindex: 0 }, root);
+      const seg = svg("g", { tabindex: 0 }, bar);
       svg("rect", { x: x0, y, width: Math.max(x1 - x0, 0), height: BAR, fill, rx: 0 }, seg);
       const label = `${fmt(r.value)} %`;
       if (x1 - x0 > label.length * 8 + 12) {
@@ -62,4 +67,16 @@ export function renderStack(ctx: RenderContext) {
     }
   });
   legend(ctx.legend, ORDER.map((a) => ({ color: cssVar(VAR[a]), label: dimLabel(chart, "access", a, lang), kind: "swatch" as const })));
+
+  // Entrada: cada barra se descubre de izquierda a derecha. El recorte solo está puesto mientras dura
+  const seconds = 1.1;
+  ctx.scene = {
+    seconds,
+    at: (t) => clips.forEach((rect, i) => {
+      const bar = rect.parentElement!.nextElementSibling!;
+      if (t === 1) bar.removeAttribute("clip-path");
+      else bar.setAttribute("clip-path", `url(#clip-${chart.id}-${i})`);
+      rect.setAttribute("width", String((width - left) * (t === 1 ? 1 : rowProgress(t, i, clips.length, seconds, 0.8))));
+    }),
+  };
 }

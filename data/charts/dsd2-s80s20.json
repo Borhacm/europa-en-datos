@@ -1,0 +1,408 @@
+{
+ "id": "dsd2-s80s20",
+ "lens": "dentro",
+ "theme": "desigualdad",
+ "title": {
+  "es": "En Bulgaria, el 20 % con más renta ingresa 6,94 veces lo que el 20 % con menos; en Bélgica, 3,25 veces",
+  "en": "In Bulgaria, the top 20% earn 6.94 times as much as the bottom 20%; in Belgium, 3.25 times"
+ },
+ "subtitle": {
+  "es": "Renta del 20 % de la población con más renta dividida entre la del 20 % con menos (ratio S80/S20), 2025. En la UE, 4,62 (4,74 en 2022)",
+  "en": "Income of the top 20% of the population divided by that of the bottom 20% (S80/S20 ratio), 2025. In the EU, 4.62 (4.74 in 2022)"
+ },
+ "unit": {
+  "es": "veces",
+  "en": "times"
+ },
+ "source": {
+  "name": "Eurostat",
+  "dataset": "ilc_di11",
+  "url": "https://ec.europa.eu/eurostat/databrowser/view/ilc_di11/default/table",
+  "license": "CC BY 4.0"
+ },
+ "notes": {
+  "es": [
+   "Cuántas veces es mayor la renta disponible equivalente total del 20 % de la población con más renta que la del 20 % con menos, dentro de cada país. Cuanto más alto, más desigual.",
+   "Desde 2022 ha bajado en 12 países, ha subido en 14 y no ha cambiado en Austria. La mayor bajada es la de Rumanía (6,00 a 4,37), que ha pasado de estar entre los más desiguales a quedar por debajo de la media de la UE.",
+   "Compara a los más ricos y los más pobres de cada país con su propia renta: un país puede tener una ratio baja y rentas bajas. 12 países están por encima de la media de la UE. La encuesta recoge mal las rentas más altas."
+  ],
+  "en": [
+   "How many times larger the total equivalised disposable income of the top 20% of the population is than that of the bottom 20%, within each country. The higher it is, the more unequal.",
+   "Since 2022 it has fallen in 12 countries, risen in 14 and is unchanged in Austria. The biggest fall is Romania's (6.00 to 4.37), which has gone from being among the most unequal to below the EU average.",
+   "It compares the richest and the poorest in each country with their own income: a country can have a low ratio and low incomes. 12 countries are above the EU average. The survey captures top incomes poorly."
+  ]
+ },
+ "retrieved": "2027-01-01",
+ "geos": {
+  "AUT": {
+   "es": "Austria",
+   "en": "Austria",
+   "eu": true,
+   "aggregate": false
+  },
+  "BEL": {
+   "es": "Bélgica",
+   "en": "Belgium",
+   "eu": true,
+   "aggregate": false
+  },
+  "BGR": {
+   "es": "Bulgaria",
+   "en": "Bulgaria",
+   "eu": true,
+   "aggregate": false
+  },
+  "CYP": {
+   "es": "Chipre",
+   "en": "Cyprus",
+   "eu": true,
+   "aggregate": false
+  },
+  "CZE": {
+   "es": "Chequia",
+   "en": "Czechia",
+   "eu": true,
+   "aggregate": false
+  },
+  "DEU": {
+   "es": "Alemania",
+   "en": "Germany",
+   "eu": true,
+   "aggregate": false
+  },
+  "DNK": {
+   "es": "Dinamarca",
+   "en": "Denmark",
+   "eu": true,
+   "aggregate": false
+  },
+  "ESP": {
+   "es": "España",
+   "en": "Spain",
+   "eu": true,
+   "aggregate": false
+  },
+  "EST": {
+   "es": "Estonia",
+   "en": "Estonia",
+   "eu": true,
+   "aggregate": false
+  },
+  "EU27": {
+   "es": "Unión Europea",
+   "en": "European Union",
+   "eu": true,
+   "aggregate": true
+  },
+  "FIN": {
+   "es": "Finlandia",
+   "en": "Finland",
+   "eu": true,
+   "aggregate": false
+  },
+  "FRA": {
+   "es": "Francia",
+   "en": "France",
+   "eu": true,
+   "aggregate": false
+  },
+  "GRC": {
+   "es": "Grecia",
+   "en": "Greece",
+   "eu": true,
+   "aggregate": false
+  },
+  "HRV": {
+   "es": "Croacia",
+   "en": "Croatia",
+   "eu": true,
+   "aggregate": false
+  },
+  "HUN": {
+   "es": "Hungría",
+   "en": "Hungary",
+   "eu": true,
+   "aggregate": false
+  },
+  "IRL": {
+   "es": "Irlanda",
+   "en": "Ireland",
+   "eu": true,
+   "aggregate": false
+  },
+  "ITA": {
+   "es": "Italia",
+   "en": "Italy",
+   "eu": true,
+   "aggregate": false
+  },
+  "LTU": {
+   "es": "Lituania",
+   "en": "Lithuania",
+   "eu": true,
+   "aggregate": false
+  },
+  "LUX": {
+   "es": "Luxemburgo",
+   "en": "Luxembourg",
+   "eu": true,
+   "aggregate": false
+  },
+  "LVA": {
+   "es": "Letonia",
+   "en": "Latvia",
+   "eu": true,
+   "aggregate": false
+  },
+  "MLT": {
+   "es": "Malta",
+   "en": "Malta",
+   "eu": true,
+   "aggregate": false
+  },
+  "NLD": {
+   "es": "Países Bajos",
+   "en": "Netherlands",
+   "eu": true,
+   "aggregate": false
+  },
+  "POL": {
+   "es": "Polonia",
+   "en": "Poland",
+   "eu": true,
+   "aggregate": false
+  },
+  "PRT": {
+   "es": "Portugal",
+   "en": "Portugal",
+   "eu": true,
+   "aggregate": false
+  },
+  "ROU": {
+   "es": "Rumanía",
+   "en": "Romania",
+   "eu": true,
+   "aggregate": false
+  },
+  "SVK": {
+   "es": "Eslovaquia",
+   "en": "Slovakia",
+   "eu": true,
+   "aggregate": false
+  },
+  "SVN": {
+   "es": "Eslovenia",
+   "en": "Slovenia",
+   "eu": true,
+   "aggregate": false
+  },
+  "SWE": {
+   "es": "Suecia",
+   "en": "Sweden",
+   "eu": true,
+   "aggregate": false
+  }
+ },
+ "ref": {
+  "EU27": 4.74,
+  "AUT": 4.25,
+  "BEL": 3.53,
+  "BGR": 7.3,
+  "HRV": 4.57,
+  "CYP": 4.22,
+  "CZE": 3.48,
+  "DNK": 4.03,
+  "EST": 5.39,
+  "FIN": 3.75,
+  "FRA": 4.6,
+  "DEU": 4.38,
+  "GRC": 5.2,
+  "HUN": 4.16,
+  "IRL": 3.81,
+  "ITA": 5.62,
+  "LVA": 6.33,
+  "LTU": 6.39,
+  "LUX": 4.51,
+  "MLT": 4.75,
+  "NLD": 3.94,
+  "POL": 3.91,
+  "PRT": 5.13,
+  "ROU": 6.0,
+  "SVK": 3.12,
+  "SVN": 3.28,
+  "ESP": 5.63,
+  "SWE": 4.34
+ },
+ "fell": [
+  "BEL",
+  "BGR",
+  "CZE",
+  "EST",
+  "GRC",
+  "ITA",
+  "MLT",
+  "NLD",
+  "POL",
+  "PRT",
+  "ROU",
+  "ESP"
+ ],
+ "rose": [
+  "HRV",
+  "CYP",
+  "DNK",
+  "FIN",
+  "FRA",
+  "DEU",
+  "HUN",
+  "IRL",
+  "LVA",
+  "LTU",
+  "LUX",
+  "SVK",
+  "SVN",
+  "SWE"
+ ],
+ "rows": [
+  {
+   "geo": "AUT",
+   "time": "2025",
+   "value": 4.25
+  },
+  {
+   "geo": "BEL",
+   "time": "2025",
+   "value": 3.25
+  },
+  {
+   "geo": "BGR",
+   "time": "2025",
+   "value": 6.94
+  },
+  {
+   "geo": "CYP",
+   "time": "2025",
+   "value": 4.6
+  },
+  {
+   "geo": "CZE",
+   "time": "2025",
+   "value": 3.34
+  },
+  {
+   "geo": "DEU",
+   "time": "2025",
+   "value": 4.68
+  },
+  {
+   "geo": "DNK",
+   "time": "2025",
+   "value": 4.12
+  },
+  {
+   "geo": "ESP",
+   "time": "2025",
+   "value": 5.24
+  },
+  {
+   "geo": "EST",
+   "time": "2025",
+   "value": 5.07
+  },
+  {
+   "geo": "EU27",
+   "time": "2025",
+   "value": 4.62
+  },
+  {
+   "geo": "FIN",
+   "time": "2025",
+   "value": 3.93
+  },
+  {
+   "geo": "FRA",
+   "time": "2025",
+   "value": 4.74
+  },
+  {
+   "geo": "GRC",
+   "time": "2025",
+   "value": 5.17
+  },
+  {
+   "geo": "HRV",
+   "time": "2025",
+   "value": 4.78
+  },
+  {
+   "geo": "HUN",
+   "time": "2025",
+   "value": 4.68
+  },
+  {
+   "geo": "IRL",
+   "time": "2025",
+   "value": 3.89
+  },
+  {
+   "geo": "ITA",
+   "time": "2025",
+   "value": 5.13
+  },
+  {
+   "geo": "LTU",
+   "time": "2025",
+   "value": 6.54
+  },
+  {
+   "geo": "LUX",
+   "time": "2025",
+   "value": 4.6
+  },
+  {
+   "geo": "LVA",
+   "time": "2025",
+   "value": 6.68
+  },
+  {
+   "geo": "MLT",
+   "time": "2025",
+   "value": 4.49
+  },
+  {
+   "geo": "NLD",
+   "time": "2025",
+   "value": 3.76
+  },
+  {
+   "geo": "POL",
+   "time": "2025",
+   "value": 3.63
+  },
+  {
+   "geo": "PRT",
+   "time": "2025",
+   "value": 4.86
+  },
+  {
+   "geo": "ROU",
+   "time": "2025",
+   "value": 4.37
+  },
+  {
+   "geo": "SVK",
+   "time": "2025",
+   "value": 3.27
+  },
+  {
+   "geo": "SVN",
+   "time": "2025",
+   "value": 3.55
+  },
+  {
+   "geo": "SWE",
+   "time": "2025",
+   "value": 4.58
+  }
+ ]
+}

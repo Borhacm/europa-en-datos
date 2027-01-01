@@ -20,6 +20,7 @@ export const ui = {
     navLenses: "Miradas",
     navMethod: "Metodología",
     otherLang: "English",
+    privacy: "Privacidad",
     skip: "Saltar al contenido",
     source: "Fuente",
     license: "Licencia",
@@ -58,6 +59,7 @@ export const ui = {
     navLenses: "Lenses",
     navMethod: "Methodology",
     otherLang: "Español",
+    privacy: "Privacy",
     skip: "Skip to content",
     source: "Source",
     license: "Licence",
@@ -89,6 +91,7 @@ export const paths = {
   countries: { es: "/es/paises/", en: "/en/countries/" },
   lenses: { es: "/es/miradas/", en: "/en/lenses/" },
   method: { es: "/es/metodologia/", en: "/en/methodology/" },
+  privacy: { es: "/es/privacidad/", en: "/en/privacy/" },
 } as const;
 
 export const feedPath: Bi = { es: "/es/rss.xml", en: "/en/rss.xml" };
